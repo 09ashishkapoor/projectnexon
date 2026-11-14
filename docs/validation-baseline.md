@@ -5,22 +5,51 @@ This repo now uses a small validation baseline that is easy to review locally an
 ## What was standardized
 
 - keep the existing Node test suite as the first validation layer
+- add `test/data-integrity.test.js`, a source-agnostic guard on the shipped dataset:
+  - no lunar category may jump 28 days or fewer / 32 days or more between consecutive dates
+  - exactly one new moon per lunation, with no duplicate Amavasya dates
+  - no Krishna Ashtami gap over 31 days
+  - every Navaratri window is nine days and its label year matches its start date
+  - every event id (`.ics` UID) is unique
 - add a single-browser Playwright baseline for the highest-value flows:
-  - the calendar shell renders with upcoming events and year sections
-  - the category filter narrows the visible results correctly
-  - the event-detail modal opens and supports `.ics` export
+  - the calendar shell draws the five-year ring, five year bands and a ledger year
+  - the year bands switch the ledger and expose pressed state
+  - the category filters scope the ledger
+  - passed dates stay collapsed until asked for
+  - the observance sheet traps focus, restores it, and inerting the page
 - add `@axe-core/playwright` coverage for the most stable critical flow:
   - the main calendar content
-  - the representative Bhairava event modal
-- add only three visual snapshots for stable UI surfaces:
-  - header shell
-  - upcoming events section
-  - Bhairava event modal
+  - the representative Bhairava observance sheet
+- add only four visual snapshots for stable UI surfaces:
+  - masthead and hero
+  - year bands
+  - ledger header
+  - Bhairava observance sheet
 - add a Playwright performance budget for the main page using repo-owned assets and local render timing
 - freeze browser time to `2026-04-13` during Playwright runs so the upcoming-event surface stays deterministic
-- add GitHub Actions for pull requests and pushes to `main`
+- add GitHub Actions for pull requests and pushes to `master`
 - add CI link checking for `README.md`, `index.html`, `PRIVACY.md`, and `ECLIPSE_DATA_SOURCES.md`
 - expose `npm run validate` as the main local validation entry point
+
+## Unit layer
+
+`test/app.test.js` loads `app.js` in a `node:vm` sandbox with no `document`. The
+script exposes its pure helpers on `window.Upasana` and returns before touching
+the DOM, so the date maths, lunation derivation, filtering and `.ics` folding are
+tested directly — no simulated DOM, and no coupling to class names. Rendered
+behaviour is covered by the Playwright suite instead.
+
+Three of those tests are worth keeping honest:
+
+- every observance lands in exactly one lunation (no dropped or duplicated date)
+- every `.ics` line is at most 75 octets, including multi-byte titles
+- an interval longer than 32 days is flagged rather than silently accepted
+
+The separate `test/data-integrity.test.js` suite guards the data itself. It fails
+on the pre-audit `events.json` (missing May/June/October new moons, missing
+Krishna Ashtamis, duplicate one-day rows and the 2027/2028 Navaratri label
+mismatch) and passes on the corrected dataset. See `DATA-AUDIT.md`.
+
 
 ## Local commands
 
@@ -72,7 +101,8 @@ This repo uses **Windows CI** for Playwright because the committed baselines wer
 
 ## Repo-specific notes
 
-- the snapshot targets deliberately avoid the entire full page because the long year list adds noise without helping review
-- the browser tests pin the in-page date to `2026-04-13` so time-sensitive upcoming cards stay reproducible
+- the snapshot targets deliberately avoid the entire full page because the long ledger adds noise without helping review
+- the browser tests pin the in-page date to `2026-04-13` so time-sensitive surfaces stay reproducible; at that date the next observance is the 17 April new moon
 - the performance test blocks third-party font requests so the budget reflects repo-owned assets instead of external network variability
-- the smoke coverage focuses on browsing events and exporting calendars because those are the highest-value user actions here
+- smoke coverage focuses on reading the five-year shape, switching years, filtering, and exporting calendars because those are the highest-value user actions here
+- the observation sheet loads the murti photograph lazily, so its size is budgeted with a direct request rather than from the resource timeline

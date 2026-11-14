@@ -10,10 +10,15 @@ const path = require('path');
 // --- Load source data ---
 const tithis = JSON.parse(fs.readFileSync(path.join(__dirname, 'tithis_2024_2030_basic.json'), 'utf8'));
 const eclipses = JSON.parse(fs.readFileSync(path.join(__dirname, 'eclipses_2024_2030.json'), 'utf8'));
+const specialDays = JSON.parse(fs.readFileSync(path.join(__dirname, 'special_days.json'), 'utf8'));
+// Frozen .ics UIDs for every event that shipped before the 2026-11 data audit.
+// New events are minted from `next` upward, so existing subscribers do not get
+// duplicate VEVENTs when they re-import the calendar. See DATA-AUDIT.md.
+const idLedger = JSON.parse(fs.readFileSync(path.join(__dirname, 'event_ids.json'), 'utf8'));
 
 const YEARS = ['2026', '2027', '2028', '2029', '2030'];
 const events = [];
-let idCounter = 1;
+let nextId = idLedger.next;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const IST_OFFSET_MS = 330 * 60 * 1000;
@@ -59,7 +64,28 @@ const eclipseMeta = {
 };
 
 function nextEventId() {
-  return `upasana-cal-${(idCounter++).toString().padStart(4, '0')}@bhairava-kali-calendar`;
+  return `upasana-cal-${(nextId++).toString().padStart(4, '0')}@bhairava-kali-calendar`;
+}
+
+/**
+ * Stable identity for the UID ledger. Dates, titles and descriptions may be
+ * corrected without changing a subscriber's UID; only a genuinely new event
+ * falls through to `nextEventId`.
+ */
+function eventKey(event) {
+  if (event.category === 'bhairava_ashtami') return `bhairava_ashtami|${event.date}`;
+  if (event.category === 'kali_amavasya') return `kali_amavasya|${event.date}`;
+  if (event.category === 'navaratri') {
+    const year = (event.title.match(/(\d{4})$/) || [])[1];
+    return `navaratri|${event.navaratri_type}|${year}`;
+  }
+  return `${event.category}|${event.eclipse_utc}`;
+}
+
+/** Amanta lunar-month name supplied by special_days.json, e.g. "Magha Amavasya". */
+function amavasyaTitle(entry) {
+  const names = (specialDays[entry.date] || '').split(',').map((name) => name.trim());
+  return names.find((name) => / Amavasya$/.test(name)) || 'Amavasya';
 }
 
 function addDays(dateStr, days) {
@@ -69,8 +95,9 @@ function addDays(dateStr, days) {
 }
 
 function addEvent(event) {
+  const frozenId = idLedger.ids[eventKey(event)];
   events.push({
-    id: nextEventId(),
+    id: frozenId || nextEventId(),
     ...event
   });
 }
@@ -104,12 +131,9 @@ getTithiEntries('Ashtami', (entry) => entry.full_name.includes('Krishna')).forEa
 // 2. Amavasya (Ma Kali dates)
 // ============================
 getTithiEntries('Amavasya').forEach((entry) => {
-  const monthRaw = entry.full_name.replace(' Amavasya', '').replace('Krishna', '').replace('Diwali,', '').trim();
-  const monthLabel = monthRaw || 'Amavasya';
-
   addEvent({
     date: entry.date,
-    title: monthLabel.includes('Amavasya') ? 'Amavasya' : `${monthLabel} Amavasya`,
+    title: amavasyaTitle(entry),
     category: 'kali_amavasya',
     description_short: 'Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.',
     significance: "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -125,32 +149,34 @@ getTithiEntries('Amavasya').forEach((entry) => {
 // 3. Navaratri (start and end events for each window)
 // ============================
 
-// Manually derived start dates (see generate_events.js commentary).
-// End = start + 8 days (9 nights/days, day 1 = Pratipada, day 9 = Navami).
+// Start dates verified against drikpanchang's Navratri calendars (New Delhi),
+// using each page's Ghatasthapana / day-1 date. The source URLs per row are in
+// DATA-AUDIT.md. End = start + 8 days: a nine-day window beginning on
+// Ghatasthapana (kshaya/vriddhi tithis can shift the tithi on the last day).
 const navaratriData = [
   // 2026
   { start: '2026-01-19', type: 'gupt_magha', label: 'Magha Gupt Navaratri 2026' },
-  { start: '2026-03-20', type: 'chaitra', label: 'Chaitra Navaratri 2026' },
+  { start: '2026-03-19', type: 'chaitra', label: 'Chaitra Navaratri 2026' },
   { start: '2026-07-15', type: 'gupt_ashadha', label: 'Ashadha Gupt Navaratri 2026' },
-  { start: '2026-09-12', type: 'sharad', label: 'Sharad Navaratri 2026' },
+  { start: '2026-10-11', type: 'sharad', label: 'Sharad Navaratri 2026' },
   // 2027
-  { start: '2027-01-08', type: 'gupt_magha', label: 'Magha Gupt Navaratri 2027' },
-  { start: '2027-03-09', type: 'chaitra', label: 'Chaitra Navaratri 2027' },
-  { start: '2027-06-05', type: 'gupt_ashadha', label: 'Ashadha Gupt Navaratri 2027' },
-  { start: '2027-09-01', type: 'sharad', label: 'Sharad Navaratri 2027' },
+  { start: '2027-02-07', type: 'gupt_magha', label: 'Magha Gupt Navaratri 2027' },
+  { start: '2027-04-07', type: 'chaitra', label: 'Chaitra Navaratri 2027' },
+  { start: '2027-07-04', type: 'gupt_ashadha', label: 'Ashadha Gupt Navaratri 2027' },
+  { start: '2027-09-30', type: 'sharad', label: 'Sharad Navaratri 2027' },
   // 2028
-  { start: '2027-12-28', type: 'gupt_magha', label: 'Magha Gupt Navaratri 2028' },
+  { start: '2028-01-27', type: 'gupt_magha', label: 'Magha Gupt Navaratri 2028' },
   { start: '2028-03-27', type: 'chaitra', label: 'Chaitra Navaratri 2028' },
   { start: '2028-06-23', type: 'gupt_ashadha', label: 'Ashadha Gupt Navaratri 2028' },
   { start: '2028-09-19', type: 'sharad', label: 'Sharad Navaratri 2028' },
   // 2029
   { start: '2029-01-15', type: 'gupt_magha', label: 'Magha Gupt Navaratri 2029' },
-  { start: '2029-03-16', type: 'chaitra', label: 'Chaitra Navaratri 2029' },
-  { start: '2029-06-13', type: 'gupt_ashadha', label: 'Ashadha Gupt Navaratri 2029' },
-  { start: '2029-09-09', type: 'sharad', label: 'Sharad Navaratri 2029' },
+  { start: '2029-04-14', type: 'chaitra', label: 'Chaitra Navaratri 2029' },
+  { start: '2029-07-12', type: 'gupt_ashadha', label: 'Ashadha Gupt Navaratri 2029' },
+  { start: '2029-10-08', type: 'sharad', label: 'Sharad Navaratri 2029' },
   // 2030
   { start: '2030-02-03', type: 'gupt_magha', label: 'Magha Gupt Navaratri 2030' },
-  { start: '2030-03-05', type: 'chaitra', label: 'Chaitra Navaratri 2030' },
+  { start: '2030-04-03', type: 'chaitra', label: 'Chaitra Navaratri 2030' },
   { start: '2030-07-01', type: 'gupt_ashadha', label: 'Ashadha Gupt Navaratri 2030' },
   { start: '2030-09-28', type: 'sharad', label: 'Sharad Navaratri 2030' }
 ];

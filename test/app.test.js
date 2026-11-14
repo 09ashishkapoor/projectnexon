@@ -8,364 +8,163 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const APP_JS = fs.readFileSync(path.join(REPO_ROOT, 'app.js'), 'utf8');
 const EVENTS = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'events.json'), 'utf8'));
 
-class FakeClassList {
-  constructor(element) {
-    this.element = element;
-  }
-
-  add(...tokens) {
-    const set = new Set(this._tokens());
-    tokens.forEach((token) => set.add(token));
-    this.element.className = [...set].join(' ');
-  }
-
-  remove(...tokens) {
-    const removeSet = new Set(tokens);
-    this.element.className = this._tokens().filter((token) => !removeSet.has(token)).join(' ');
-  }
-
-  contains(token) {
-    return this._tokens().includes(token);
-  }
-
-  _tokens() {
-    return this.element.className ? this.element.className.split(/\s+/).filter(Boolean) : [];
-  }
-}
-
-class FakeElement {
-  constructor(document, tagName, id = null) {
-    this.ownerDocument = document;
-    this.tagName = tagName.toUpperCase();
-    this.id = id;
-    this.className = '';
-    this.dataset = {};
-    this.attributes = new Map();
-    this.children = [];
-    this.eventListeners = new Map();
-    this.style = {};
-    this.parentNode = null;
-    this.onclick = null;
-    this.download = '';
-    this.href = '';
-    this.target = '';
-    this.rel = '';
-    this._innerHTML = '';
-    this._textContent = '';
-    this.classList = new FakeClassList(this);
-  }
-
-  get innerHTML() {
-    return this._innerHTML;
-  }
-
-  set innerHTML(value) {
-    this._innerHTML = String(value);
-    this.children = [];
-  }
-
-  get textContent() {
-    return this._textContent;
-  }
-
-  set textContent(value) {
-    this._textContent = String(value);
-  }
-
-  appendChild(child) {
-    child.parentNode = this;
-    this.children.push(child);
-    return child;
-  }
-
-  removeChild(child) {
-    this.children = this.children.filter((candidate) => candidate !== child);
-    child.parentNode = null;
-    return child;
-  }
-
-  addEventListener(type, handler) {
-    if (!this.eventListeners.has(type)) {
-      this.eventListeners.set(type, []);
-    }
-    this.eventListeners.get(type).push(handler);
-  }
-
-  dispatchEvent(event) {
-    const listeners = this.eventListeners.get(event.type) || [];
-    listeners.forEach((handler) => handler(event));
-    if (event.type === 'click' && typeof this.onclick === 'function') {
-      this.onclick(event);
-    }
-  }
-
-  click() {
-    if (this.tagName === 'A') {
-      this.ownerDocument.lastDownload = {
-        download: this.download,
-        href: this.href,
-        blob: this.ownerDocument.latestBlob,
-      };
-    }
-    this.dispatchEvent({ type: 'click', preventDefault() {} });
-  }
-
-  focus() {
-    this.ownerDocument.activeElement = this;
-  }
-
-  setAttribute(name, value) {
-    this.attributes.set(name, String(value));
-  }
-
-  getAttribute(name) {
-    return this.attributes.get(name);
-  }
-
-  removeAttribute(name) {
-    this.attributes.delete(name);
-  }
-}
-
-class FakeDocument {
-  constructor() {
-    this.readyState = 'loading';
-    this.activeElement = null;
-    this.latestBlob = null;
-    this.lastDownload = null;
-    this.revokedUrls = [];
-    this.eventListeners = new Map();
-    this.body = new FakeElement(this, 'body');
-    this.elementsById = new Map();
-    this.filterButtons = ['all', 'bhairava_ashtami', 'kali_amavasya', 'navaratri', 'eclipse'].map((filter, index) => {
-      const button = new FakeElement(this, 'button');
-      button.dataset.filter = filter;
-      button.className = index === 0 ? 'filter-btn active' : 'filter-btn';
-      return button;
-    });
-
-    [
-      'upcoming-list',
-      'year-sections',
-      'filter-result',
-      'export-btn',
-      'modal-close',
-      'modal-backdrop',
-      'event-modal',
-      'modal-tag',
-      'modal-title',
-      'modal-date',
-      'modal-desc',
-      'modal-significance',
-      'modal-links',
-      'modal-ics-btn',
-    ].forEach((id) => {
-      this.elementsById.set(id, new FakeElement(this, 'div', id));
-    });
-
-    this.getElementById('event-modal').setAttribute('hidden', '');
-  }
-
-  createElement(tagName) {
-    return new FakeElement(this, tagName);
-  }
-
-  getElementById(id) {
-    return this.elementsById.get(id);
-  }
-
-  querySelectorAll(selector) {
-    if (selector === '.filter-btn') {
-      return this.filterButtons;
-    }
-    return [];
-  }
-
-  addEventListener(type, handler) {
-    if (!this.eventListeners.has(type)) {
-      this.eventListeners.set(type, []);
-    }
-    this.eventListeners.get(type).push(handler);
-  }
-
-  dispatchEvent(event) {
-    const listeners = this.eventListeners.get(event.type) || [];
-    listeners.forEach((handler) => handler(event));
-  }
-}
-
-class FakeBlob {
-  constructor(parts, options = {}) {
-    this.parts = parts;
-    this.type = options.type;
-  }
-
-  text() {
-    return this.parts.join('');
-  }
-}
-
-class FixedDate extends Date {
-  constructor(...args) {
-    super(...(args.length ? args : ['2026-04-13T00:00:00Z']));
-  }
-
-  static now() {
-    return new Date('2026-04-13T00:00:00Z').getTime();
-  }
-}
-
-FixedDate.parse = Date.parse;
-FixedDate.UTC = Date.UTC;
-
-async function flush() {
-  await new Promise((resolve) => setImmediate(resolve));
-  await new Promise((resolve) => setImmediate(resolve));
-}
-
-async function bootApp(options = {}) {
-  const document = new FakeDocument();
-  let fetchCalls = 0;
+/**
+ * app.js exposes its pure helpers on `window.Upasana` and returns early when
+ * there is no `document`. That makes the date/ICS/lunation logic testable
+ * without simulating a DOM — the browser-level behaviour is covered by the
+ * Playwright suite in test/validation/.
+ */
+function loadApp() {
   const sandbox = {
-    document,
     window: {},
-    console: options.consoleImpl || console,
-    fetch: async (...args) => {
-      fetchCalls += 1;
-      if (options.fetchImpl) {
-        return options.fetchImpl(...args);
-      }
-      return {
-        ok: true,
-        json: async () => EVENTS,
-      };
-    },
-    Blob: FakeBlob,
-    URL: {
-      createObjectURL(blob) {
-        document.latestBlob = blob;
-        return 'blob:calendar';
-      },
-      revokeObjectURL(url) {
-        document.revokedUrls.push(url);
-      },
-    },
-    Date: FixedDate,
-    setTimeout,
-    clearTimeout,
+    console,
+    TextEncoder,
+    TextDecoder,
+    Date,
+    URL,
   };
-
   vm.runInNewContext(APP_JS, sandbox, { filename: 'app.js' });
-  document.dispatchEvent({ type: 'DOMContentLoaded' });
-  await flush();
-
-  return { document, fetchCalls };
+  assert.ok(sandbox.window.Upasana, 'app.js should expose window.Upasana');
+  return sandbox.window.Upasana;
 }
 
-test('app.js renders, filters, and exports current view', async () => {
-  const { document, fetchCalls } = await bootApp();
-  const upcomingList = document.getElementById('upcoming-list');
-  const yearSections = document.getElementById('year-sections');
-  const allButton = document.querySelectorAll('.filter-btn')[0];
-  const eclipseButton = document.querySelectorAll('.filter-btn')[4];
+const app = loadApp();
 
-  assert.equal(fetchCalls, 1);
-  assert.equal(upcomingList.children.length, 8);
-  assert.match(yearSections.children[0].children[0].textContent, /^2026$/);
+/* ── data integrity helpers used by the assertions below ─────────────── */
 
-  eclipseButton.click();
-  const filteredYearCards = yearSections.children.flatMap((section) => section.children[1].children);
+const moonDates = EVENTS
+  .filter((event) => event.category === 'kali_amavasya')
+  .map((event) => event.date)
+  .sort();
 
-  assert.ok(eclipseButton.classList.contains('active'));
-  assert.equal(eclipseButton.getAttribute('aria-pressed'), 'true');
-  assert.equal(allButton.getAttribute('aria-pressed'), 'false');
-  assert.equal(document.getElementById('filter-result').textContent, 'Showing 24 dates for eclipse');
-  assert.match(document.getElementById('export-btn').textContent, /Export filtered \(24\)/);
-  assert.ok(upcomingList.children.every((card) => ['lunar_eclipse', 'solar_eclipse'].includes(card.dataset.cat)));
-  assert.ok(filteredYearCards.length > 0);
-  assert.ok(filteredYearCards.every((card) => ['lunar_eclipse', 'solar_eclipse'].includes(card.dataset.cat)));
+const lunations = app.lunationsFor(EVENTS);
 
-  document.getElementById('export-btn').click();
+/* ── lunations ───────────────────────────────────────────────────────── */
 
-  assert.equal(document.lastDownload.download, 'upasana-calendar.ics');
-  const ics = document.lastDownload.blob.text();
-  assert.match(ics, /BEGIN:VCALENDAR/);
-  assert.doesNotMatch(ics, /SUMMARY:Kala Bhairava Ashtami/);
-  assert.doesNotMatch(ics, /SUMMARY:Amavasya/);
-  assert.match(ics, /Lunar Eclipse|Solar Eclipse/);
-  assert.match(ics, /UID:upasana-cal-\d+@bhairava-kali-calendar/);
-  assert.doesNotMatch(ics, /@bhairava-kali-calendar@bhairava-kali-calendar/);
-  assert.ok(ics.includes('\\n'), 'ICS descriptions should contain escaped line breaks');
-  assert.ok(!ics.includes('\\\\n'), 'ICS descriptions should not contain double-escaped line breaks');
-  assert.deepEqual(document.revokedUrls, ['blob:calendar']);
+test('lunations are derived from the calendar’s own new moons', () => {
+  assert.equal(moonDates.length, 62, 'the dataset carries 62 new moons');
 
-  allButton.click();
-  const restoredYearCards = yearSections.children.flatMap((section) => section.children[1].children);
+  // one leading partial lunation (before the first new moon) + one per interval
+  assert.equal(lunations.length, 62);
+  assert.equal(lunations[0].partial, true);
+  assert.equal(lunations[0].end, moonDates[0]);
 
-  assert.ok(allButton.classList.contains('active'));
-  assert.equal(allButton.getAttribute('aria-pressed'), 'true');
-  assert.match(document.getElementById('filter-result').textContent, /^Showing all 162 dates$/);
-  assert.match(document.getElementById('export-btn').textContent, /Export Calendar/);
-  assert.ok(upcomingList.children.some((card) => !['lunar_eclipse', 'solar_eclipse'].includes(card.dataset.cat)));
-  assert.ok(restoredYearCards.some((card) => !['lunar_eclipse', 'solar_eclipse'].includes(card.dataset.cat)));
-  assert.ok(yearSections.children.length > 1);
+  const full = lunations.filter((lunation) => !lunation.partial);
+  assert.equal(full.length, 61);
+  full.forEach((lunation) => {
+    assert.equal(lunation.start, moonDates[lunations.indexOf(lunation) - 1]);
+    assert.equal(lunation.end, moonDates[lunations.indexOf(lunation)]);
+  });
 });
 
-test('app.js handles fetch failure without crashing', async () => {
-  const errors = [];
-  const { document } = await bootApp({
-    fetchImpl: async () => ({ ok: false, status: 503 }),
-    consoleImpl: {
-      error: (...args) => errors.push(args.join(' ')),
-    },
+test('no lunation is anomalously long or short', () => {
+  const spring2026 = lunations.find((lunation) => lunation.start === '2026-04-17');
+  assert.ok(spring2026, 'the 2026-04-17 lunation exists');
+  assert.equal(spring2026.end, '2026-05-16');
+  assert.equal(spring2026.days, 29);
+  assert.equal(spring2026.anomalous, false, 'a normal 29-day interval is not flagged');
+
+  assert.equal(
+    lunations.filter((lunation) => lunation.anomalous).length,
+    0,
+    'a clean dataset has no 27-day-or-shorter or 33-day-or-longer lunation',
+  );
+});
+
+test('every observance lands in exactly one lunation', () => {
+  const placed = lunations.reduce((sum, lunation) => sum + lunation.events.length, 0);
+  assert.equal(placed, EVENTS.length, 'no event is dropped and none is counted twice');
+
+  const ids = lunations.flatMap((lunation) => lunation.events.map((event) => event.id));
+  assert.equal(new Set(ids).size, EVENTS.length);
+});
+
+test('a date belongs to the lunation whose window contains it', () => {
+  const lateAshtami = EVENTS.find((event) => event.date === '2026-12-31');
+  assert.ok(lateAshtami, 'the 31 Dec 2026 ashtami exists');
+
+  const lunation = app.lunationContaining(lunations, lateAshtami.date);
+  assert.equal(lunation.end, '2027-01-07');
+  assert.ok(
+    lunation.events.some((event) => event.id === lateAshtami.id),
+    'the December event is filed under its own lunation, not under 2027'
+  );
+});
+
+/* ── filtering ───────────────────────────────────────────────────────── */
+
+test('filter counts match the dataset', () => {
+  assert.equal(app.filterEvents(EVENTS, 'all').length, 168);
+  assert.equal(app.filterEvents(EVENTS, 'eclipse').length, 24);
+  assert.equal(app.filterEvents(EVENTS, 'bhairava_ashtami').length, 62);
+  assert.equal(app.filterEvents(EVENTS, 'kali_amavasya').length, 62);
+  assert.equal(app.filterEvents(EVENTS, 'navaratri').length, 20);
+
+  const eclipses = app.filterEvents(EVENTS, 'eclipse');
+  assert.ok(eclipses.every((e) => e.category === 'solar_eclipse' || e.category === 'lunar_eclipse'));
+});
+
+/* ── dates ───────────────────────────────────────────────────────────── */
+
+test('date formatting is stable and timezone independent', () => {
+  assert.equal(app.formatDate('2026-12-01'), 'Tue 1 Dec 2026');
+  assert.equal(app.formatDateLong('2026-12-01'), 'Tuesday, 1 December 2026');
+  assert.equal(app.formatRange('2026-09-12', '2026-09-20'), '12–20 Sep 2026');
+  assert.equal(app.formatRange('2026-12-28', '2027-01-05'), '28 Dec 2026 – 5 Jan 2027');
+});
+
+test('addDays crosses month and year boundaries', () => {
+  assert.equal(app.addDays('2026-12-31', 1), '2027-01-01');
+  assert.equal(app.addDays('2026-02-28', 1), '2026-03-01');
+  assert.equal(app.addDays('2028-02-28', 1), '2028-02-29');
+});
+
+/* ── .ics ────────────────────────────────────────────────────────────── */
+
+function byteLength(line) {
+  return Buffer.byteLength(line, 'utf8');
+}
+
+test('buildICS produces one VEVENT per date with an exclusive DTEND', () => {
+  const single = app.buildICS([EVENTS.find((e) => e.date === '2026-12-01')], 'Test');
+  assert.match(single, /^BEGIN:VCALENDAR\r\n/);
+  assert.match(single, /END:VCALENDAR\r\n$/);
+  assert.equal((single.match(/BEGIN:VEVENT/g) || []).length, 1);
+  assert.match(single, /DTSTART;VALUE=DATE:20261201/);
+  assert.match(single, /DTEND;VALUE=DATE:20261202/, 'all-day DTEND is exclusive');
+
+  const navaratri = app.buildICS([EVENTS.find((e) => e.category === 'navaratri')], 'Test');
+  const start = navaratri.match(/DTSTART;VALUE=DATE:(\d{8})/)[1];
+  const end = navaratri.match(/DTEND;VALUE=DATE:(\d{8})/)[1];
+  assert.equal(Number(end) - Number(start), 9, 'nine nights span nine days');
+});
+
+test('buildICS escapes text and never exceeds 75 octets per line', () => {
+  const ics = app.buildICS(EVENTS, 'Bhairava Baba and Ma Adya Mahakali Upasana Calendar');
+  assert.equal((ics.match(/BEGIN:VEVENT/g) || []).length, EVENTS.length);
+
+  ics.split('\r\n').forEach((line) => {
+    assert.ok(byteLength(line) <= 75, `line over 75 octets: ${line.slice(0, 40)}…`);
   });
 
-  assert.match(document.getElementById('upcoming-list').innerHTML, /Could not load calendar data/);
-  assert.equal(document.getElementById('year-sections').children.length, 0);
-  assert.equal(errors.length, 1);
+  assert.match(ics, /UID:upasana-cal-\d+@bhairava-kali-calendar/);
+  assert.doesNotMatch(ics, /@bhairava-kali-calendar@bhairava-kali-calendar/);
+
+  const escaped = app.icsText('a, b; c\\d\ne');
+  assert.equal(escaped, 'a\\, b\\; c\\\\d\\ne');
 });
 
-test('app.js opens and closes modal with selected event details', async () => {
-  const { document } = await bootApp();
-  document.querySelectorAll('.filter-btn')[1].click();
-  const upcomingCard = document.getElementById('upcoming-list').children[0];
-  const modal = document.getElementById('event-modal');
+test('foldLine never splits a multi-byte character', () => {
+  const line = 'SUMMARY:' + 'काल भैरव अष्टमी '.repeat(8);
+  const folded = app.foldLine(line);
+  folded.split('\r\n').forEach((part) => {
+    assert.ok(byteLength(part) <= 75, 'folded line stays within the octet limit');
+    assert.doesNotMatch(part, /\uFFFD/, 'no replacement characters were introduced');
+  });
+  const unfolded = folded.split('\r\n ').join('\r\n').replace(/^SUMMARY:/, '');
+  assert.ok(unfolded.includes('काल भैरव अष्टमी'), 'the payload survives folding');
+});
 
-  upcomingCard.click();
-
-  assert.equal(modal.getAttribute('hidden'), undefined);
-  assert.equal(document.getElementById('modal-tag').textContent, 'Bhairava');
-  assert.match(document.getElementById('modal-tag').className, /cat-bhairava_ashtami/);
-  assert.equal(document.getElementById('modal-title').textContent, 'Kala Bhairava Ashtami');
-  assert.match(document.getElementById('modal-date').textContent, /2026/);
-  assert.match(document.getElementById('modal-desc').textContent, /Krishna Paksha Ashtami/);
-  assert.match(document.getElementById('modal-significance').textContent, /Kala Bhairava/);
-  assert.equal(document.getElementById('modal-links').children.length, 3);
-  assert.equal(document.body.style.overflow, 'hidden');
-  assert.equal(document.activeElement.id, 'modal-close');
-
-  // Tabbing from the last focusable element wraps back to the close button.
-  document.getElementById('modal-ics-btn').focus();
-  modal.dispatchEvent({ type: 'keydown', key: 'Tab', shiftKey: false, preventDefault() {} });
-  assert.equal(document.activeElement.id, 'modal-close');
-
-  document.getElementById('modal-ics-btn').click();
-  assert.equal(document.lastDownload.download, 'kala_bhairava_ashtami.ics');
-  const singleEventIcs = document.lastDownload.blob.text();
-  assert.match(singleEventIcs, /SUMMARY:Kala Bhairava Ashtami/);
-  assert.equal((singleEventIcs.match(/BEGIN:VEVENT/g) || []).length, 1);
-
-  document.getElementById('modal-close').click();
-  assert.equal(modal.getAttribute('hidden'), '');
-  assert.equal(document.activeElement, upcomingCard);
-
-  upcomingCard.click();
-  document.getElementById('modal-backdrop').click();
-  assert.equal(modal.getAttribute('hidden'), '');
-
-  upcomingCard.click();
-  document.dispatchEvent({ type: 'keydown', key: 'Escape' });
-
-  assert.equal(modal.getAttribute('hidden'), '');
-  assert.equal(document.body.style.overflow, '');
+test('short lines are not folded at all', () => {
+  assert.equal(app.foldLine('SUMMARY:Amavasya'), 'SUMMARY:Amavasya');
 });

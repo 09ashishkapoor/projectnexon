@@ -145,3 +145,7 @@ SECURITY_CHECKLIST.md
 # Generated test artifacts
 playwright-report/
 test-results/
+
+# Design review working files (prototypes, screenshots, measurement scripts).
+# Not part of the site; excluded from git and must not be deployed.
+design-demos/

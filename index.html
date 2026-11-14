@@ -6,7 +6,7 @@
     <title>Bhairava Baba and Ma Adya Mahakali Upasana Calendar</title>
     <meta name="description" content="A focused upasana calendar for Bhairava Baba and Ma Adya Mahakali practitioners — sacred dates, Navaratri windows, and eclipse times through 2030, with calendar export.">
     <meta name="author" content="Jai Khyapa Parampara">
-    <meta name="theme-color" content="#0D0506">
+    <meta name="theme-color" content="#0E0D0C">
     <link rel="canonical" href="https://calendar.jaikhyapaparampara.com/">
 
     <meta property="og:type" content="website">
@@ -30,10 +30,10 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/manifest.json">
 
-    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&family=Newsreader:opsz,wght@6..72,200;6..72,300&display=swap" rel="stylesheet">
 
     <script type="application/ld+json">
       {
@@ -44,7 +44,7 @@
         "name": "Bhairava Baba and Ma Adya Mahakali Upasana Calendar",
         "description": "A focused upasana calendar for Bhairava Baba and Ma Adya Mahakali practitioners — sacred lunar dates, Navaratri windows, and eclipse timings through 2030.",
         "inLanguage": "en",
-        "dateModified": "2026-11-02",
+        "dateModified": "2026-11-14",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://jaikhyapaparampara.com/#website",
@@ -63,98 +63,99 @@
 </head>
 <body>
 
-  <!-- HEADER -->
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="header-title">
-        <h1>Bhairava Baba and Ma Adya Mahakali</h1>
-        <p class="header-subtitle">Upasana Calendar · 2026–2030</p>
-      </div>
-      <div class="header-right">
-        <div class="kali-medallion" aria-hidden="true">
-          <img src="kali-medallion.webp" alt="" class="kali-medallion-img" width="100" height="100" loading="eager">
-        </div>
-        <button id="export-btn" type="button" class="export-btn" title="Download all events as .ics for Google Calendar / Outlook">
-          &#8659; Export Calendar (.ics)
-        </button>
-      </div>
-    </div>
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <h1><b>Upasana</b> <span>Bhairava Baba &amp; Ma Adya Mahakali</span></h1>
+    <p class="masthead-note">2026 — 2030 &nbsp;·&nbsp; <span id="masthead-count">all dates</span></p>
   </header>
 
-  <div class="intro-band" role="region" aria-label="About this calendar">
-    <p>A focused sadhana planning tool for Bhairava Baba and Ma Adya Mahakali practitioners — significant lunar dates, Navaratri windows, and eclipse timings through 2030. Tithi dates follow the India (IST) sunrise rule; eclipse timings are shown in IST and UTC.</p>
-    <p class="intro-opensource">Open source &mdash; <a href="https://github.com/09ashishkapoor/projectnexon" target="_blank" rel="noopener">view on GitHub</a></p>
-  </div>
+  <noscript>
+    <div class="noscript">
+      <p><strong>This calendar needs JavaScript to draw the lunation ring and the date list.</strong></p>
+      <p>Tithi dates follow the IST sunrise rule. To verify a date for your city, use
+        <a href="https://www.drikpanchang.com" target="_blank" rel="noopener">drikpanchang.com</a>.</p>
+    </div>
+  </noscript>
 
-  <!-- DISCLAIMER -->
-  <div class="disclaimer-band" role="region" aria-label="Date accuracy note">
-    <span class="disclaimer-icon" aria-hidden="true">&#9432;</span>
-    <p>All tithi dates follow the <strong>IST sunrise rule</strong> (standard Indian panchanga). Practitioners <strong>outside India</strong> may need to observe some tithis one day earlier — verify at <a href="https://www.drikpanchang.com" target="_blank" rel="noopener">drikpanchang.com</a> with your city selected. Eclipse entries show the greatest-eclipse time in IST and UTC.</p>
-  </div>
-
-  <!-- FILTER BAR -->
-  <div class="filter-bar" role="region" aria-label="Filter events by category">
-    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
-    <button type="button" class="filter-btn" data-filter="bhairava_ashtami" aria-pressed="false">&#9670; Bhairava</button>
-    <button type="button" class="filter-btn" data-filter="kali_amavasya" aria-pressed="false">&#9670; Ma Kali</button>
-    <button type="button" class="filter-btn" data-filter="navaratri" aria-pressed="false">&#9670; Navaratri</button>
-    <button type="button" class="filter-btn" data-filter="eclipse" aria-pressed="false">&#9670; Eclipse</button>
-  </div>
-
-  <main id="main-content" class="main-content">
-
-    <p class="filter-result" id="filter-result" role="status" aria-live="polite"></p>
-
-    <nav class="year-nav" aria-label="Jump to year">
-      <span>Jump to</span>
-      <a href="#year-2026">2026</a>
-      <a href="#year-2027">2027</a>
-      <a href="#year-2028">2028</a>
-      <a href="#year-2029">2029</a>
-      <a href="#year-2030">2030</a>
-    </nav>
-
-    <!-- UPCOMING SECTION -->
-    <section class="section upcoming-section" id="upcoming-section">
-      <h2 class="section-title">Upcoming</h2>
-      <div class="event-list" id="upcoming-list">
-        <p class="loading-msg">Loading dates&hellip;</p>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="hero-main">
+      <p class="kicker" id="hero-kicker">Next observance</p>
+      <h2 class="hero-name" id="hero-name">Loading dates…</h2>
+      <p class="hero-when" id="hero-when"></p>
+      <p class="count"><span class="n" id="hero-count">—</span><span class="u" id="hero-count-unit">days away</span></p>
+      <p class="hero-what" id="hero-what"></p>
+      <div class="actions">
+        <button class="btn" id="hero-open" type="button">Read this observance</button>
+        <button class="btn ghost" id="export" type="button">Export .ics</button>
       </div>
-    </section>
+    </div>
+    <div class="ringwrap">
+      <svg id="ring" viewBox="0 0 400 400" role="img"
+           aria-label="Five-year lunation ring: every new moon in the calendar, each wedge sized by its real length in days"></svg>
+    </div>
+    <p class="hero-note"><span id="hero-note">Every wedge is one lunation, drawn to its real length. A double-wide wedge is an interval the data has no new moon in.</span></p>
+  </section>
 
-    <!-- YEAR SECTIONS (rendered by JS) -->
-    <div id="year-sections"></div>
+  <!-- YEAR BANDS -->
+  <section class="bands" aria-label="Five year overview">
+    <div class="bandhead">
+      <h2>The shape of five years</h2>
+      <p id="band-note">click a year to read it</p>
+    </div>
+    <div id="bands"></div>
+  </section>
 
+  <!-- LEDGER -->
+  <main class="ledger" id="ledger">
+    <div class="yearhead">
+      <h2 id="year-label">2026</h2>
+      <span id="year-meta" role="status" aria-live="polite"></span>
+      <div class="tabbar" id="tabs" role="group" aria-label="Filter by observance type"></div>
+    </div>
+    <div id="ledger-body">
+      <p class="empty">Loading dates…</p>
+    </div>
   </main>
 
-  <!-- EVENT DETAIL MODAL -->
-  <div id="event-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="modal-backdrop" id="modal-backdrop"></div>
-    <div class="modal-box">
-      <button class="modal-close" id="modal-close" type="button" aria-label="Close">&times;</button>
-      <div class="modal-category-tag" id="modal-tag"></div>
-      <h3 class="modal-title" id="modal-title"></h3>
-      <p class="modal-date" id="modal-date"></p>
-      <p class="modal-desc" id="modal-desc"></p>
-      <p class="modal-significance" id="modal-significance"></p>
-      <div class="modal-links" id="modal-links"></div>
-      <button class="modal-ics-btn" id="modal-ics-btn" type="button">&#8659; Add to Calendar (.ics)</button>
-    </div>
-  </div>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <p class="footer-home-link">
-      <a href="https://jaikhyapaparampara.com" target="_blank" rel="noopener">
-        &#8592; Jai Khyapa Parampara
-      </a>
+  <footer class="tail">
+    <p class="tail-line">
+      Tithi dates follow the <strong>IST sunrise rule</strong> (standard Indian panchanga). Practitioners
+      outside India may need to observe some tithis one day earlier — verify at
+      <a href="https://www.drikpanchang.com" target="_blank" rel="noopener">drikpanchang.com</a> with your
+      city selected. Eclipse entries show the greatest-eclipse time in IST and UTC.
     </p>
-    <p class="footer-links">
-      <a href="privacy.html">Privacy &amp; Disclaimer</a>
-      <span>&middot;</span>
-      <a href="https://eclipse.gsfc.nasa.gov/eclipse.html" target="_blank" rel="noopener">Eclipse Data: NASA</a>
+    <p class="tail-links">
+      <a href="https://jaikhyapaparampara.com" target="_blank" rel="noopener">Jai Khyapa Parampara</a>
+      <span>·</span>
+      <a href="privacy.html">Privacy &amp; disclaimer</a>
+      <span>·</span>
+      <a href="https://eclipse.gsfc.nasa.gov/eclipse.html" target="_blank" rel="noopener">Eclipse data: NASA</a>
+      <span>·</span>
+      <a href="https://github.com/09ashishkapoor/projectnexon" target="_blank" rel="noopener">Source (MIT)</a>
     </p>
   </footer>
+
+  <!-- OBSERVANCE SHEET -->
+  <div class="detail" id="detail" hidden>
+    <div class="scrim" id="d-scrim"></div>
+    <article class="leaf" role="dialog" aria-modal="true" aria-labelledby="d-title">
+      <button class="close" id="d-close" type="button" aria-label="Close observance">×</button>
+      <div class="leaf-head">
+        <img class="leaf-med" id="d-med" src="kali-medallion.webp" alt="" width="88" height="88" loading="lazy">
+        <p class="leaf-kind" id="d-kind"></p>
+        <h3 id="d-title"></h3>
+        <p class="leaf-date" id="d-date"></p>
+      </div>
+      <dl class="facts" id="d-facts"></dl>
+      <p class="leaf-lede" id="d-desc"></p>
+      <p class="leaf-sig" id="d-sig"></p>
+      <div class="leaf-src" id="d-src"></div>
+      <div class="leaf-foot">
+        <button class="btn" id="d-ics" type="button">Add this date to your calendar</button>
+      </div>
+    </article>
+  </div>
 
   <script src="app.js"></script>
 </body>

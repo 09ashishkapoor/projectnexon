@@ -15,7 +15,7 @@
   {
     "id": "upasana-cal-0059@bhairava-kali-calendar",
     "date": "2026-01-18",
-    "title": "Amavasya",
+    "title": "Magha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -54,7 +54,7 @@
   {
     "id": "upasana-cal-0060@bhairava-kali-calendar",
     "date": "2026-02-17",
-    "title": "Amavasya",
+    "title": "Phalguna Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -111,7 +111,7 @@
   {
     "id": "upasana-cal-0061@bhairava-kali-calendar",
     "date": "2026-03-19",
-    "title": "Amavasya",
+    "title": "Chaitra Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -123,8 +123,8 @@
   },
   {
     "id": "upasana-cal-0120@bhairava-kali-calendar",
-    "date": "2026-03-20",
-    "date_end": "2026-03-28",
+    "date": "2026-03-19",
+    "date_end": "2026-03-27",
     "title": "Chaitra Navaratri 2026",
     "category": "navaratri",
     "navaratri_type": "chaitra",
@@ -150,7 +150,7 @@
   {
     "id": "upasana-cal-0062@bhairava-kali-calendar",
     "date": "2026-04-17",
-    "title": "Amavasya",
+    "title": "Vaishakha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -174,6 +174,19 @@
     ]
   },
   {
+    "id": "upasana-cal-0168@bhairava-kali-calendar",
+    "date": "2026-05-16",
+    "title": "Jyeshtha Amavasya",
+    "category": "kali_amavasya",
+    "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
+    "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
+    "source_links": [
+      "https://www.1000namesofmakali.com/",
+      "https://www.drikpanchang.com/vrats/amavasyadates.html",
+      "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+    ]
+  },
+  {
     "id": "upasana-cal-0006@bhairava-kali-calendar",
     "date": "2026-06-08",
     "title": "Kala Bhairava Ashtami",
@@ -189,7 +202,7 @@
   {
     "id": "upasana-cal-0063@bhairava-kali-calendar",
     "date": "2026-06-15",
-    "title": "Amavasya",
+    "title": "Jyeshtha Adhika Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -215,7 +228,7 @@
   {
     "id": "upasana-cal-0064@bhairava-kali-calendar",
     "date": "2026-07-14",
-    "title": "Amavasya",
+    "title": "Ashadha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -239,9 +252,22 @@
     ]
   },
   {
+    "id": "upasana-cal-0163@bhairava-kali-calendar",
+    "date": "2026-08-06",
+    "title": "Kala Bhairava Ashtami",
+    "category": "bhairava_ashtami",
+    "description_short": "Krishna Paksha Ashtami — the sacred 8th lunar day of the dark fortnight, most potent for Bhairava upasana.",
+    "significance": "Kala Bhairava, the Guru of Shakti Vidya and Guru Tatva within Shiva, is worshipped intensely on Krishna Paksha Ashtami. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.",
+    "source_links": [
+      "https://bhairavakalikenamosthute.com/",
+      "https://www.jaikhyapaparampara.com/articles/hey-beginner-lets-start-japa-mala-nam-jap-sankalp-set-asan-IxeSBqAdZNk/",
+      "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html"
+    ]
+  },
+  {
     "id": "upasana-cal-0065@bhairava-kali-calendar",
     "date": "2026-08-12",
-    "title": "Amavasya",
+    "title": "Shravana Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -283,9 +309,22 @@
     ]
   },
   {
+    "id": "upasana-cal-0164@bhairava-kali-calendar",
+    "date": "2026-09-04",
+    "title": "Kala Bhairava Ashtami",
+    "category": "bhairava_ashtami",
+    "description_short": "Krishna Paksha Ashtami — the sacred 8th lunar day of the dark fortnight, most potent for Bhairava upasana.",
+    "significance": "Kala Bhairava, the Guru of Shakti Vidya and Guru Tatva within Shiva, is worshipped intensely on Krishna Paksha Ashtami. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.",
+    "source_links": [
+      "https://bhairavakalikenamosthute.com/",
+      "https://www.jaikhyapaparampara.com/articles/hey-beginner-lets-start-japa-mala-nam-jap-sankalp-set-asan-IxeSBqAdZNk/",
+      "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html"
+    ]
+  },
+  {
     "id": "upasana-cal-0066@bhairava-kali-calendar",
     "date": "2026-09-11",
-    "title": "Amavasya",
+    "title": "Bhadrapada Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -293,19 +332,6 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
-    ]
-  },
-  {
-    "id": "upasana-cal-0122@bhairava-kali-calendar",
-    "date": "2026-09-12",
-    "date_end": "2026-09-20",
-    "title": "Sharad Navaratri 2026",
-    "category": "navaratri",
-    "navaratri_type": "sharad",
-    "description_short": "Sharad Navaratri — the most widely observed nine nights in Ashwin, culminating in Dussehra.",
-    "significance": "The most celebrated of the four Navaratris, falling in Ashwin Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga, Lakshmi, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) are celebrated as Durga Puja, and Day 10 is Vijaya Dashami/Dussehra — the victory of Devi over Mahishasura.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -324,7 +350,7 @@
   {
     "id": "upasana-cal-0067@bhairava-kali-calendar",
     "date": "2026-10-10",
-    "title": "Amavasya",
+    "title": "Ashwina Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -332,6 +358,19 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+    ]
+  },
+  {
+    "id": "upasana-cal-0122@bhairava-kali-calendar",
+    "date": "2026-10-11",
+    "date_end": "2026-10-19",
+    "title": "Sharad Navaratri 2026",
+    "category": "navaratri",
+    "navaratri_type": "sharad",
+    "description_short": "Sharad Navaratri — the most widely observed nine nights in Ashwin, culminating in Dussehra.",
+    "significance": "The most celebrated of the four Navaratris, falling in Ashwin Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga, Lakshmi, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) are celebrated as Durga Puja, and Day 10 is Vijaya Dashami/Dussehra — the victory of Devi over Mahishasura.",
+    "source_links": [
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -350,7 +389,7 @@
   {
     "id": "upasana-cal-0068@bhairava-kali-calendar",
     "date": "2026-11-09",
-    "title": "Amavasya",
+    "title": "Kartika Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -375,8 +414,8 @@
   },
   {
     "id": "upasana-cal-0069@bhairava-kali-calendar",
-    "date": "2026-12-09",
-    "title": "Amavasya",
+    "date": "2026-12-08",
+    "title": "Margashirsha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -402,7 +441,7 @@
   {
     "id": "upasana-cal-0070@bhairava-kali-calendar",
     "date": "2027-01-07",
-    "title": "Amavasya",
+    "title": "Pausha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -410,19 +449,6 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
-    ]
-  },
-  {
-    "id": "upasana-cal-0123@bhairava-kali-calendar",
-    "date": "2027-01-08",
-    "date_end": "2027-01-16",
-    "title": "Magha Gupt Navaratri 2027",
-    "category": "navaratri",
-    "navaratri_type": "gupt_magha",
-    "description_short": "Magha Gupt Navaratri — the hidden nine nights of the Magha lunar month dedicated to the ten Mahavidyas.",
-    "significance": "One of the four Gupt (hidden/secret) Navaratris, falling in the Magha Shukla Paksha. This Navaratri is especially suited for tantric sadhana and worship of the Dasha Mahavidyas, with Ma Kali primary among them. It is considered less publicly observed but highly potent for intensive inner practice.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -441,7 +467,7 @@
   {
     "id": "upasana-cal-0071@bhairava-kali-calendar",
     "date": "2027-02-06",
-    "title": "Amavasya",
+    "title": "Magha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -467,6 +493,19 @@
     ]
   },
   {
+    "id": "upasana-cal-0123@bhairava-kali-calendar",
+    "date": "2027-02-07",
+    "date_end": "2027-02-15",
+    "title": "Magha Gupt Navaratri 2027",
+    "category": "navaratri",
+    "navaratri_type": "gupt_magha",
+    "description_short": "Magha Gupt Navaratri — the hidden nine nights of the Magha lunar month dedicated to the ten Mahavidyas.",
+    "significance": "One of the four Gupt (hidden/secret) Navaratris, falling in the Magha Shukla Paksha. This Navaratri is especially suited for tantric sadhana and worship of the Dasha Mahavidyas, with Ma Kali primary among them. It is considered less publicly observed but highly potent for intensive inner practice.",
+    "source_links": [
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
+    ]
+  },
+  {
     "id": "upasana-cal-0144@bhairava-kali-calendar",
     "date": "2027-02-21",
     "title": "Penumbral Lunar Eclipse",
@@ -483,9 +522,22 @@
     ]
   },
   {
+    "id": "upasana-cal-0165@bhairava-kali-calendar",
+    "date": "2027-02-28",
+    "title": "Kala Bhairava Ashtami",
+    "category": "bhairava_ashtami",
+    "description_short": "Krishna Paksha Ashtami — the sacred 8th lunar day of the dark fortnight, most potent for Bhairava upasana.",
+    "significance": "Kala Bhairava, the Guru of Shakti Vidya and Guru Tatva within Shiva, is worshipped intensely on Krishna Paksha Ashtami. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.",
+    "source_links": [
+      "https://bhairavakalikenamosthute.com/",
+      "https://www.jaikhyapaparampara.com/articles/hey-beginner-lets-start-japa-mala-nam-jap-sankalp-set-asan-IxeSBqAdZNk/",
+      "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html"
+    ]
+  },
+  {
     "id": "upasana-cal-0072@bhairava-kali-calendar",
     "date": "2027-03-08",
-    "title": "Amavasya",
+    "title": "Phalguna Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -493,19 +545,6 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
-    ]
-  },
-  {
-    "id": "upasana-cal-0124@bhairava-kali-calendar",
-    "date": "2027-03-09",
-    "date_end": "2027-03-17",
-    "title": "Chaitra Navaratri 2027",
-    "category": "navaratri",
-    "navaratri_type": "chaitra",
-    "description_short": "Chaitra Navaratri — the nine nights of spring, beginning on the Hindu New Year.",
-    "significance": "Chaitra Navaratri marks the beginning of the new Hindu lunar year. The nine nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada with Kalasha Sthapana; Day 9 is Ram Navami, celebrated as the birth of Lord Rama. For Shakta practitioners, fierce Devi forms are honored each night.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -523,8 +562,8 @@
   },
   {
     "id": "upasana-cal-0073@bhairava-kali-calendar",
-    "date": "2027-04-07",
-    "title": "Amavasya",
+    "date": "2027-04-06",
+    "title": "Chaitra Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -532,6 +571,19 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+    ]
+  },
+  {
+    "id": "upasana-cal-0124@bhairava-kali-calendar",
+    "date": "2027-04-07",
+    "date_end": "2027-04-15",
+    "title": "Chaitra Navaratri 2027",
+    "category": "navaratri",
+    "navaratri_type": "chaitra",
+    "description_short": "Chaitra Navaratri — the nine nights of spring, beginning on the Hindu New Year.",
+    "significance": "Chaitra Navaratri marks the beginning of the new Hindu lunar year. The nine nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada with Kalasha Sthapana; Day 9 is Ram Navami, celebrated as the birth of Lord Rama. For Shakta practitioners, fierce Devi forms are honored each night.",
+    "source_links": [
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -550,7 +602,7 @@
   {
     "id": "upasana-cal-0074@bhairava-kali-calendar",
     "date": "2027-05-06",
-    "title": "Amavasya",
+    "title": "Vaishakha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -574,16 +626,16 @@
     ]
   },
   {
-    "id": "upasana-cal-0125@bhairava-kali-calendar",
-    "date": "2027-06-05",
-    "date_end": "2027-06-13",
-    "title": "Ashadha Gupt Navaratri 2027",
-    "category": "navaratri",
-    "navaratri_type": "gupt_ashadha",
-    "description_short": "Ashadha Gupt Navaratri — the hidden nine nights of the Ashadha lunar month.",
-    "significance": "The Ashadha Gupt Navaratri falls in the Ashadha Shukla Paksha, around the summer solstice. Like Magha Gupt Navaratri, it is considered ideal for Dasha Mahavidya sadhana and tantric worship. Less observed publicly, these nine nights are considered especially auspicious for Kali, Tara, and Chhinnamasta practices.",
+    "id": "upasana-cal-0169@bhairava-kali-calendar",
+    "date": "2027-06-04",
+    "title": "Jyeshtha Amavasya",
+    "category": "kali_amavasya",
+    "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
+    "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
     "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
+      "https://www.1000namesofmakali.com/",
+      "https://www.drikpanchang.com/vrats/amavasyadates.html",
+      "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
     ]
   },
   {
@@ -600,22 +652,9 @@
     ]
   },
   {
-    "id": "upasana-cal-0017@bhairava-kali-calendar",
-    "date": "2027-06-28",
-    "title": "Kala Bhairava Ashtami",
-    "category": "bhairava_ashtami",
-    "description_short": "Krishna Paksha Ashtami — the sacred 8th lunar day of the dark fortnight, most potent for Bhairava upasana.",
-    "significance": "Kala Bhairava, the Guru of Shakti Vidya and Guru Tatva within Shiva, is worshipped intensely on Krishna Paksha Ashtami. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.",
-    "source_links": [
-      "https://bhairavakalikenamosthute.com/",
-      "https://www.jaikhyapaparampara.com/articles/hey-beginner-lets-start-japa-mala-nam-jap-sankalp-set-asan-IxeSBqAdZNk/",
-      "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html"
-    ]
-  },
-  {
     "id": "upasana-cal-0075@bhairava-kali-calendar",
     "date": "2027-07-04",
-    "title": "Amavasya",
+    "title": "Ashadha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -623,6 +662,19 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+    ]
+  },
+  {
+    "id": "upasana-cal-0125@bhairava-kali-calendar",
+    "date": "2027-07-04",
+    "date_end": "2027-07-12",
+    "title": "Ashadha Gupt Navaratri 2027",
+    "category": "navaratri",
+    "navaratri_type": "gupt_ashadha",
+    "description_short": "Ashadha Gupt Navaratri — the hidden nine nights of the Ashadha lunar month.",
+    "significance": "The Ashadha Gupt Navaratri falls in the Ashadha Shukla Paksha, around the summer solstice. Like Magha Gupt Navaratri, it is considered ideal for Dasha Mahavidya sadhana and tantric worship. Less observed publicly, these nine nights are considered especially auspicious for Kali, Tara, and Chhinnamasta practices.",
+    "source_links": [
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -657,7 +709,7 @@
   {
     "id": "upasana-cal-0076@bhairava-kali-calendar",
     "date": "2027-08-02",
-    "title": "Amavasya",
+    "title": "Shravana Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -699,9 +751,22 @@
     ]
   },
   {
+    "id": "upasana-cal-0166@bhairava-kali-calendar",
+    "date": "2027-08-25",
+    "title": "Kala Bhairava Ashtami",
+    "category": "bhairava_ashtami",
+    "description_short": "Krishna Paksha Ashtami — the sacred 8th lunar day of the dark fortnight, most potent for Bhairava upasana.",
+    "significance": "Kala Bhairava, the Guru of Shakti Vidya and Guru Tatva within Shiva, is worshipped intensely on Krishna Paksha Ashtami. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.",
+    "source_links": [
+      "https://bhairavakalikenamosthute.com/",
+      "https://www.jaikhyapaparampara.com/articles/hey-beginner-lets-start-japa-mala-nam-jap-sankalp-set-asan-IxeSBqAdZNk/",
+      "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html"
+    ]
+  },
+  {
     "id": "upasana-cal-0077@bhairava-kali-calendar",
     "date": "2027-08-31",
-    "title": "Amavasya",
+    "title": "Bhadrapada Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -709,19 +774,6 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
-    ]
-  },
-  {
-    "id": "upasana-cal-0126@bhairava-kali-calendar",
-    "date": "2027-09-01",
-    "date_end": "2027-09-09",
-    "title": "Sharad Navaratri 2027",
-    "category": "navaratri",
-    "navaratri_type": "sharad",
-    "description_short": "Sharad Navaratri — the most widely observed nine nights in Ashwin, culminating in Dussehra.",
-    "significance": "The most celebrated of the four Navaratris, falling in Ashwin Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga, Lakshmi, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) are celebrated as Durga Puja, and Day 10 is Vijaya Dashami/Dussehra — the victory of Devi over Mahishasura.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -740,7 +792,7 @@
   {
     "id": "upasana-cal-0078@bhairava-kali-calendar",
     "date": "2027-09-30",
-    "title": "Amavasya",
+    "title": "Ashwina Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -748,6 +800,19 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+    ]
+  },
+  {
+    "id": "upasana-cal-0126@bhairava-kali-calendar",
+    "date": "2027-09-30",
+    "date_end": "2027-10-08",
+    "title": "Sharad Navaratri 2027",
+    "category": "navaratri",
+    "navaratri_type": "sharad",
+    "description_short": "Sharad Navaratri — the most widely observed nine nights in Ashwin, culminating in Dussehra.",
+    "significance": "The most celebrated of the four Navaratris, falling in Ashwin Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga, Lakshmi, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) are celebrated as Durga Puja, and Day 10 is Vijaya Dashami/Dussehra — the victory of Devi over Mahishasura.",
+    "source_links": [
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -766,7 +831,7 @@
   {
     "id": "upasana-cal-0079@bhairava-kali-calendar",
     "date": "2027-10-29",
-    "title": "Amavasya",
+    "title": "Kartika Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -792,7 +857,7 @@
   {
     "id": "upasana-cal-0080@bhairava-kali-calendar",
     "date": "2027-11-28",
-    "title": "Amavasya",
+    "title": "Margashirsha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -818,7 +883,7 @@
   {
     "id": "upasana-cal-0081@bhairava-kali-calendar",
     "date": "2027-12-27",
-    "title": "Amavasya",
+    "title": "Pausha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -826,19 +891,6 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
-    ]
-  },
-  {
-    "id": "upasana-cal-0127@bhairava-kali-calendar",
-    "date": "2027-12-28",
-    "date_end": "2028-01-05",
-    "title": "Magha Gupt Navaratri 2028",
-    "category": "navaratri",
-    "navaratri_type": "gupt_magha",
-    "description_short": "Magha Gupt Navaratri — the hidden nine nights of the Magha lunar month dedicated to the ten Mahavidyas.",
-    "significance": "One of the four Gupt (hidden/secret) Navaratris, falling in the Magha Shukla Paksha. This Navaratri is especially suited for tantric sadhana and worship of the Dasha Mahavidyas, with Ma Kali primary among them. It is considered less publicly observed but highly potent for intensive inner practice.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -873,7 +925,7 @@
   {
     "id": "upasana-cal-0082@bhairava-kali-calendar",
     "date": "2028-01-26",
-    "title": "Amavasya",
+    "title": "Magha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -899,6 +951,19 @@
     ]
   },
   {
+    "id": "upasana-cal-0127@bhairava-kali-calendar",
+    "date": "2028-01-27",
+    "date_end": "2028-02-04",
+    "title": "Magha Gupt Navaratri 2028",
+    "category": "navaratri",
+    "navaratri_type": "gupt_magha",
+    "description_short": "Magha Gupt Navaratri — the hidden nine nights of the Magha lunar month dedicated to the ten Mahavidyas.",
+    "significance": "One of the four Gupt (hidden/secret) Navaratris, falling in the Magha Shukla Paksha. This Navaratri is especially suited for tantric sadhana and worship of the Dasha Mahavidyas, with Ma Kali primary among them. It is considered less publicly observed but highly potent for intensive inner practice.",
+    "source_links": [
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
+    ]
+  },
+  {
     "id": "upasana-cal-0024@bhairava-kali-calendar",
     "date": "2028-02-18",
     "title": "Kala Bhairava Ashtami",
@@ -914,7 +979,7 @@
   {
     "id": "upasana-cal-0083@bhairava-kali-calendar",
     "date": "2028-02-25",
-    "title": "Amavasya",
+    "title": "Phalguna Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -940,7 +1005,7 @@
   {
     "id": "upasana-cal-0084@bhairava-kali-calendar",
     "date": "2028-03-26",
-    "title": "Amavasya",
+    "title": "Chaitra Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -979,7 +1044,7 @@
   {
     "id": "upasana-cal-0085@bhairava-kali-calendar",
     "date": "2028-04-24",
-    "title": "Amavasya",
+    "title": "Vaishakha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1005,7 +1070,7 @@
   {
     "id": "upasana-cal-0086@bhairava-kali-calendar",
     "date": "2028-05-24",
-    "title": "Amavasya",
+    "title": "Jyeshtha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1031,7 +1096,7 @@
   {
     "id": "upasana-cal-0087@bhairava-kali-calendar",
     "date": "2028-06-22",
-    "title": "Amavasya",
+    "title": "Ashadha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1086,7 +1151,7 @@
   {
     "id": "upasana-cal-0088@bhairava-kali-calendar",
     "date": "2028-07-22",
-    "title": "Amavasya",
+    "title": "Shravana Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1127,7 +1192,7 @@
   {
     "id": "upasana-cal-0089@bhairava-kali-calendar",
     "date": "2028-08-20",
-    "title": "Amavasya",
+    "title": "Bhadrapada Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1153,7 +1218,7 @@
   {
     "id": "upasana-cal-0090@bhairava-kali-calendar",
     "date": "2028-09-18",
-    "title": "Amavasya",
+    "title": "Ashwina Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1192,7 +1257,7 @@
   {
     "id": "upasana-cal-0091@bhairava-kali-calendar",
     "date": "2028-10-18",
-    "title": "Amavasya",
+    "title": "Kartika Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1218,7 +1283,7 @@
   {
     "id": "upasana-cal-0092@bhairava-kali-calendar",
     "date": "2028-11-16",
-    "title": "Amavasya",
+    "title": "Margashirsha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1244,7 +1309,7 @@
   {
     "id": "upasana-cal-0093@bhairava-kali-calendar",
     "date": "2028-12-16",
-    "title": "Amavasya",
+    "title": "Pausha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1286,7 +1351,7 @@
   {
     "id": "upasana-cal-0094@bhairava-kali-calendar",
     "date": "2029-01-14",
-    "title": "Amavasya",
+    "title": "Magha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1340,7 +1405,7 @@
   {
     "id": "upasana-cal-0095@bhairava-kali-calendar",
     "date": "2029-02-13",
-    "title": "Amavasya",
+    "title": "Phalguna Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1348,12 +1413,25 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+    ]
+  },
+  {
+    "id": "upasana-cal-0167@bhairava-kali-calendar",
+    "date": "2029-03-07",
+    "title": "Kala Bhairava Ashtami",
+    "category": "bhairava_ashtami",
+    "description_short": "Krishna Paksha Ashtami — the sacred 8th lunar day of the dark fortnight, most potent for Bhairava upasana.",
+    "significance": "Kala Bhairava, the Guru of Shakti Vidya and Guru Tatva within Shiva, is worshipped intensely on Krishna Paksha Ashtami. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.",
+    "source_links": [
+      "https://bhairavakalikenamosthute.com/",
+      "https://www.jaikhyapaparampara.com/articles/hey-beginner-lets-start-japa-mala-nam-jap-sankalp-set-asan-IxeSBqAdZNk/",
+      "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html"
     ]
   },
   {
     "id": "upasana-cal-0096@bhairava-kali-calendar",
     "date": "2029-03-15",
-    "title": "Amavasya",
+    "title": "Chaitra Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1361,19 +1439,6 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
-    ]
-  },
-  {
-    "id": "upasana-cal-0132@bhairava-kali-calendar",
-    "date": "2029-03-16",
-    "date_end": "2029-03-24",
-    "title": "Chaitra Navaratri 2029",
-    "category": "navaratri",
-    "navaratri_type": "chaitra",
-    "description_short": "Chaitra Navaratri — the nine nights of spring, beginning on the Hindu New Year.",
-    "significance": "Chaitra Navaratri marks the beginning of the new Hindu lunar year. The nine nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada with Kalasha Sthapana; Day 9 is Ram Navami, celebrated as the birth of Lord Rama. For Shakta practitioners, fierce Devi forms are honored each night.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -1392,7 +1457,7 @@
   {
     "id": "upasana-cal-0097@bhairava-kali-calendar",
     "date": "2029-04-13",
-    "title": "Amavasya",
+    "title": "Chaitra Adhika Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1403,16 +1468,16 @@
     ]
   },
   {
-    "id": "upasana-cal-0098@bhairava-kali-calendar",
+    "id": "upasana-cal-0132@bhairava-kali-calendar",
     "date": "2029-04-14",
-    "title": "Amavasya",
-    "category": "kali_amavasya",
-    "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
-    "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
+    "date_end": "2029-04-22",
+    "title": "Chaitra Navaratri 2029",
+    "category": "navaratri",
+    "navaratri_type": "chaitra",
+    "description_short": "Chaitra Navaratri — the nine nights of spring, beginning on the Hindu New Year.",
+    "significance": "Chaitra Navaratri marks the beginning of the new Hindu lunar year. The nine nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada with Kalasha Sthapana; Day 9 is Ram Navami, celebrated as the birth of Lord Rama. For Shakta practitioners, fierce Devi forms are honored each night.",
     "source_links": [
-      "https://www.1000namesofmakali.com/",
-      "https://www.drikpanchang.com/vrats/amavasyadates.html",
-      "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -1431,7 +1496,7 @@
   {
     "id": "upasana-cal-0099@bhairava-kali-calendar",
     "date": "2029-05-13",
-    "title": "Amavasya",
+    "title": "Vaishakha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1457,7 +1522,7 @@
   {
     "id": "upasana-cal-0100@bhairava-kali-calendar",
     "date": "2029-06-12",
-    "title": "Amavasya",
+    "title": "Jyeshtha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1480,19 +1545,6 @@
     "significance": "Solar eclipses mark powerful solar-lunar conjunctions considered transformative in tantric practice. Many practitioners observe silence, brahmacharya, and intensified sadhana during this window.",
     "source_links": [
       "https://eclipse.gsfc.nasa.gov/eclipse.html"
-    ]
-  },
-  {
-    "id": "upasana-cal-0133@bhairava-kali-calendar",
-    "date": "2029-06-13",
-    "date_end": "2029-06-21",
-    "title": "Ashadha Gupt Navaratri 2029",
-    "category": "navaratri",
-    "navaratri_type": "gupt_ashadha",
-    "description_short": "Ashadha Gupt Navaratri — the hidden nine nights of the Ashadha lunar month.",
-    "significance": "The Ashadha Gupt Navaratri falls in the Ashadha Shukla Paksha, around the summer solstice. Like Magha Gupt Navaratri, it is considered ideal for Dasha Mahavidya sadhana and tantric worship. Less observed publicly, these nine nights are considered especially auspicious for Kali, Tara, and Chhinnamasta practices.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -1527,7 +1579,7 @@
   {
     "id": "upasana-cal-0101@bhairava-kali-calendar",
     "date": "2029-07-11",
-    "title": "Amavasya",
+    "title": "Ashadha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1553,6 +1605,19 @@
     ]
   },
   {
+    "id": "upasana-cal-0133@bhairava-kali-calendar",
+    "date": "2029-07-12",
+    "date_end": "2029-07-20",
+    "title": "Ashadha Gupt Navaratri 2029",
+    "category": "navaratri",
+    "navaratri_type": "gupt_ashadha",
+    "description_short": "Ashadha Gupt Navaratri — the hidden nine nights of the Ashadha lunar month.",
+    "significance": "The Ashadha Gupt Navaratri falls in the Ashadha Shukla Paksha, around the summer solstice. Like Magha Gupt Navaratri, it is considered ideal for Dasha Mahavidya sadhana and tantric worship. Less observed publicly, these nine nights are considered especially auspicious for Kali, Tara, and Chhinnamasta practices.",
+    "source_links": [
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
+    ]
+  },
+  {
     "id": "upasana-cal-0041@bhairava-kali-calendar",
     "date": "2029-08-03",
     "title": "Kala Bhairava Ashtami",
@@ -1568,7 +1633,7 @@
   {
     "id": "upasana-cal-0102@bhairava-kali-calendar",
     "date": "2029-08-10",
-    "title": "Amavasya",
+    "title": "Shravana Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1594,7 +1659,7 @@
   {
     "id": "upasana-cal-0103@bhairava-kali-calendar",
     "date": "2029-09-08",
-    "title": "Amavasya",
+    "title": "Bhadrapada Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1602,19 +1667,6 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
-    ]
-  },
-  {
-    "id": "upasana-cal-0134@bhairava-kali-calendar",
-    "date": "2029-09-09",
-    "date_end": "2029-09-17",
-    "title": "Sharad Navaratri 2029",
-    "category": "navaratri",
-    "navaratri_type": "sharad",
-    "description_short": "Sharad Navaratri — the most widely observed nine nights in Ashwin, culminating in Dussehra.",
-    "significance": "The most celebrated of the four Navaratris, falling in Ashwin Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga, Lakshmi, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) are celebrated as Durga Puja, and Day 10 is Vijaya Dashami/Dussehra — the victory of Devi over Mahishasura.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -1628,6 +1680,32 @@
       "https://bhairavakalikenamosthute.com/",
       "https://www.jaikhyapaparampara.com/articles/hey-beginner-lets-start-japa-mala-nam-jap-sankalp-set-asan-IxeSBqAdZNk/",
       "https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html"
+    ]
+  },
+  {
+    "id": "upasana-cal-0170@bhairava-kali-calendar",
+    "date": "2029-10-07",
+    "title": "Ashwina Amavasya",
+    "category": "kali_amavasya",
+    "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
+    "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
+    "source_links": [
+      "https://www.1000namesofmakali.com/",
+      "https://www.drikpanchang.com/vrats/amavasyadates.html",
+      "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+    ]
+  },
+  {
+    "id": "upasana-cal-0134@bhairava-kali-calendar",
+    "date": "2029-10-08",
+    "date_end": "2029-10-16",
+    "title": "Sharad Navaratri 2029",
+    "category": "navaratri",
+    "navaratri_type": "sharad",
+    "description_short": "Sharad Navaratri — the most widely observed nine nights in Ashwin, culminating in Dussehra.",
+    "significance": "The most celebrated of the four Navaratris, falling in Ashwin Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga, Lakshmi, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) are celebrated as Durga Puja, and Day 10 is Vijaya Dashami/Dussehra — the victory of Devi over Mahishasura.",
+    "source_links": [
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -1646,7 +1724,7 @@
   {
     "id": "upasana-cal-0104@bhairava-kali-calendar",
     "date": "2029-11-06",
-    "title": "Amavasya",
+    "title": "Kartika Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1672,7 +1750,7 @@
   {
     "id": "upasana-cal-0105@bhairava-kali-calendar",
     "date": "2029-12-05",
-    "title": "Amavasya",
+    "title": "Margashirsha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1729,7 +1807,7 @@
   {
     "id": "upasana-cal-0106@bhairava-kali-calendar",
     "date": "2030-01-04",
-    "title": "Amavasya",
+    "title": "Pausha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1755,7 +1833,7 @@
   {
     "id": "upasana-cal-0107@bhairava-kali-calendar",
     "date": "2030-02-02",
-    "title": "Amavasya",
+    "title": "Magha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1794,7 +1872,7 @@
   {
     "id": "upasana-cal-0108@bhairava-kali-calendar",
     "date": "2030-03-04",
-    "title": "Amavasya",
+    "title": "Phalguna Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1802,19 +1880,6 @@
       "https://www.1000namesofmakali.com/",
       "https://www.drikpanchang.com/vrats/amavasyadates.html",
       "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
-    ]
-  },
-  {
-    "id": "upasana-cal-0136@bhairava-kali-calendar",
-    "date": "2030-03-05",
-    "date_end": "2030-03-13",
-    "title": "Chaitra Navaratri 2030",
-    "category": "navaratri",
-    "navaratri_type": "chaitra",
-    "description_short": "Chaitra Navaratri — the nine nights of spring, beginning on the Hindu New Year.",
-    "significance": "Chaitra Navaratri marks the beginning of the new Hindu lunar year. The nine nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada with Kalasha Sthapana; Day 9 is Ram Navami, celebrated as the birth of Lord Rama. For Shakta practitioners, fierce Devi forms are honored each night.",
-    "source_links": [
-      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -1833,7 +1898,7 @@
   {
     "id": "upasana-cal-0109@bhairava-kali-calendar",
     "date": "2030-04-02",
-    "title": "Amavasya",
+    "title": "Chaitra Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1844,16 +1909,16 @@
     ]
   },
   {
-    "id": "upasana-cal-0110@bhairava-kali-calendar",
+    "id": "upasana-cal-0136@bhairava-kali-calendar",
     "date": "2030-04-03",
-    "title": "Amavasya",
-    "category": "kali_amavasya",
-    "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
-    "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
+    "date_end": "2030-04-11",
+    "title": "Chaitra Navaratri 2030",
+    "category": "navaratri",
+    "navaratri_type": "chaitra",
+    "description_short": "Chaitra Navaratri — the nine nights of spring, beginning on the Hindu New Year.",
+    "significance": "Chaitra Navaratri marks the beginning of the new Hindu lunar year. The nine nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada with Kalasha Sthapana; Day 9 is Ram Navami, celebrated as the birth of Lord Rama. For Shakta practitioners, fierce Devi forms are honored each night.",
     "source_links": [
-      "https://www.1000namesofmakali.com/",
-      "https://www.drikpanchang.com/vrats/amavasyadates.html",
-      "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+      "https://www.drikpanchang.com/navratri/navratri-calendars.html"
     ]
   },
   {
@@ -1872,7 +1937,7 @@
   {
     "id": "upasana-cal-0111@bhairava-kali-calendar",
     "date": "2030-05-02",
-    "title": "Amavasya",
+    "title": "Vaishakha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1898,7 +1963,7 @@
   {
     "id": "upasana-cal-0112@bhairava-kali-calendar",
     "date": "2030-06-01",
-    "title": "Amavasya",
+    "title": "Jyeshtha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1955,7 +2020,7 @@
   {
     "id": "upasana-cal-0113@bhairava-kali-calendar",
     "date": "2030-06-30",
-    "title": "Amavasya",
+    "title": "Ashadha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -1994,7 +2059,7 @@
   {
     "id": "upasana-cal-0114@bhairava-kali-calendar",
     "date": "2030-07-30",
-    "title": "Amavasya",
+    "title": "Shravana Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -2019,8 +2084,8 @@
   },
   {
     "id": "upasana-cal-0115@bhairava-kali-calendar",
-    "date": "2030-08-29",
-    "title": "Amavasya",
+    "date": "2030-08-28",
+    "title": "Bhadrapada Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -2046,7 +2111,7 @@
   {
     "id": "upasana-cal-0116@bhairava-kali-calendar",
     "date": "2030-09-27",
-    "title": "Amavasya",
+    "title": "Ashwina Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -2083,6 +2148,19 @@
     ]
   },
   {
+    "id": "upasana-cal-0171@bhairava-kali-calendar",
+    "date": "2030-10-26",
+    "title": "Kartika Amavasya",
+    "category": "kali_amavasya",
+    "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
+    "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
+    "source_links": [
+      "https://www.1000namesofmakali.com/",
+      "https://www.drikpanchang.com/vrats/amavasyadates.html",
+      "https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/"
+    ]
+  },
+  {
     "id": "upasana-cal-0057@bhairava-kali-calendar",
     "date": "2030-11-18",
     "title": "Kala Bhairava Ashtami",
@@ -2098,7 +2176,7 @@
   {
     "id": "upasana-cal-0117@bhairava-kali-calendar",
     "date": "2030-11-25",
-    "title": "Amavasya",
+    "title": "Margashirsha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
@@ -2155,7 +2233,7 @@
   {
     "id": "upasana-cal-0118@bhairava-kali-calendar",
     "date": "2030-12-24",
-    "title": "Amavasya",
+    "title": "Pausha Amavasya",
     "category": "kali_amavasya",
     "description_short": "Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.",
     "significance": "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",

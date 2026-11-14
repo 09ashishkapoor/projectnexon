@@ -1,14 +1,17 @@
 const { test, expect } = require('@playwright/test');
-const { gotoCalendar, openFirstBhairavaEvent } = require('./helpers');
+const { gotoCalendar, selectYear, applyFilter, openFirstBhairavaEvent } = require('./helpers');
 
 test.describe('calendar smoke flows', () => {
-  test('renders the calendar shell with upcoming events and yearly sections', async ({ page }) => {
+  test('draws the ring, five year bands and the first ledger year', async ({ page }) => {
     await gotoCalendar(page);
 
-    await expect(page.locator('.filter-btn')).toHaveCount(5);
-    await expect(page.locator('.year-section')).toHaveCount(5);
-    await expect(page.locator('#export-btn')).toContainText('Export Calendar');
-    await expect(page.locator('#filter-result')).toHaveText('Showing all 162 dates');
+    await expect(page.locator('.tab')).toHaveCount(5);
+    await expect(page.locator('.band')).toHaveCount(5);
+    await expect(page.locator('#ring path')).toHaveCount(62);
+    await expect(page.locator('#ring text')).toContainText(['2026', '2027', '2028', '2029', '2030']);
+    await expect(page.locator('#year-label')).toHaveText('2026');
+    await expect(page.locator('.lun-h h3').first()).toContainText('Lunation');
+
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       'href',
       'https://calendar.jaikhyapaparampara.com/'
@@ -19,30 +22,63 @@ test.describe('calendar smoke flows', () => {
     );
   });
 
-  test('filters expose state and scope the export label', async ({ page }) => {
+  test('the next observance is stated with a day count', async ({ page }) => {
     await gotoCalendar(page);
 
-    const eclipseFilter = page.locator('.filter-btn[data-filter="eclipse"]');
-    await eclipseFilter.click();
-
-    await expect(eclipseFilter).toHaveAttribute('aria-pressed', 'true');
-    await expect(page.locator('.filter-btn[data-filter="all"]')).toHaveAttribute('aria-pressed', 'false');
-    await expect(page.locator('#filter-result')).toHaveText('Showing 24 dates for eclipse');
-    await expect(page.locator('#export-btn')).toContainText('Export filtered (24)');
+    // frozen at 2026-04-13 IST: the next date in the dataset is the 17 April new moon
+    await expect(page.locator('#hero-when')).toContainText('17 Apr 2026');
+    await expect(page.locator('#hero-count')).toHaveText('4');
+    await expect(page.locator('#hero-count-unit')).toHaveText('days away');
   });
 
-  test('modal traps focus, restores it to the card, and makes the background inert', async ({ page }) => {
+  test('year bands switch the ledger and expose pressed state', async ({ page }) => {
     await gotoCalendar(page);
-    await page.locator('.filter-btn[data-filter="bhairava_ashtami"]').click();
 
-    const card = page.locator('#upcoming-list .event-card').first();
-    await card.click();
+    await selectYear(page, '2028');
+    await expect(page.locator('.band.is-sel .yr')).toHaveText('2028');
+    await expect(page.locator('.strip[data-year="2028"]')).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('.strip[data-year="2026"]')).toHaveAttribute('aria-pressed', 'false');
+    await expect(page.locator('.row').first()).toHaveAttribute('data-date', /^2028-/);
+  });
 
-    const modal = page.locator('#event-modal');
-    const closeBtn = page.locator('#modal-close');
-    const icsBtn = page.locator('#modal-ics-btn');
-    await expect(modal).toBeVisible();
-    await expect(page.locator('.filter-bar')).toHaveJSProperty('inert', true);
+  test('filters scope the ledger and report a count', async ({ page }) => {
+    await gotoCalendar(page);
+
+    await applyFilter(page, 'eclipse');
+    await expect(page.locator('.tab[data-filter="all"]')).toHaveAttribute('aria-pressed', 'false');
+    await expect(page.locator('#year-meta')).toHaveText(/^\d+ dates$/);
+
+    const categories = await page
+      .locator('.row')
+      .evaluateAll((rows) => rows.map((row) => row.dataset.category));
+    expect(categories.length).toBeGreaterThan(0);
+    expect(new Set(categories)).toEqual(new Set(['lunar_eclipse', 'solar_eclipse']));
+  });
+
+  test('passing dates collapse behind one row', async ({ page }) => {
+    await gotoCalendar(page);
+
+    const toggle = page.locator('.pastbox > button');
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    const before = await page.locator('.row').count();
+
+    await toggle.click();
+    await expect(page.locator('.pastbox > button')).toHaveAttribute('aria-expanded', 'true');
+    expect(await page.locator('.row').count()).toBeGreaterThan(before);
+  });
+
+  test('the observance sheet traps focus, restores it, and inerting the page', async ({ page }) => {
+    await gotoCalendar(page);
+    await applyFilter(page, 'bhairava_ashtami');
+
+    const row = page.locator('.row[data-category="bhairava_ashtami"]').first();
+    await row.click();
+
+    const sheet = page.locator('#detail');
+    const closeBtn = page.locator('#d-close');
+    const icsBtn = page.locator('#d-ics');
+    await expect(sheet).toBeVisible();
+    await expect(page.locator('.hero')).toHaveJSProperty('inert', true);
 
     await icsBtn.focus();
     await page.keyboard.press('Tab');
@@ -52,18 +88,20 @@ test.describe('calendar smoke flows', () => {
     await expect(icsBtn).toBeFocused();
 
     await page.keyboard.press('Escape');
-    await expect(modal).toBeHidden();
-    await expect(card).toBeFocused();
-    await expect(page.locator('.filter-bar')).toHaveJSProperty('inert', false);
+    await expect(sheet).toBeHidden();
+    await expect(row).toBeFocused();
+    await expect(page.locator('.hero')).toHaveJSProperty('inert', false);
   });
 
-  test('eclipse detail shows IST and UTC greatest-eclipse times', async ({ page }) => {
+  test('eclipse sheet shows IST and UTC greatest-eclipse times', async ({ page }) => {
     await gotoCalendar(page);
-    await page.locator('.filter-btn[data-filter="eclipse"]').click();
-    await page.locator('#upcoming-list .event-card').first().click();
+    await applyFilter(page, 'eclipse');
+    await page.locator('.row[data-category="lunar_eclipse"], .row[data-category="solar_eclipse"]')
+      .first().click();
 
-    await expect(page.locator('#modal-desc')).toContainText(/IST/);
-    await expect(page.locator('#modal-desc')).toContainText(/UTC/);
+    await expect(page.locator('#d-desc')).toContainText(/IST/);
+    await expect(page.locator('#d-desc')).toContainText(/UTC/);
+    await expect(page.locator('#d-facts')).toContainText(/eclipse/i);
   });
 
   test('serves real SEO, icon, privacy, and crawler files', async ({ page }) => {
@@ -86,38 +124,24 @@ test.describe('calendar smoke flows', () => {
     await expect(page.getByRole('heading', { name: /privacy/i })).toBeVisible();
   });
 
-  test('filters the calendar down to eclipse events only', async ({ page }) => {
-    await gotoCalendar(page);
-    await page.locator('.filter-btn[data-filter="eclipse"]').click();
-
-    const categories = await page.locator('.event-card').evaluateAll((cards) =>
-      cards.map((card) => card.getAttribute('data-cat'))
-    );
-
-    expect(categories.length).toBeGreaterThan(0);
-    expect(new Set(categories)).toEqual(new Set(['lunar_eclipse', 'solar_eclipse']));
-  });
-
-  test('opens a representative event and exports both calendar download flows', async ({ page }) => {
+  test('exports the whole filtered calendar', async ({ page }) => {
     await gotoCalendar(page);
 
-    const fullExport = page.waitForEvent('download');
-    await page.locator('#export-btn').click();
-    const download = await fullExport;
+    const download = page.waitForEvent('download');
+    await page.locator('#export').click();
 
-    expect(download.suggestedFilename()).toBe('upasana-calendar.ics');
+    expect((await download).suggestedFilename()).toBe('upasana-calendar.ics');
   });
 
-  test('exports the selected Bhairava event from the detail modal', async ({ page }) => {
+  test('exports a single observance from the sheet', async ({ page }) => {
     await gotoCalendar(page);
     await openFirstBhairavaEvent(page);
 
-    await expect(page.locator('#modal-links a')).toHaveCount(3);
+    await expect(page.locator('#d-src a')).toHaveCount(3);
 
-    const singleEventDownload = page.waitForEvent('download');
-    await page.locator('#modal-ics-btn').click();
-    const download = await singleEventDownload;
+    const single = page.waitForEvent('download');
+    await page.locator('#d-ics').click();
 
-    expect(download.suggestedFilename()).toBe('kala_bhairava_ashtami.ics');
+    expect((await single).suggestedFilename()).toBe('kala_bhairava_ashtami.ics');
   });
 });

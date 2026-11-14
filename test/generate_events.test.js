@@ -10,6 +10,8 @@ const TEMP_FIXTURES = [
   'generate_events.js',
   'tithis_2024_2030_basic.json',
   'eclipses_2024_2030.json',
+  'special_days.json',
+  'event_ids.json',
 ];
 
 function makeTempWorkspace() {

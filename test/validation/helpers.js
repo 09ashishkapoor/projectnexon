@@ -1,5 +1,10 @@
 const { expect } = require('@playwright/test');
 
+/**
+ * Freeze the clock to a fixed IST day so the "next observance" surface and the
+ * open/passed split stay deterministic. 2026-04-13 sits between the April
+ * ashtami and the April new moon.
+ */
 async function freezeCalendarNow(page) {
   await page.addInitScript(({ fixedNow }) => {
     const OriginalDate = Date;
@@ -20,24 +25,45 @@ async function freezeCalendarNow(page) {
   }, { fixedNow: new Date('2026-04-13T00:00:00Z').valueOf() });
 }
 
+/** Land on the calendar and wait for the shell to be fully drawn. */
 async function gotoCalendar(page) {
   await freezeCalendarNow(page);
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: /Bhairava Baba and Ma Adya Mahakali/i })).toBeVisible();
-  await expect(page.locator('#upcoming-list .event-card')).toHaveCount(8);
-  await expect(page.locator('.year-section-title').first()).toHaveText('2026');
+  await expect(page.getByRole('heading', { level: 1, name: /Bhairava Baba/i })).toBeVisible();
+  await expect(page.locator('#ring path')).toHaveCount(62);
+  await expect(page.locator('.band')).toHaveCount(5);
+  await expect(page.locator('.tab')).toHaveCount(5);
+  await expect(page.locator('#hero-name')).not.toBeEmpty();
+  await expect(page.locator('.row').first()).toBeVisible();
 }
 
+/** Select a year by clicking its band. */
+async function selectYear(page, year) {
+  await page.locator(`.strip[data-year="${year}"]`).click();
+  await expect(page.locator('#year-label')).toHaveText(year);
+}
+
+/** Apply a category filter. */
+async function applyFilter(page, filter) {
+  const tab = page.locator(`.tab[data-filter="${filter}"]`);
+  await tab.click();
+  await expect(tab).toHaveAttribute('aria-pressed', 'true');
+}
+
+/** Open the first Bhairava ashtami row in the sheet. */
 async function openFirstBhairavaEvent(page) {
-  await page.locator('.filter-btn[data-filter="bhairava_ashtami"]').click();
-  await expect(page.locator('#upcoming-list .event-card').first()).toHaveAttribute('data-cat', 'bhairava_ashtami');
-  await page.locator('#upcoming-list .event-card').first().click();
-  await expect(page.locator('#event-modal')).toBeVisible();
-  await expect(page.locator('#modal-title')).toHaveText('Kala Bhairava Ashtami');
+  await applyFilter(page, 'bhairava_ashtami');
+  const row = page.locator('.row[data-category="bhairava_ashtami"]').first();
+  await row.click();
+  await expect(page.locator('#detail')).toBeVisible();
+  await expect(page.locator('#d-title')).toHaveText(/ashtami/i);
+  return row;
 }
 
 module.exports = {
   freezeCalendarNow,
   gotoCalendar,
+  selectYear,
+  applyFilter,
   openFirstBhairavaEvent,
 };

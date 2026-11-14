@@ -11,6 +11,7 @@ const filesToCheck = [
   'playwright.config.js',
   'test/app.test.js',
   'test/generate_events.test.js',
+  'test/data-integrity.test.js',
 ];
 
 if (fs.existsSync(validationDir)) {

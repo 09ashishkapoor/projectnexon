@@ -18,9 +18,9 @@ test('critical calendar flow stays free of axe violations', async ({ page }) => 
 
   await openFirstBhairavaEvent(page);
 
-  const modalResults = await new AxeBuilder({ page })
-    .include('#event-modal .modal-box')
+  const sheetResults = await new AxeBuilder({ page })
+    .include('#detail .leaf')
     .analyze();
 
-  expect(summarizeViolations(modalResults.violations)).toEqual([]);
+  expect(summarizeViolations(sheetResults.violations)).toEqual([]);
 });

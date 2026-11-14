@@ -4,7 +4,7 @@
   "description": "Bhairava Baba and Ma Adya Mahakali Upasana Calendar — static site with .ics export",
   "scripts": {
     "dev": "serve . -l 3000",
-    "test": "node --test test/app.test.js test/generate_events.test.js",
+    "test": "node --test test/app.test.js test/generate_events.test.js test/data-integrity.test.js",
     "test:syntax": "node test/check-syntax.js",
     "test:browser": "playwright test",
     "serve:test": "serve . -l 42317 --no-clipboard",
