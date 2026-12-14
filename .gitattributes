@@ -1,0 +1,6 @@
+# Keep source and data files LF in the worktree so byte-size budgets and
+# text fixtures stay stable when Git's autocrlf is enabled (Windows runners).
+*.json text eol=lf
+*.js   text eol=lf
+*.css  text eol=lf
+*.html text eol=lf
