@@ -91,8 +91,8 @@
       </div>
     </div>
     <div class="ringwrap">
-      <svg id="ring" viewBox="0 0 400 400" role="img"
-           aria-label="Five-year lunation ring: every new moon in the calendar, each wedge sized by its real length in days"></svg>
+      <svg id="ring" viewBox="0 0 400 400" role="group"
+           aria-label="Five-year lunation ring: every new moon in the calendar, each wedge sized by its real length in days. The year labels select that year's ledger."></svg>
     </div>
     <p class="hero-note"><span id="hero-note">Every wedge is one lunation, drawn to its real length. A double-wide wedge is an interval the data has no new moon in.</span></p>
   </section>
@@ -139,7 +139,7 @@
   <!-- OBSERVANCE SHEET -->
   <div class="detail" id="detail" hidden>
     <div class="scrim" id="d-scrim"></div>
-    <article class="leaf" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <div class="leaf" role="dialog" aria-modal="true" aria-labelledby="d-title">
       <button class="close" id="d-close" type="button" aria-label="Close observance">×</button>
       <div class="leaf-head">
         <img class="leaf-med" id="d-med" src="kali-medallion.webp" alt="" width="88" height="88" loading="lazy">
@@ -154,7 +154,7 @@
       <div class="leaf-foot">
         <button class="btn" id="d-ics" type="button">Add this date to your calendar</button>
       </div>
-    </article>
+    </div>
   </div>
 
   <script src="app.js"></script>
