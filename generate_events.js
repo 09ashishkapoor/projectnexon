@@ -1,11 +1,16 @@
 /**
  * generate_events.js
- * One-time script to produce events.json from raw tithi and eclipse data.
+ * Produces events.json and the upasana-calendar.ics subscription feed
+ * from raw tithi and eclipse data.
  * Run: node generate_events.js
  */
 
 const fs = require('fs');
 const path = require('path');
+const { buildICS } = require('./app.js');
+
+// DTSTAMP for the feed. Set it to today's date whenever the data changes.
+const FEED_STAMP = '20261223T000000Z';
 
 // --- Load source data ---
 const tithis = JSON.parse(fs.readFileSync(path.join(__dirname, 'tithis_2024_2030_basic.json'), 'utf8'));
@@ -22,15 +27,23 @@ let nextId = idLedger.next;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const IST_OFFSET_MS = 330 * 60 * 1000;
+// NASA's decade tables list Terrestrial Dynamical Time, which runs ahead of UTC
+// by about 69 seconds in these years.
+const TD_MINUS_UTC_MS = 69 * 1000;
 
 function dateLabel(isoDate) {
   const [year, month, day] = isoDate.split('-').map(Number);
   return `${day} ${MONTHS[month - 1]} ${year}`;
 }
 
-/** Convert the NASA UTC greatest-eclipse instant into its IST calendar date and display strings. */
+/** The catalogue instant exactly as NASA lists it. Also the stable UID key. */
+function catalogueInstant(entry) {
+  return new Date(`${entry.date}T${entry.td_greatest_eclipse_utc}Z`);
+}
+
+/** Convert the NASA greatest-eclipse instant, to the nearest minute, into its IST calendar date and display strings. */
 function eclipseTiming(entry) {
-  const utc = new Date(`${entry.date}T${entry.td_greatest_eclipse_utc}Z`);
+  const utc = new Date(Math.round((catalogueInstant(entry) - TD_MINUS_UTC_MS) / 60000) * 60000);
   const ist = new Date(utc.getTime() + IST_OFFSET_MS);
   const utcDate = utc.toISOString().slice(0, 10);
   const istDate = ist.toISOString().slice(0, 10);
@@ -79,10 +92,10 @@ function eventKey(event) {
     const year = (event.title.match(/(\d{4})$/) || [])[1];
     return `navaratri|${event.navaratri_type}|${year}`;
   }
-  return `${event.category}|${event.eclipse_utc}`;
+  return `${event.category}|${event.date}`;
 }
 
-/** Amanta lunar-month name supplied by special_days.json, e.g. "Magha Amavasya". */
+/** Purnimanta lunar-month name supplied by special_days.json, e.g. "Magha Amavasya". */
 function amavasyaTitle(entry) {
   const names = (specialDays[entry.date] || '').split(',').map((name) => name.trim());
   return names.find((name) => / Amavasya$/.test(name)) || 'Amavasya';
@@ -94,8 +107,8 @@ function addDays(dateStr, days) {
   return date.toISOString().slice(0, 10);
 }
 
-function addEvent(event) {
-  const frozenId = idLedger.ids[eventKey(event)];
+function addEvent(event, key = eventKey(event)) {
+  const frozenId = idLedger.ids[key];
   events.push({
     id: frozenId || nextEventId(),
     ...event
@@ -112,12 +125,44 @@ function getTithiEntries(tithiName, predicate = () => true) {
 // ============================
 // 1. Krishna Paksha Ashtami (Bhairava dates)
 // ============================
-getTithiEntries('Ashtami', (entry) => entry.full_name.includes('Krishna')).forEach((entry) => {
+const krishnaAshtamis = getTithiEntries('Ashtami', (entry) => entry.full_name.includes('Krishna'));
+
+// Kalabhairava Jayanti is the Krishna Ashtami just before Margashirsha Amavasya.
+const jayantiDates = new Set(
+  getTithiEntries('Amavasya')
+    .filter((entry) => amavasyaTitle(entry) === 'Margashirsha Amavasya')
+    .map((entry) => krishnaAshtamis.filter((ashtami) => ashtami.date < entry.date).pop().date),
+);
+
+// Years in which panchangs that go by the evening list the Jayanti a day earlier
+// than the IST sunrise rule used here. Sources are in DATA-AUDIT.md section 7.
+const JAYANTI_EVENING_RULE = new Set(['2027-11-21', '2028-11-10', '2029-11-29']);
+
+krishnaAshtamis.forEach((entry) => {
+  if (jayantiDates.has(entry.date)) {
+    const eveningNote = JAYANTI_EVENING_RULE.has(entry.date)
+      ? ` Panchangs that go by the evening list it one day earlier, on ${dateLabel(addDays(entry.date, -1))}.`
+      : '';
+    addEvent({
+      date: entry.date,
+      title: 'Kalabhairava Jayanti',
+      category: 'bhairava_ashtami',
+      major: true,
+      description_short: 'The appearance day of Kalabhairava, the most important Bhairava Ashtami of the year.',
+      significance: `Kalabhairava Jayanti falls on the Krishna Paksha Ashtami of Margashirsha. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.${eveningNote}`,
+      source_links: [
+        'https://bhairavakalikenamosthute.com/',
+        'https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html'
+      ]
+    });
+    return;
+  }
+
   addEvent({
     date: entry.date,
     title: 'Kala Bhairava Ashtami',
     category: 'bhairava_ashtami',
-    description_short: 'Krishna Paksha Ashtami — the sacred 8th lunar day of the dark fortnight, most potent for Bhairava upasana.',
+    description_short: 'The sacred 8th lunar day of the dark fortnight (Krishna Paksha Ashtami), most potent for Bhairava upasana.',
     significance: 'Kala Bhairava, the Guru of Shakti Vidya and Guru Tatva within Shiva, is worshipped intensely on Krishna Paksha Ashtami. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.',
     source_links: [
       'https://bhairavakalikenamosthute.com/',
@@ -135,12 +180,32 @@ getTithiEntries('Amavasya').forEach((entry) => {
     date: entry.date,
     title: amavasyaTitle(entry),
     category: 'kali_amavasya',
-    description_short: 'Amavasya — the new moon, the most potent lunar phase for Ma Kali upasana.',
+    description_short: 'The new moon, the most potent lunar phase for Ma Kali upasana.',
     significance: "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
     source_links: [
       'https://www.1000namesofmakali.com/',
       'https://www.drikpanchang.com/vrats/amavasyadates.html',
       'https://www.jaikhyapaparampara.com/articles/maha-adya-kali-sadhana-sri-krishnas-adesha-defeat-kali-yuga-bhairava-kripa-GRusYQHEEBs/'
+    ]
+  });
+});
+
+// ============================
+// 2b. Kali Puja
+// ============================
+// Kali Puja is kept at midnight, so its night is the one whose midnight falls in
+// Kartika Amavasya. That is often the day before the sunrise-rule Amavasya.
+['2026-11-08', '2027-10-28', '2028-10-17', '2029-11-05', '2030-10-26'].forEach((date) => {
+  addEvent({
+    date,
+    title: 'Kali Puja',
+    category: 'kali_puja',
+    major: true,
+    description_short: 'The great night of Ma Kali, worshipped at midnight on Kartika Amavasya.',
+    significance: 'Kali Puja is kept through the night of Kartika Amavasya, the same new moon as Diwali. Worship centres on midnight, so this date is the night when Amavasya is present at midnight in India, even when Amavasya at sunrise falls on the next day.',
+    source_links: [
+      'https://www.1000namesofmakali.com/',
+      'https://www.prokerala.com/festivals/kali-puja.html'
     ]
   });
 });
@@ -183,23 +248,23 @@ const navaratriData = [
 
 const navaratriMeta = {
   gupt_magha: {
-    description_short: 'Magha Gupt Navaratri — the hidden nine nights of the Magha lunar month dedicated to the ten Mahavidyas.',
+    description_short: 'The hidden nine nights of the Magha lunar month dedicated to the ten Mahavidyas.',
     significance: 'One of the four Gupt (hidden/secret) Navaratris, falling in the Magha Shukla Paksha. This Navaratri is especially suited for tantric sadhana and worship of the Dasha Mahavidyas, with Ma Kali primary among them. It is considered less publicly observed but highly potent for intensive inner practice.',
     source_links: ['https://www.drikpanchang.com/navratri/navratri-calendars.html']
   },
   chaitra: {
-    description_short: 'Chaitra Navaratri — the nine nights of spring, beginning on the Hindu New Year.',
+    description_short: 'The nine nights of spring, beginning on the Hindu New Year.',
     significance: 'Chaitra Navaratri marks the beginning of the new Hindu lunar year. The nine nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada with Kalasha Sthapana; Day 9 is Ram Navami, celebrated as the birth of Lord Rama. For Shakta practitioners, fierce Devi forms are honored each night.',
     source_links: ['https://www.drikpanchang.com/navratri/navratri-calendars.html']
   },
   gupt_ashadha: {
-    description_short: 'Ashadha Gupt Navaratri — the hidden nine nights of the Ashadha lunar month.',
+    description_short: 'The hidden nine nights of the Ashadha lunar month.',
     significance: 'The Ashadha Gupt Navaratri falls in the Ashadha Shukla Paksha, around the summer solstice. Like Magha Gupt Navaratri, it is considered ideal for Dasha Mahavidya sadhana and tantric worship. Less observed publicly, these nine nights are considered especially auspicious for Kali, Tara, and Chhinnamasta practices.',
     source_links: ['https://www.drikpanchang.com/navratri/navratri-calendars.html']
   },
   sharad: {
-    description_short: 'Sharad Navaratri — the most widely observed nine nights in Ashwin, culminating in Dussehra.',
-    significance: 'The most celebrated of the four Navaratris, falling in Ashwin Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga, Lakshmi, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) are celebrated as Durga Puja, and Day 10 is Vijaya Dashami/Dussehra — the victory of Devi over Mahishasura.',
+    description_short: 'The most widely observed nine nights in Ashwin, culminating in Dussehra.',
+    significance: 'The most celebrated of the four Navaratris, falling in Ashwin Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga, Lakshmi, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) are celebrated as Durga Puja, and Day 10 is Vijaya Dashami/Dussehra, the victory of Devi over Mahishasura.',
     source_links: ['https://www.drikpanchang.com/navratri/navratri-calendars.html']
   }
 };
@@ -235,13 +300,12 @@ eclipses
       title: `${typeLabel} ${kindLabel} Eclipse`,
       category: meta.category,
       eclipse_type: entry.eclipse_type,
-      visibility: entry.visibility,
       eclipse_utc: timing.eclipse_utc,
       eclipse_ist: timing.eclipse_ist,
-      description_short: `${typeLabel} ${entry.kind} eclipse. Greatest eclipse ${dateLabel(timing.date)}, ${timing.istTime} IST (${dateLabel(timing.utcDate)}, ${timing.utcTime} UTC). Visible: ${entry.visibility}.`,
+      description_short: `${typeLabel} ${entry.kind} eclipse. Greatest eclipse ${dateLabel(timing.date)}, ${timing.istTime} IST (${dateLabel(timing.utcDate)}, ${timing.utcTime} UTC). Visible: ${entry.visibility}. For timings in your region, check NASA or a local source.`,
       significance: meta.significance,
       source_links: meta.source_links
-    });
+    }, `${meta.category}|${catalogueInstant(entry).toISOString()}`);
   });
 
 // ============================
@@ -253,3 +317,7 @@ events.sort((a, b) => a.date.localeCompare(b.date));
 const outputPath = path.join(__dirname, 'events.json');
 fs.writeFileSync(outputPath, `${JSON.stringify(events, null, 2)}\n`, 'utf8');
 console.log(`Generated ${events.length} events → events.json`);
+
+const feedPath = path.join(__dirname, 'upasana-calendar.ics');
+fs.writeFileSync(feedPath, buildICS(events, 'Upasana Calendar', { stamp: FEED_STAMP, feed: true }), 'utf8');
+console.log(`Generated ${events.length} events → upasana-calendar.ics`);

@@ -1,46 +1,43 @@
 const { test, expect } = require('@playwright/test');
-const { gotoCalendar, openFirstBhairavaEvent } = require('./helpers');
+const { gotoCalendar, applyFilter, openFirstBhairavaEvent } = require('./helpers');
 
 /**
- * Baselines were re-recorded for the Lunar Atlas redesign. Regenerate them with:
+ * Regenerate intentional changes with:
  *   npx playwright test test/validation/visual.spec.js --update-snapshots
  * on Windows, which is the platform the committed baselines are recorded against.
  */
+const OPTIONS = { animations: 'disabled', caret: 'hide', scale: 'css' };
+
+async function settle(page) {
+  await page.evaluate(() => document.fonts.ready);
+}
+
 test.describe('stable visual surfaces', () => {
-  test('masthead and hero stay visually consistent', async ({ page }) => {
+  test('header and next observance', async ({ page }) => {
     await gotoCalendar(page);
-
-    await expect(page.locator('.masthead')).toHaveScreenshot('masthead.png', {
-      animations: 'disabled',
-      caret: 'hide',
-      scale: 'css',
-    });
+    await settle(page);
+    await expect(page.locator('.site-header')).toHaveScreenshot('header.png', OPTIONS);
+    await expect(page.locator('.next')).toHaveScreenshot('next.png', OPTIONS);
   });
 
-  test('year bands and ledger stay visually consistent', async ({ page }) => {
+  test('an open date', async ({ page }) => {
     await gotoCalendar(page);
-
-    await expect(page.locator('.bands')).toHaveScreenshot('bands.png', {
-      animations: 'disabled',
-      caret: 'hide',
-      scale: 'css',
-    });
-
-    await expect(page.locator('#ledger .yearhead')).toHaveScreenshot('ledger-head.png', {
-      animations: 'disabled',
-      caret: 'hide',
-      scale: 'css',
-    });
+    const item = await openFirstBhairavaEvent(page);
+    await settle(page);
+    await expect(item).toHaveScreenshot('open-date.png', OPTIONS);
   });
 
-  test('observance sheet stays visually consistent', async ({ page }) => {
+  test('a major night', async ({ page }) => {
     await gotoCalendar(page);
-    await openFirstBhairavaEvent(page);
+    await applyFilter(page, 'major');
+    await settle(page);
+    await expect(page.locator('.item').first()).toHaveScreenshot('major-night.png', OPTIONS);
+  });
 
-    await expect(page.locator('#detail .leaf')).toHaveScreenshot('observance-sheet.png', {
-      animations: 'disabled',
-      caret: 'hide',
-      scale: 'css',
-    });
+  test('the phone layout', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await gotoCalendar(page);
+    await settle(page);
+    await expect(page).toHaveScreenshot('phone.png', OPTIONS);
   });
 });

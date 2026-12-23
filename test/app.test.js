@@ -10,8 +10,8 @@ const EVENTS = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'events.json'), '
 
 /**
  * app.js exposes its pure helpers on `window.Upasana` and returns early when
- * there is no `document`. That makes the date/ICS/lunation logic testable
- * without simulating a DOM — the browser-level behaviour is covered by the
+ * there is no `document`. That makes the date, view and ICS logic testable
+ * without simulating a DOM; browser-level behaviour is covered by the
  * Playwright suite in test/validation/.
  */
 function loadApp() {
@@ -30,74 +30,14 @@ function loadApp() {
 
 const app = loadApp();
 
-/* ── data integrity helpers used by the assertions below ─────────────── */
-
-const moonDates = EVENTS
-  .filter((event) => event.category === 'kali_amavasya')
-  .map((event) => event.date)
-  .sort();
-
-const lunations = app.lunationsFor(EVENTS);
-
-/* ── lunations ───────────────────────────────────────────────────────── */
-
-test('lunations are derived from the calendar’s own new moons', () => {
-  assert.equal(moonDates.length, 62, 'the dataset carries 62 new moons');
-
-  // one leading partial lunation (before the first new moon) + one per interval
-  assert.equal(lunations.length, 62);
-  assert.equal(lunations[0].partial, true);
-  assert.equal(lunations[0].end, moonDates[0]);
-
-  const full = lunations.filter((lunation) => !lunation.partial);
-  assert.equal(full.length, 61);
-  full.forEach((lunation) => {
-    assert.equal(lunation.start, moonDates[lunations.indexOf(lunation) - 1]);
-    assert.equal(lunation.end, moonDates[lunations.indexOf(lunation)]);
-  });
-});
-
-test('no lunation is anomalously long or short', () => {
-  const spring2026 = lunations.find((lunation) => lunation.start === '2026-04-17');
-  assert.ok(spring2026, 'the 2026-04-17 lunation exists');
-  assert.equal(spring2026.end, '2026-05-16');
-  assert.equal(spring2026.days, 29);
-  assert.equal(spring2026.anomalous, false, 'a normal 29-day interval is not flagged');
-
-  assert.equal(
-    lunations.filter((lunation) => lunation.anomalous).length,
-    0,
-    'a clean dataset has no 27-day-or-shorter or 33-day-or-longer lunation',
-  );
-});
-
-test('every observance lands in exactly one lunation', () => {
-  const placed = lunations.reduce((sum, lunation) => sum + lunation.events.length, 0);
-  assert.equal(placed, EVENTS.length, 'no event is dropped and none is counted twice');
-
-  const ids = lunations.flatMap((lunation) => lunation.events.map((event) => event.id));
-  assert.equal(new Set(ids).size, EVENTS.length);
-});
-
-test('a date belongs to the lunation whose window contains it', () => {
-  const lateAshtami = EVENTS.find((event) => event.date === '2026-12-31');
-  assert.ok(lateAshtami, 'the 31 Dec 2026 ashtami exists');
-
-  const lunation = app.lunationContaining(lunations, lateAshtami.date);
-  assert.equal(lunation.end, '2027-01-07');
-  assert.ok(
-    lunation.events.some((event) => event.id === lateAshtami.id),
-    'the December event is filed under its own lunation, not under 2027'
-  );
-});
-
 /* ── filtering ───────────────────────────────────────────────────────── */
 
 test('filter counts match the dataset', () => {
-  assert.equal(app.filterEvents(EVENTS, 'all').length, 168);
+  assert.equal(app.filterEvents(EVENTS, 'all').length, 173);
   assert.equal(app.filterEvents(EVENTS, 'eclipse').length, 24);
   assert.equal(app.filterEvents(EVENTS, 'bhairava_ashtami').length, 62);
-  assert.equal(app.filterEvents(EVENTS, 'kali_amavasya').length, 62);
+  assert.equal(app.filterEvents(EVENTS, 'kali_amavasya').length, 67, '62 Amavasyas and 5 Kali Pujas');
+  assert.equal(app.filterEvents(EVENTS, 'major').length, 10);
   assert.equal(app.filterEvents(EVENTS, 'navaratri').length, 20);
 
   const eclipses = app.filterEvents(EVENTS, 'eclipse');
@@ -167,4 +107,56 @@ test('foldLine never splits a multi-byte character', () => {
 
 test('short lines are not folded at all', () => {
   assert.equal(app.foldLine('SUMMARY:Amavasya'), 'SUMMARY:Amavasya');
+});
+
+test('eclipses are exported at their exact time, with two reminders', () => {
+  const eclipse = EVENTS.find((event) => event.date === '2027-08-02' && event.eclipse_utc);
+  const ics = app.buildICS([eclipse], 'Test');
+  assert.match(ics, /DTSTART:20270802T100700Z\r\n/);
+  assert.doesNotMatch(ics, /VALUE=DATE/);
+  assert.match(ics, /TRIGGER:-P1D\r\n/);
+  assert.match(ics, /TRIGGER:-PT1H\r\n/);
+});
+
+test('all-day dates remind at 6 pm the evening before', () => {
+  const ics = app.buildICS([EVENTS.find((event) => event.title === 'Kali Puja')], 'Test');
+  assert.equal((ics.match(/BEGIN:VALARM/g) || []).length, 1);
+  assert.match(ics, /TRIGGER:-PT6H\r\nDESCRIPTION:Kali Puja is tomorrow\r\nEND:VALARM\r\nEND:VEVENT/);
+});
+
+test('the subscription feed asks calendar apps to refresh daily', () => {
+  const feed = app.buildICS(EVENTS.slice(0, 1), 'Feed', { stamp: '20261223T000000Z', feed: true });
+  assert.match(feed, /REFRESH-INTERVAL;VALUE=DURATION:P1D\r\n/);
+  assert.match(feed, /DTSTAMP:20261223T000000Z\r\n/);
+  assert.doesNotMatch(app.buildICS(EVENTS.slice(0, 1), 'File'), /REFRESH-INTERVAL/);
+});
+
+/* ── views ───────────────────────────────────────────────────────────── */
+
+test('upcoming dates run on across years and keep a Navaratri in progress', () => {
+  const yearEnd = app.selectEvents(EVENTS, { filter: 'all', year: '', today: '2026-12-23' });
+  assert.equal(yearEnd[0].date, '2026-12-31');
+  assert.equal(yearEnd[1].date, '2027-01-07');
+
+  const during = app.selectEvents(EVENTS, { filter: 'navaratri', year: '', today: '2026-10-13' });
+  assert.equal(during[0].date, '2026-10-11');
+});
+
+test('a year view includes dates that have passed, and only that year', () => {
+  const rows = app.selectEvents(EVENTS, { filter: 'eclipse', year: '2026', today: '2026-12-23' });
+  assert.equal(rows.length, 4);
+  assert.ok(rows.every((event) => event.date.startsWith('2026-')));
+});
+
+test('relative labels read naturally before, during and after a date', () => {
+  const single = { date: '2026-12-31' };
+  assert.equal(app.relativeLabel(single, '2026-12-23'), 'In 8 days');
+  assert.equal(app.relativeLabel(single, '2026-12-30'), 'Tomorrow');
+  assert.equal(app.relativeLabel(single, '2026-12-31'), 'Today');
+  assert.equal(app.relativeLabel(single, '2027-01-01'), 'Passed');
+
+  const navaratri = { date: '2026-10-11', date_end: '2026-10-19' };
+  assert.equal(app.relativeLabel(navaratri, '2026-10-11'), 'Day 1 of 9');
+  assert.equal(app.relativeLabel(navaratri, '2026-10-19'), 'Day 9 of 9');
+  assert.equal(app.relativeLabel(navaratri, '2026-10-20'), 'Passed');
 });

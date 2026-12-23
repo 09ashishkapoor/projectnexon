@@ -1,6 +1,6 @@
 # Privacy Policy & Disclaimer
 
-_Last updated: November 2, 2026_
+_Last updated: December 23, 2026_
 
 **Rendered version:** [privacy.html](privacy.html)
 
@@ -19,9 +19,11 @@ The Bhairava Baba and Ma Adya Mahakali Upasana Calendar is a **fully static webs
 
 This site is hosted on **Cloudflare Pages**. Cloudflare may collect standard server-side access logs (IP address, browser user-agent, request timestamps) as part of their infrastructure operations. This is outside our control. Refer to [Cloudflare's Privacy Policy](https://www.cloudflare.com/privacypolicy/) for details.
 
-## Calendar Export (.ics Files)
+## Calendar Downloads and Subscriptions
 
-The "Export Calendar" feature generates a downloadable `.ics` file entirely in your browser — no data is sent to any server during this process.
+Downloaded `.ics` files are made entirely in your browser.
+If you subscribe instead, your calendar app or provider fetches our public calendar file from Cloudflare from time to time.
+That file is the same for everyone.
 
 ## External Links
 

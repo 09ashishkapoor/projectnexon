@@ -24,8 +24,9 @@ A free, no-account, fully static web tool for practitioners of **Bhairava Baba**
 
 | 🗓️ Category | Dates covered |
 |---|---|
-| 🔱 **Bhairava Ashtami** | 62 dates — Krishna Paksha Ashtami, every lunar month |
-| 🌑 **Ma Kali — Amavasya** | 62 dates — every new moon, titled by its amanta lunar month |
+| 🔱 **Bhairava Ashtami** | 62 dates — Krishna Paksha Ashtami, every lunar month, with Kalabhairava Jayanti marked each year |
+| 🌑 **Ma Kali — Amavasya** | 62 dates — every new moon, titled by its purnimanta lunar month |
+| 🪔 **Kali Puja** | 5 nights - Kartika Amavasya, by the midnight rule |
 | 🌺 **Navaratri** | 20 windows — all four each year: Chaitra, Sharad, Magha Gupt, Ashadha Gupt |
 | 🌘 **Eclipses** | 24 eclipses — all lunar and solar through 2030, with greatest-eclipse times in IST and UTC |
 
@@ -37,36 +38,39 @@ A free, no-account, fully static web tool for practitioners of **Bhairava Baba**
 
 ## 🚀 Features
 
-- 🔒 **No account, no email** — fully client-side, no application analytics
-- 🌘 **Lunation ring** — every new moon in the calendar drawn to its real length, so the shape of five years is visible at a glance
-- 🎛️ **Year bands and filters** — read one year at a time, and narrow to Bhairava, Ma Kali, Navaratri or eclipse dates
-- 📖 **Observance sheet** — every date opens with its tithi, practice, lunation and significance
-- 📅 **Calendar export** — download the full schedule or the current filter as `.ics`
-- 🕰️ **Passed dates stay collapsed** — a year you have already lived through does not bury today
-- ⚡ **Lightweight** — pure HTML / CSS / JS, no framework, no site build step
+- 🔱 **Next observance first** - what it is, when it is and how many days away
+- 📜 **One continuous list** - upcoming dates grouped by month, running on into the next year
+- 🎛️ **Filters and years** - narrow to major nights, Bhairava, Ma Kali, Navaratri or eclipses, or open a whole year
+- 🌓 **Moon icons** - a simple moon or eclipse mark for each kind of date
+- 📅 **Subscribe or download** - a hosted feed that receives corrections, or an `.ics` file of the dates in view
+- 🔔 **Reminders** - calendar entries carry their own alerts, and eclipses sit at their exact time
+- 🔗 **Shareable dates** - every date has its own link
+- 🔒 **No account, no email** - fully client-side, no application analytics
+- ⚡ **Lightweight** - pure HTML / CSS / JS, no framework, no site build step
 
 ---
 
 ## 🖥️ Using calendar
 
-1. Visit **[calendar.jaikhyapaparampara.com](https://calendar.jaikhyapaparampara.com)** — or open `index.html` locally through any static server
-2. The hero states the next observance and how many days away it is; the ring shows all sixty-two lunations
-3. Click a year band to read that year, and a filter to narrow the list by observance type
-4. Click any date to open its observance sheet — tithi, practice, lunation, significance and sources
-5. Click **Export .ics** to download the current view and import it into your calendar app
+1. Visit **[calendar.jaikhyapaparampara.com](https://calendar.jaikhyapaparampara.com)**, or serve this folder with any static server.
+2. The red panel shows the next observance.
+3. Use the filters or the year menu to change the list.
+4. Select any date to read its details, add it to your calendar or share it.
+5. Subscribe to receive every date, or download the dates in view as a file.
 
 ---
 
 ## 🗂️ Project structure
 
 ```text
-├── index.html                    # Main page: hero, lunation ring, year bands, ledger, sheet
+├── index.html                    # Main page: next observance, date list, subscribe
 ├── privacy.html                  # Rendered privacy policy and disclaimer
 ├── 404.html                      # Styled not-found page
-├── style.css                     # All styles (design tokens at the top)
-├── app.js                        # Lunation maths, rendering, filtering, .ics export
+├── style.css                     # All styles (colours match jaikhyapaparampara.com)
+├── app.js                        # Dates, filtering, rendering, sharing, .ics export
 ├── events.json                   # Pre-generated event dataset (2026–2030)
-├── generate_events.js            # Script to regenerate events.json
+├── upasana-calendar.ics          # Pre-generated subscription feed
+├── generate_events.js            # Script to regenerate events.json and the feed
 ├── _headers                      # Cloudflare Pages security headers
 ├── wrangler.toml                 # Cloudflare Pages deployment config
 ├── robots.txt / sitemap.xml      # Crawler files
@@ -80,7 +84,7 @@ A free, no-account, fully static web tool for practitioners of **Bhairava Baba**
 │
 ├── tithis_2024_2030_basic.json   # Tithi source data
 ├── eclipses_2024_2030.json       # NASA eclipse source data
-├── special_days.json             # Amanta month names (2026–2030) + supplementary 2025 dates
+├── special_days.json             # Purnimanta month names (2026–2030) + supplementary 2025 dates
 ├── event_ids.json                # Frozen .ics UIDs for events shipped before Nov 2026
 └── DATA-AUDIT.md                 # Date audit: sources, corrections, ID policy, counts
 ```
@@ -95,7 +99,8 @@ To extend or update dataset:
 node generate_events.js
 ```
 
-This reads `tithis_2024_2030_basic.json`, `eclipses_2024_2030.json`, `special_days.json` (lunar month names) and `event_ids.json` (frozen `.ics` UIDs), then writes fresh `events.json`.
+This reads `tithis_2024_2030_basic.json`, `eclipses_2024_2030.json`, `special_days.json` (lunar month names) and `event_ids.json` (frozen `.ics` UIDs), then writes fresh `events.json` and `upasana-calendar.ics`.
+Update `FEED_STAMP` in the script whenever the data changes.
 Eclipse data sourced from NASA GSFC — see [ECLIPSE_DATA_SOURCES.md](ECLIPSE_DATA_SOURCES.md) for full attribution.
 Date corrections and their primary sources are recorded in [DATA-AUDIT.md](DATA-AUDIT.md).
 
@@ -105,10 +110,10 @@ Date corrections and their primary sources are recorded in [DATA-AUDIT.md](DATA-
 
 This repo includes a lightweight validation baseline for merge review:
 
-- Node unit tests for the date maths, lunation derivation, filtering and `.ics` folding
+- Node unit tests for the date maths, upcoming and year views, and `.ics` output
 - a data-integrity guard: one new moon per lunation, 28–31-day lunar intervals, nine-day Navaratri windows, unique UIDs and named Amavasya months
-- Playwright smoke flows for the five-year shape, year switching, filtering, the observance sheet and export
-- `@axe-core/playwright` coverage for the stable critical flow
+- Playwright smoke flows for the next observance, list, filters, years, sharing, downloads and load failure
+- `@axe-core/playwright` coverage for the calendar, privacy and not-found pages
 - four visual regression snapshots for stable UI surfaces
 - a main-page performance budget test
 - CI link checking on key entry pages

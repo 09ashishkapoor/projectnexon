@@ -68,7 +68,7 @@ test('one and only one new moon per lunation, with no duplicate dates', () => {
     assert.match(
       row.title,
       /^[A-Z][A-Za-z]+(?: Adhika)? Amavasya$/,
-      `${row.date} should be titled with its amanta lunar month, got "${row.title}"`,
+      `${row.date} should be titled with its purnimanta lunar month, got "${row.title}"`,
     );
   }
 });
@@ -114,4 +114,45 @@ test('every event id is unique and well formed', () => {
   for (const id of ids) {
     assert.match(id, /^upasana-cal-\d{4}@bhairava-kali-calendar$/, `unexpected id "${id}"`);
   }
+});
+
+test('Krishna Ashtami dates follow the IST sunrise rule (DATA-AUDIT.md section 7)', () => {
+  const dates = new Set(
+    datesFor('bhairava_ashtami'),
+  );
+  const moved = [
+    ['2026-03-12', '2026-03-11'],
+    ['2026-05-09', '2026-05-10'],
+    ['2026-11-01', '2026-11-02'],
+    ['2027-01-30', '2027-01-29'],
+    ['2027-04-28', '2027-04-29'],
+    ['2027-05-28', '2027-05-29'],
+    ['2027-10-22', '2027-10-23'],
+    ['2028-02-18', '2028-02-17'],
+    ['2028-04-16', '2028-04-17'],
+    ['2028-08-14', '2028-08-13'],
+    ['2029-01-08', '2029-01-07'],
+    ['2029-12-29', '2029-12-28'],
+    ['2030-04-24', '2030-04-25'],
+    ['2030-07-23', '2030-07-22'],
+    ['2030-10-19', '2030-10-20'],
+  ];
+  moved.forEach(([old, corrected]) => {
+    assert.ok(dates.has(corrected), `${corrected} is Ashtami at sunrise`);
+    assert.ok(!dates.has(old), `${old} is not the sunrise date`);
+  });
+});
+
+test('each year marks one Kalabhairava Jayanti and one Kali Puja', () => {
+  const datesTitled = (title) => EVENTS
+    .filter((event) => event.title === title && event.major)
+    .map((event) => event.date);
+  assert.deepEqual(
+    datesTitled('Kalabhairava Jayanti'),
+    ['2026-12-01', '2027-11-21', '2028-11-10', '2029-11-29', '2030-11-18'],
+  );
+  assert.deepEqual(
+    datesTitled('Kali Puja'),
+    ['2026-11-08', '2027-10-28', '2028-10-17', '2029-11-05', '2030-10-26'],
+  );
 });

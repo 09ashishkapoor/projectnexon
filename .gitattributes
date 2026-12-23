@@ -4,3 +4,5 @@
 *.js   text eol=lf
 *.css  text eol=lf
 *.html text eol=lf
+# RFC 5545 requires CRLF line endings, so never convert the calendar feed.
+*.ics  -text

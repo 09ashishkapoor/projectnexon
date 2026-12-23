@@ -10,7 +10,6 @@ test('homepage app shell stays within repo-specific performance budgets', async 
   await freezeCalendarNow(page);
   await page.goto('/', { waitUntil: 'networkidle' });
 
-  await expect(page.locator('#ring path')).toHaveCount(62);
   await expect(page.locator('.row').first()).toBeVisible();
 
   const metrics = await page.evaluate(() => {

@@ -12,19 +12,20 @@ This repo now uses a small validation baseline that is easy to review locally an
   - every Navaratri window is nine days and its label year matches its start date
   - every event id (`.ics` UID) is unique
 - add a single-browser Playwright baseline for the highest-value flows:
-  - the calendar shell draws the five-year ring, five year bands and a ledger year
-  - the year bands switch the ledger and expose pressed state
-  - the category filters scope the ledger
-  - passed dates stay collapsed until asked for
-  - the observance sheet traps focus, restores it, and inerting the page
+  - the next observance, including a Navaratri in progress and the end of the published data
+  - the list runs on across years, and filters and years scope it without losing keyboard focus
+  - dates open in place, and shared links open the right date
+  - downloads match the filter and year in view
+  - a failed data load can be retried
 - add `@axe-core/playwright` coverage for the most stable critical flow:
-  - the main calendar content
-  - the representative Bhairava observance sheet
+  - the calendar with a date open, and a year with passed dates
+  - the privacy and not-found pages
 - add only four visual snapshots for stable UI surfaces:
-  - masthead and hero
-  - year bands
-  - ledger header
-  - Bhairava observance sheet
+  - header
+  - next observance
+  - an open date
+  - a major night
+  - the phone layout
 - add a Playwright performance budget for the main page using repo-owned assets and local render timing
 - freeze browser time to `2026-04-13` during Playwright runs so the upcoming-event surface stays deterministic
 - add GitHub Actions for pull requests and pushes to `master`
@@ -35,15 +36,11 @@ This repo now uses a small validation baseline that is easy to review locally an
 
 `test/app.test.js` loads `app.js` in a `node:vm` sandbox with no `document`. The
 script exposes its pure helpers on `window.Upasana` and returns before touching
-the DOM, so the date maths, lunation derivation, filtering and `.ics` folding are
+the DOM, so the date maths, views and `.ics` output are
 tested directly — no simulated DOM, and no coupling to class names. Rendered
 behaviour is covered by the Playwright suite instead.
 
-Three of those tests are worth keeping honest:
-
-- every observance lands in exactly one lunation (no dropped or duplicated date)
-- every `.ics` line is at most 75 octets, including multi-byte titles
-- an interval longer than 32 days is flagged rather than silently accepted
+The generator reuses the same `buildICS` helper to write `upasana-calendar.ics`, and a test checks that both generated files match the source data.
 
 The separate `test/data-integrity.test.js` suite guards the data itself. It fails
 on the pre-audit `events.json` (missing May/June/October new moons, missing
@@ -101,8 +98,8 @@ This repo uses **Windows CI** for Playwright because the committed baselines wer
 
 ## Repo-specific notes
 
-- the snapshot targets deliberately avoid the entire full page because the long ledger adds noise without helping review
+- the snapshot targets deliberately avoid the entire full page because the long list adds noise without helping review
 - the browser tests pin the in-page date to `2026-04-13` so time-sensitive surfaces stay reproducible; at that date the next observance is the 17 April new moon
 - the performance test blocks third-party font requests so the budget reflects repo-owned assets instead of external network variability
-- smoke coverage focuses on reading the five-year shape, switching years, filtering, and exporting calendars because those are the highest-value user actions here
-- the observation sheet loads the murti photograph lazily, so its size is budgeted with a direct request rather than from the resource timeline
+- smoke coverage focuses on finding the next date, reading it, sharing it and saving it, because those are the highest-value user actions here
+- the murti photograph has its own size budget

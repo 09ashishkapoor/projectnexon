@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bhairava Baba and Ma Adya Mahakali Upasana Calendar</title>
-    <meta name="description" content="A focused upasana calendar for Bhairava Baba and Ma Adya Mahakali practitioners — sacred dates, Navaratri windows, and eclipse times through 2030, with calendar export.">
+    <meta name="description" content="A focused upasana calendar for Bhairava Baba and Ma Adya Mahakali practitioners: sacred dates, Navaratri windows, and eclipse times through 2030, with calendar export.">
     <meta name="author" content="Jai Khyapa Parampara">
-    <meta name="theme-color" content="#0E0D0C">
+    <meta name="theme-color" content="#0D0506">
     <link rel="canonical" href="https://calendar.jaikhyapaparampara.com/">
 
     <meta property="og:type" content="website">
@@ -29,11 +29,12 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/manifest.json">
+    <link rel="alternate" type="text/calendar" title="Upasana Calendar" href="/upasana-calendar.ics">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&family=Newsreader:opsz,wght@6..72,200;6..72,300&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Philosopher:wght@400;700&display=swap" rel="stylesheet">
 
     <script type="application/ld+json">
       {
@@ -42,9 +43,9 @@
         "@id": "https://calendar.jaikhyapaparampara.com/#webpage",
         "url": "https://calendar.jaikhyapaparampara.com/",
         "name": "Bhairava Baba and Ma Adya Mahakali Upasana Calendar",
-        "description": "A focused upasana calendar for Bhairava Baba and Ma Adya Mahakali practitioners — sacred lunar dates, Navaratri windows, and eclipse timings through 2030.",
+        "description": "A focused upasana calendar for Bhairava Baba and Ma Adya Mahakali practitioners: sacred lunar dates, Navaratri windows, and eclipse timings through 2030.",
         "inLanguage": "en",
-        "dateModified": "2026-11-14",
+        "dateModified": "2026-12-23",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://jaikhyapaparampara.com/#website",
@@ -63,99 +64,89 @@
 </head>
 <body>
 
-  <!-- MASTHEAD -->
-  <header class="masthead">
-    <h1><b>Upasana</b> <span>Bhairava Baba &amp; Ma Adya Mahakali</span></h1>
-    <p class="masthead-note">2026 — 2030 &nbsp;·&nbsp; <span id="masthead-count">all dates</span></p>
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <h1>Upasana Calendar</h1>
+        <p class="header-subtitle">Bhairava Baba and Ma Adya Mahakali</p>
+      </div>
+      <a class="home-link" href="https://jaikhyapaparampara.com">Jai Khyapa Parampara</a>
+    </div>
   </header>
 
   <noscript>
     <div class="noscript">
-      <p><strong>This calendar needs JavaScript to draw the lunation ring and the date list.</strong></p>
-      <p>Tithi dates follow the IST sunrise rule. To verify a date for your city, use
-        <a href="https://www.drikpanchang.com" target="_blank" rel="noopener">drikpanchang.com</a>.</p>
+      <p><strong>This page needs JavaScript to list the dates.</strong>
+        You can still <a href="upasana-calendar.ics">download every date as a calendar file</a>.</p>
     </div>
   </noscript>
 
-  <!-- HERO -->
-  <section class="hero" aria-labelledby="hero-name">
-    <div class="hero-main">
-      <p class="kicker" id="hero-kicker">Next observance</p>
-      <h2 class="hero-name" id="hero-name">Loading dates…</h2>
-      <p class="hero-when" id="hero-when"></p>
-      <p class="count"><span class="n" id="hero-count">—</span><span class="u" id="hero-count-unit">days away</span></p>
-      <p class="hero-what" id="hero-what"></p>
-      <div class="actions">
-        <button class="btn" id="hero-open" type="button">Read this observance</button>
-        <button class="btn ghost" id="export" type="button">Export .ics</button>
+  <main class="layout">
+    <div class="aside">
+      <section class="next" aria-labelledby="next-name">
+        <img class="murti" src="kali-medallion.webp" alt="Murti of Ma Kali" width="200" height="200">
+        <p class="next-when" id="next-when">Next observance</p>
+        <h2 id="next-name">Loading dates...</h2>
+        <p class="next-date" id="next-date"></p>
+        <p class="next-what" id="next-what"></p>
+        <div id="next-actions"></div>
+      </section>
+
+      <section class="keep" aria-labelledby="keep-title">
+        <h2 id="keep-title">Subscribe to every date</h2>
+        <p>See all observances in your own calendar. Corrections arrive on their own.</p>
+        <div class="actions">
+          <a class="btn" id="subscribe-google" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fcalendar.jaikhyapaparampara.com%2Fupasana-calendar.ics">Google Calendar</a>
+          <a class="btn ghost" id="subscribe-app" href="webcal://calendar.jaikhyapaparampara.com/upasana-calendar.ics">Apple or Outlook</a>
+        </div>
+        <details class="reminders">
+          <summary>How reminders work</summary>
+          <p>Each date comes with a reminder at 6 pm the evening before. Eclipses remind you a day before and an hour before.</p>
+          <p><strong>iPhone:</strong> when you subscribe, leave "Remove Alarms" turned off.</p>
+          <p><strong>Google Calendar</strong> usually ignores reminders from other calendars. On a computer, open Settings, choose this calendar, then add a notification for events and all-day events.</p>
+        </details>
+        <p class="file">Prefer a file? This follows the filter and year you choose.</p>
+        <button class="btn ghost" id="download" type="button" disabled>Download these dates</button>
+      </section>
+    </div>
+
+    <section class="dates" aria-labelledby="list-title">
+      <div class="list-head">
+        <h2 id="list-title">Coming up</h2>
+        <select id="year" aria-label="Choose upcoming dates or a year" autocomplete="off" disabled>
+          <option value="">Upcoming</option>
+        </select>
       </div>
-    </div>
-    <div class="ringwrap">
-      <svg id="ring" viewBox="0 0 400 400" role="group"
-           aria-label="Five-year lunation ring: every new moon in the calendar, each wedge sized by its real length in days. The year labels select that year's ledger."></svg>
-    </div>
-    <p class="hero-note"><span id="hero-note">Every wedge is one lunation, drawn to its real length. A double-wide wedge is an interval the data has no new moon in.</span></p>
-  </section>
-
-  <!-- YEAR BANDS -->
-  <section class="bands" aria-label="Five year overview">
-    <div class="bandhead">
-      <h2>The shape of five years</h2>
-      <p id="band-note">click a year to read it</p>
-    </div>
-    <div id="bands"></div>
-  </section>
-
-  <!-- LEDGER -->
-  <main class="ledger" id="ledger">
-    <div class="yearhead">
-      <h2 id="year-label">2026</h2>
-      <span id="year-meta" role="status" aria-live="polite"></span>
-      <div class="tabbar" id="tabs" role="group" aria-label="Filter by observance type"></div>
-    </div>
-    <div id="ledger-body">
-      <p class="empty">Loading dates…</p>
-    </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter by observance">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="major" aria-pressed="false">Major nights</button>
+        <button class="chip" type="button" data-filter="bhairava_ashtami" aria-pressed="false">Bhairava</button>
+        <button class="chip" type="button" data-filter="kali_amavasya" aria-pressed="false">Ma Kali</button>
+        <button class="chip" type="button" data-filter="navaratri" aria-pressed="false">Navaratri</button>
+        <button class="chip" type="button" data-filter="eclipse" aria-pressed="false">Eclipses</button>
+      </div>
+      <p class="list-count" id="list-count" role="status"></p>
+      <div id="dates"></div>
+      <button class="btn ghost" id="more" type="button" hidden>Show more dates</button>
+    </section>
   </main>
 
-  <footer class="tail">
-    <p class="tail-line">
-      Tithi dates follow the <strong>IST sunrise rule</strong> (standard Indian panchanga). Practitioners
-      outside India may need to observe some tithis one day earlier — verify at
-      <a href="https://www.drikpanchang.com" target="_blank" rel="noopener">drikpanchang.com</a> with your
-      city selected. Eclipse entries show the greatest-eclipse time in IST and UTC.
-    </p>
-    <p class="tail-links">
-      <a href="https://jaikhyapaparampara.com" target="_blank" rel="noopener">Jai Khyapa Parampara</a>
-      <span>·</span>
-      <a href="privacy.html">Privacy &amp; disclaimer</a>
-      <span>·</span>
-      <a href="https://eclipse.gsfc.nasa.gov/eclipse.html" target="_blank" rel="noopener">Eclipse data: NASA</a>
-      <span>·</span>
-      <a href="https://github.com/09ashishkapoor/projectnexon" target="_blank" rel="noopener">Source (MIT)</a>
-    </p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        Tithi dates follow the <strong>IST sunrise rule</strong>. Outside India, some tithis may fall a day
+        earlier or later, so check <a href="https://www.drikpanchang.com" target="_blank" rel="noopener">drikpanchang.com</a>
+        with your city selected.
+      </p>
+      <p class="footer-links">
+        <a href="privacy.html">Privacy and disclaimer</a>
+        <a href="https://eclipse.gsfc.nasa.gov/eclipse.html" target="_blank" rel="noopener">Eclipse data: NASA</a>
+        <a href="https://github.com/09ashishkapoor/projectnexon" target="_blank" rel="noopener">Source (MIT)</a>
+      </p>
+    </div>
   </footer>
 
-  <!-- OBSERVANCE SHEET -->
-  <div class="detail" id="detail" hidden>
-    <div class="scrim" id="d-scrim"></div>
-    <div class="leaf" role="dialog" aria-modal="true" aria-labelledby="d-title">
-      <button class="close" id="d-close" type="button" aria-label="Close observance">×</button>
-      <div class="leaf-head">
-        <img class="leaf-med" id="d-med" src="kali-medallion.webp" alt="" width="88" height="88" loading="lazy">
-        <p class="leaf-kind" id="d-kind"></p>
-        <h3 id="d-title"></h3>
-        <p class="leaf-date" id="d-date"></p>
-      </div>
-      <dl class="facts" id="d-facts"></dl>
-      <p class="leaf-lede" id="d-desc"></p>
-      <p class="leaf-sig" id="d-sig"></p>
-      <div class="leaf-src" id="d-src"></div>
-      <div class="leaf-foot">
-        <button class="btn" id="d-ics" type="button">Add this date to your calendar</button>
-      </div>
-    </div>
-  </div>
+  <p class="status" id="status" role="status"></p>
 
   <script src="app.js"></script>
 </body>
