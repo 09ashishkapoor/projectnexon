@@ -1,0 +1,3263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jai Khyapa Parampara//Upasana Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Upasana Calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:upasana-cal-0001@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0059@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:Magha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0119@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260128
+SUMMARY:Magha Gupt Navaratri 2026
+DESCRIPTION:The hidden nine nights of the Magha lunar month dedicated to th
+ e ten Mahavidyas.\n\nOne of the four Gupt (hidden/secret) Navaratris\, fal
+ ling in the Magha Shukla Paksha. This Navaratri is especially suited for t
+ antric sadhana and worship of the Dasha Mahavidyas\, with Ma Kali primary 
+ among them. It is considered less publicly observed but highly potent for 
+ intensive inner practice.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Gupt Navaratri 2026 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0002@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0060@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Phalguna Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Phalguna Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0139@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20260217T121200Z
+SUMMARY:Annular Solar Eclipse
+DESCRIPTION:Annular solar eclipse. Greatest eclipse 17 Feb 2026\, 17:42 IST
+  (17 Feb 2026\, 12:12 UTC). Visible: Southern Argentina and Chile\, Southe
+ rn Africa\, Antarctica. For timings in your region\, check NASA or a local
+  source.\n\nSolar eclipses mark powerful solar-lunar conjunctions consider
+ ed transformative in tantric practice. Many practitioners observe silence\
+ , brahmacharya\, and intensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Annular Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Annular Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0140@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20260303T113400Z
+SUMMARY:Total Lunar Eclipse
+DESCRIPTION:Total lunar eclipse. Greatest eclipse 3 Mar 2026\, 17:04 IST (3
+  Mar 2026\, 11:34 UTC). Visible: East Asia\, Australia\, Pacific\, America
+ s. For timings in your region\, check NASA or a local source.\n\nLunar ecl
+ ipses are considered auspicious times for inner practice\, especially Kali
+  and Bhairava upasana. The period of totality or penumbra is traditional f
+ or japa\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Total Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0003@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0061@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:Chaitra Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0120@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260328
+SUMMARY:Chaitra Navaratri 2026
+DESCRIPTION:The nine nights of spring\, beginning on the Hindu New Year.\n\
+ nChaitra Navaratri marks the beginning of the new Hindu lunar year. The ni
+ ne nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada wit
+ h Kalasha Sthapana\; Day 9 is Ram Navami\, celebrated as the birth of Lord
+  Rama. For Shakta practitioners\, fierce Devi forms are honored each night
+ .
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Navaratri 2026 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0004@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0062@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Vaishakha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Vaishakha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0005@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0168@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:Jyeshtha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Jyeshtha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0006@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0063@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:Jyeshtha Adhika Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Jyeshtha Adhika Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0007@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0064@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Ashadha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0121@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260724
+SUMMARY:Ashadha Gupt Navaratri 2026
+DESCRIPTION:The hidden nine nights of the Ashadha lunar month.\n\nThe Ashad
+ ha Gupt Navaratri falls in the Ashadha Shukla Paksha\, around the summer s
+ olstice. Like Magha Gupt Navaratri\, it is considered ideal for Dasha Maha
+ vidya sadhana and tantric worship. Less observed publicly\, these nine nig
+ hts are considered especially auspicious for Kali\, Tara\, and Chhinnamast
+ a practices.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Gupt Navaratri 2026 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0163@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0065@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:Shravana Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Shravana Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0141@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20260812T174600Z
+SUMMARY:Total Solar Eclipse
+DESCRIPTION:Total solar eclipse. Greatest eclipse 12 Aug 2026\, 23:16 IST (
+ 12 Aug 2026\, 17:46 UTC). Visible: Northern North America\, Western Africa
+ \, Europe. For timings in your region\, check NASA or a local source.\n\nS
+ olar eclipses mark powerful solar-lunar conjunctions considered transforma
+ tive in tantric practice. Many practitioners observe silence\, brahmachary
+ a\, and intensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Total Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0142@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20260828T041300Z
+SUMMARY:Partial Lunar Eclipse
+DESCRIPTION:Partial lunar eclipse. Greatest eclipse 28 Aug 2026\, 09:43 IST
+  (28 Aug 2026\, 04:13 UTC). Visible: East Pacific\, Americas\, Europe\, Af
+ rica. For timings in your region\, check NASA or a local source.\n\nLunar 
+ eclipses are considered auspicious times for inner practice\, especially K
+ ali and Bhairava upasana. The period of totality or penumbra is traditiona
+ l for japa\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Partial Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0164@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0066@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Bhadrapada Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Bhadrapada Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0008@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0067@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Ashwina Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashwina Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0122@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261020
+SUMMARY:Sharad Navaratri 2026
+DESCRIPTION:The most widely observed nine nights in Ashwin\, culminating in
+  Dussehra.\n\nThe most celebrated of the four Navaratris\, falling in Ashw
+ in Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga\, 
+ Lakshmi\, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) ar
+ e celebrated as Durga Puja\, and Day 10 is Vijaya Dashami/Dussehra\, the v
+ ictory of Devi over Mahishasura.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Sharad Navaratri 2026 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0009@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0172@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Kali Puja
+DESCRIPTION:The great night of Ma Kali\, worshipped at midnight on Kartika 
+ Amavasya.\n\nKali Puja is kept through the night of Kartika Amavasya\, the
+  same new moon as Diwali. Worship centres on midnight\, so this date is th
+ e night when Amavasya is present at midnight in India\, even when Amavasya
+  at sunrise falls on the next day.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kali Puja is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0068@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Kartika Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kartika Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0010@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Kalabhairava Jayanti
+DESCRIPTION:The appearance day of Kalabhairava\, the most important Bhairav
+ a Ashtami of the year.\n\nKalabhairava Jayanti falls on the Krishna Paksha
+  Ashtami of Margashirsha. Fasting\, night vigil\, and recitation of Bhaira
+ va 1000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kalabhairava Jayanti is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0069@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Margashirsha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Margashirsha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0011@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0070@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Pausha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Pausha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0012@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0071@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Magha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0143@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20270206T160000Z
+SUMMARY:Annular Solar Eclipse
+DESCRIPTION:Annular solar eclipse. Greatest eclipse 6 Feb 2027\, 21:30 IST 
+ (6 Feb 2027\, 16:00 UTC). Visible: South America\, Antarctica\, Western an
+ d Southern Africa. For timings in your region\, check NASA or a local sour
+ ce.\n\nSolar eclipses mark powerful solar-lunar conjunctions considered tr
+ ansformative in tantric practice. Many practitioners observe silence\, bra
+ hmacharya\, and intensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Annular Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Annular Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0123@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270216
+SUMMARY:Magha Gupt Navaratri 2027
+DESCRIPTION:The hidden nine nights of the Magha lunar month dedicated to th
+ e ten Mahavidyas.\n\nOne of the four Gupt (hidden/secret) Navaratris\, fal
+ ling in the Magha Shukla Paksha. This Navaratri is especially suited for t
+ antric sadhana and worship of the Dasha Mahavidyas\, with Ma Kali primary 
+ among them. It is considered less publicly observed but highly potent for 
+ intensive inner practice.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Gupt Navaratri 2027 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0144@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20270220T231300Z
+SUMMARY:Penumbral Lunar Eclipse
+DESCRIPTION:Penumbral lunar eclipse. Greatest eclipse 21 Feb 2027\, 04:43 I
+ ST (20 Feb 2027\, 23:13 UTC). Visible: Americas\, Europe\, Africa\, Asia. 
+ For timings in your region\, check NASA or a local source.\n\nLunar eclips
+ es are considered auspicious times for inner practice\, especially Kali an
+ d Bhairava upasana. The period of totality or penumbra is traditional for 
+ japa\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Penumbral Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Penumbral Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0165@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0072@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Phalguna Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Phalguna Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0013@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0073@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Chaitra Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0124@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270416
+SUMMARY:Chaitra Navaratri 2027
+DESCRIPTION:The nine nights of spring\, beginning on the Hindu New Year.\n\
+ nChaitra Navaratri marks the beginning of the new Hindu lunar year. The ni
+ ne nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada wit
+ h Kalasha Sthapana\; Day 9 is Ram Navami\, celebrated as the birth of Lord
+  Rama. For Shakta practitioners\, fierce Devi forms are honored each night
+ .
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Navaratri 2027 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0014@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0074@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Vaishakha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Vaishakha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0015@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0169@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Jyeshtha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Jyeshtha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0016@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0075@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Ashadha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0125@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270713
+SUMMARY:Ashadha Gupt Navaratri 2027
+DESCRIPTION:The hidden nine nights of the Ashadha lunar month.\n\nThe Ashad
+ ha Gupt Navaratri falls in the Ashadha Shukla Paksha\, around the summer s
+ olstice. Like Magha Gupt Navaratri\, it is considered ideal for Dasha Maha
+ vidya sadhana and tantric worship. Less observed publicly\, these nine nig
+ hts are considered especially auspicious for Kali\, Tara\, and Chhinnamast
+ a practices.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Gupt Navaratri 2027 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0145@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20270718T160300Z
+SUMMARY:Penumbral Lunar Eclipse
+DESCRIPTION:Penumbral lunar eclipse. Greatest eclipse 18 Jul 2027\, 21:33 I
+ ST (18 Jul 2027\, 16:03 UTC). Visible: East Africa\, Asia\, Australia\, Pa
+ cific. For timings in your region\, check NASA or a local source.\n\nLunar
+  eclipses are considered auspicious times for inner practice\, especially 
+ Kali and Bhairava upasana. The period of totality or penumbra is tradition
+ al for japa\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Penumbral Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Penumbral Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0018@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0076@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Shravana Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Shravana Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0146@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20270802T100700Z
+SUMMARY:Total Solar Eclipse
+DESCRIPTION:Total solar eclipse. Greatest eclipse 2 Aug 2027\, 15:37 IST (2
+  Aug 2027\, 10:07 UTC). Visible: Africa\, Europe\, Middle East\, Western a
+ nd Southern Asia. For timings in your region\, check NASA or a local sourc
+ e.\n\nSolar eclipses mark powerful solar-lunar conjunctions considered tra
+ nsformative in tantric practice. Many practitioners observe silence\, brah
+ macharya\, and intensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Total Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0147@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20270817T071400Z
+SUMMARY:Penumbral Lunar Eclipse
+DESCRIPTION:Penumbral lunar eclipse. Greatest eclipse 17 Aug 2027\, 12:44 I
+ ST (17 Aug 2027\, 07:14 UTC). Visible: Pacific\, Americas. For timings in 
+ your region\, check NASA or a local source.\n\nLunar eclipses are consider
+ ed auspicious times for inner practice\, especially Kali and Bhairava upas
+ ana. The period of totality or penumbra is traditional for japa\, meditati
+ on\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Penumbral Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Penumbral Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0166@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0077@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Bhadrapada Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Bhadrapada Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0019@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0078@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Ashwina Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashwina Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0126@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271009
+SUMMARY:Sharad Navaratri 2027
+DESCRIPTION:The most widely observed nine nights in Ashwin\, culminating in
+  Dussehra.\n\nThe most celebrated of the four Navaratris\, falling in Ashw
+ in Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga\, 
+ Lakshmi\, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) ar
+ e celebrated as Durga Puja\, and Day 10 is Vijaya Dashami/Dussehra\, the v
+ ictory of Devi over Mahishasura.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Sharad Navaratri 2027 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0020@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0173@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Kali Puja
+DESCRIPTION:The great night of Ma Kali\, worshipped at midnight on Kartika 
+ Amavasya.\n\nKali Puja is kept through the night of Kartika Amavasya\, the
+  same new moon as Diwali. Worship centres on midnight\, so this date is th
+ e night when Amavasya is present at midnight in India\, even when Amavasya
+  at sunrise falls on the next day.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kali Puja is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0079@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Kartika Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kartika Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0021@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Kalabhairava Jayanti
+DESCRIPTION:The appearance day of Kalabhairava\, the most important Bhairav
+ a Ashtami of the year.\n\nKalabhairava Jayanti falls on the Krishna Paksha
+  Ashtami of Margashirsha. Fasting\, night vigil\, and recitation of Bhaira
+ va 1000 names or Kalabhairava Ashtakam are traditional practices. Panchang
+ s that go by the evening list it one day earlier\, on 20 Nov 2027.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kalabhairava Jayanti is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0080@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Margashirsha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Margashirsha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0022@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0081@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Pausha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Pausha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0148@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20280112T041300Z
+SUMMARY:Partial Lunar Eclipse
+DESCRIPTION:Partial lunar eclipse. Greatest eclipse 12 Jan 2028\, 09:43 IST
+  (12 Jan 2028\, 04:13 UTC). Visible: Americas\, Europe\, Africa. For timin
+ gs in your region\, check NASA or a local source.\n\nLunar eclipses are co
+ nsidered auspicious times for inner practice\, especially Kali and Bhairav
+ a upasana. The period of totality or penumbra is traditional for japa\, me
+ ditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Partial Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0023@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0082@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Magha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0149@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20280126T150800Z
+SUMMARY:Annular Solar Eclipse
+DESCRIPTION:Annular solar eclipse. Greatest eclipse 26 Jan 2028\, 20:38 IST
+  (26 Jan 2028\, 15:08 UTC). Visible: Eastern North America\, Central and S
+ outh America\, Western Europe\, Northwest Africa. For timings in your regi
+ on\, check NASA or a local source.\n\nSolar eclipses mark powerful solar-l
+ unar conjunctions considered transformative in tantric practice. Many prac
+ titioners observe silence\, brahmacharya\, and intensified sadhana during 
+ this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Annular Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Annular Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0127@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280205
+SUMMARY:Magha Gupt Navaratri 2028
+DESCRIPTION:The hidden nine nights of the Magha lunar month dedicated to th
+ e ten Mahavidyas.\n\nOne of the four Gupt (hidden/secret) Navaratris\, fal
+ ling in the Magha Shukla Paksha. This Navaratri is especially suited for t
+ antric sadhana and worship of the Dasha Mahavidyas\, with Ma Kali primary 
+ among them. It is considered less publicly observed but highly potent for 
+ intensive inner practice.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Gupt Navaratri 2028 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0024@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280217
+DTEND;VALUE=DATE:20280218
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0083@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:Phalguna Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Phalguna Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0025@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280318
+DTEND;VALUE=DATE:20280319
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0084@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280326
+DTEND;VALUE=DATE:20280327
+SUMMARY:Chaitra Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0128@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280405
+SUMMARY:Chaitra Navaratri 2028
+DESCRIPTION:The nine nights of spring\, beginning on the Hindu New Year.\n\
+ nChaitra Navaratri marks the beginning of the new Hindu lunar year. The ni
+ ne nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada wit
+ h Kalasha Sthapana\; Day 9 is Ram Navami\, celebrated as the birth of Lord
+  Rama. For Shakta practitioners\, fierce Devi forms are honored each night
+ .
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Navaratri 2028 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0026@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0085@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280424
+DTEND;VALUE=DATE:20280425
+SUMMARY:Vaishakha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Vaishakha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0027@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280516
+DTEND;VALUE=DATE:20280517
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0086@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280524
+DTEND;VALUE=DATE:20280525
+SUMMARY:Jyeshtha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Jyeshtha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0028@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0087@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280622
+DTEND;VALUE=DATE:20280623
+SUMMARY:Ashadha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0129@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280623
+DTEND;VALUE=DATE:20280702
+SUMMARY:Ashadha Gupt Navaratri 2028
+DESCRIPTION:The hidden nine nights of the Ashadha lunar month.\n\nThe Ashad
+ ha Gupt Navaratri falls in the Ashadha Shukla Paksha\, around the summer s
+ olstice. Like Magha Gupt Navaratri\, it is considered ideal for Dasha Maha
+ vidya sadhana and tantric worship. Less observed publicly\, these nine nig
+ hts are considered especially auspicious for Kali\, Tara\, and Chhinnamast
+ a practices.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Gupt Navaratri 2028 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0150@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20280706T182000Z
+SUMMARY:Partial Lunar Eclipse
+DESCRIPTION:Partial lunar eclipse. Greatest eclipse 6 Jul 2028\, 23:50 IST 
+ (6 Jul 2028\, 18:20 UTC). Visible: Europe\, Africa\, Asia\, Australia. For
+  timings in your region\, check NASA or a local source.\n\nLunar eclipses 
+ are considered auspicious times for inner practice\, especially Kali and B
+ hairava upasana. The period of totality or penumbra is traditional for jap
+ a\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Partial Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0029@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280715
+DTEND;VALUE=DATE:20280716
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0088@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
+SUMMARY:Shravana Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Shravana Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0151@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20280722T025600Z
+SUMMARY:Total Solar Eclipse
+DESCRIPTION:Total solar eclipse. Greatest eclipse 22 Jul 2028\, 08:26 IST (
+ 22 Jul 2028\, 02:56 UTC). Visible: Southeast Asia\, East Indies\, Australi
+ a\, New Zealand. For timings in your region\, check NASA or a local source
+ .\n\nSolar eclipses mark powerful solar-lunar conjunctions considered tran
+ sformative in tantric practice. Many practitioners observe silence\, brahm
+ acharya\, and intensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Total Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0030@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0089@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+SUMMARY:Bhadrapada Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Bhadrapada Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0031@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280912
+DTEND;VALUE=DATE:20280913
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0090@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+SUMMARY:Ashwina Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashwina Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0130@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280928
+SUMMARY:Sharad Navaratri 2028
+DESCRIPTION:The most widely observed nine nights in Ashwin\, culminating in
+  Dussehra.\n\nThe most celebrated of the four Navaratris\, falling in Ashw
+ in Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga\, 
+ Lakshmi\, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) ar
+ e celebrated as Durga Puja\, and Day 10 is Vijaya Dashami/Dussehra\, the v
+ ictory of Devi over Mahishasura.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Sharad Navaratri 2028 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0032@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281011
+DTEND;VALUE=DATE:20281012
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0174@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Kali Puja
+DESCRIPTION:The great night of Ma Kali\, worshipped at midnight on Kartika 
+ Amavasya.\n\nKali Puja is kept through the night of Kartika Amavasya\, the
+  same new moon as Diwali. Worship centres on midnight\, so this date is th
+ e night when Amavasya is present at midnight in India\, even when Amavasya
+  at sunrise falls on the next day.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kali Puja is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0091@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+SUMMARY:Kartika Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kartika Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0033@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281110
+DTEND;VALUE=DATE:20281111
+SUMMARY:Kalabhairava Jayanti
+DESCRIPTION:The appearance day of Kalabhairava\, the most important Bhairav
+ a Ashtami of the year.\n\nKalabhairava Jayanti falls on the Krishna Paksha
+  Ashtami of Margashirsha. Fasting\, night vigil\, and recitation of Bhaira
+ va 1000 names or Kalabhairava Ashtakam are traditional practices. Panchang
+ s that go by the evening list it one day earlier\, on 9 Nov 2028.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kalabhairava Jayanti is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0092@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281116
+DTEND;VALUE=DATE:20281117
+SUMMARY:Margashirsha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Margashirsha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0034@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281209
+DTEND;VALUE=DATE:20281210
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0093@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+SUMMARY:Pausha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Pausha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0152@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20281231T165200Z
+SUMMARY:Total Lunar Eclipse
+DESCRIPTION:Total lunar eclipse. Greatest eclipse 31 Dec 2028\, 22:22 IST (
+ 31 Dec 2028\, 16:52 UTC). Visible: Europe\, Africa\, Asia\, Australia\, Pa
+ cific. For timings in your region\, check NASA or a local source.\n\nLunar
+  eclipses are considered auspicious times for inner practice\, especially 
+ Kali and Bhairava upasana. The period of totality or penumbra is tradition
+ al for japa\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Total Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0035@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290107
+DTEND;VALUE=DATE:20290108
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0094@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:Magha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0153@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20290114T171300Z
+SUMMARY:Partial Solar Eclipse
+DESCRIPTION:Partial solar eclipse. Greatest eclipse 14 Jan 2029\, 22:43 IST
+  (14 Jan 2029\, 17:13 UTC). Visible: North America\, Central America. For 
+ timings in your region\, check NASA or a local source.\n\nSolar eclipses m
+ ark powerful solar-lunar conjunctions considered transformative in tantric
+  practice. Many practitioners observe silence\, brahmacharya\, and intensi
+ fied sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Partial Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0131@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290115
+DTEND;VALUE=DATE:20290124
+SUMMARY:Magha Gupt Navaratri 2029
+DESCRIPTION:The hidden nine nights of the Magha lunar month dedicated to th
+ e ten Mahavidyas.\n\nOne of the four Gupt (hidden/secret) Navaratris\, fal
+ ling in the Magha Shukla Paksha. This Navaratri is especially suited for t
+ antric sadhana and worship of the Dasha Mahavidyas\, with Ma Kali primary 
+ among them. It is considered less publicly observed but highly potent for 
+ intensive inner practice.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Gupt Navaratri 2029 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0036@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290206
+DTEND;VALUE=DATE:20290207
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0095@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:Phalguna Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Phalguna Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0167@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290307
+DTEND;VALUE=DATE:20290308
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0096@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290315
+DTEND;VALUE=DATE:20290316
+SUMMARY:Chaitra Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0037@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290406
+DTEND;VALUE=DATE:20290407
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0097@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290414
+SUMMARY:Chaitra Adhika Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Adhika Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0132@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290414
+DTEND;VALUE=DATE:20290423
+SUMMARY:Chaitra Navaratri 2029
+DESCRIPTION:The nine nights of spring\, beginning on the Hindu New Year.\n\
+ nChaitra Navaratri marks the beginning of the new Hindu lunar year. The ni
+ ne nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada wit
+ h Kalasha Sthapana\; Day 9 is Ram Navami\, celebrated as the birth of Lord
+  Rama. For Shakta practitioners\, fierce Devi forms are honored each night
+ .
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Navaratri 2029 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0038@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290505
+DTEND;VALUE=DATE:20290506
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0099@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290513
+DTEND;VALUE=DATE:20290514
+SUMMARY:Vaishakha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Vaishakha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0039@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290604
+DTEND;VALUE=DATE:20290605
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0100@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290612
+DTEND;VALUE=DATE:20290613
+SUMMARY:Jyeshtha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Jyeshtha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0154@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20290612T040500Z
+SUMMARY:Partial Solar Eclipse
+DESCRIPTION:Partial solar eclipse. Greatest eclipse 12 Jun 2029\, 09:35 IST
+  (12 Jun 2029\, 04:05 UTC). Visible: Arctic\, Scandinavia\, Alaska\, North
+ ern Asia\, Northern Canada. For timings in your region\, check NASA or a l
+ ocal source.\n\nSolar eclipses mark powerful solar-lunar conjunctions cons
+ idered transformative in tantric practice. Many practitioners observe sile
+ nce\, brahmacharya\, and intensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Partial Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0155@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20290626T032200Z
+SUMMARY:Total Lunar Eclipse
+DESCRIPTION:Total lunar eclipse. Greatest eclipse 26 Jun 2029\, 08:52 IST (
+ 26 Jun 2029\, 03:22 UTC). Visible: Americas\, Europe\, Africa\, Middle Eas
+ t. For timings in your region\, check NASA or a local source.\n\nLunar ecl
+ ipses are considered auspicious times for inner practice\, especially Kali
+  and Bhairava upasana. The period of totality or penumbra is traditional f
+ or japa\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Total Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0040@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290704
+DTEND;VALUE=DATE:20290705
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0101@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290711
+DTEND;VALUE=DATE:20290712
+SUMMARY:Ashadha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0156@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20290711T153600Z
+SUMMARY:Partial Solar Eclipse
+DESCRIPTION:Partial solar eclipse. Greatest eclipse 11 Jul 2029\, 21:06 IST
+  (11 Jul 2029\, 15:36 UTC). Visible: Southern Chile\, Southern Argentina. 
+ For timings in your region\, check NASA or a local source.\n\nSolar eclips
+ es mark powerful solar-lunar conjunctions considered transformative in tan
+ tric practice. Many practitioners observe silence\, brahmacharya\, and int
+ ensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Partial Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0133@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290712
+DTEND;VALUE=DATE:20290721
+SUMMARY:Ashadha Gupt Navaratri 2029
+DESCRIPTION:The hidden nine nights of the Ashadha lunar month.\n\nThe Ashad
+ ha Gupt Navaratri falls in the Ashadha Shukla Paksha\, around the summer s
+ olstice. Like Magha Gupt Navaratri\, it is considered ideal for Dasha Maha
+ vidya sadhana and tantric worship. Less observed publicly\, these nine nig
+ hts are considered especially auspicious for Kali\, Tara\, and Chhinnamast
+ a practices.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Gupt Navaratri 2029 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0041@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290803
+DTEND;VALUE=DATE:20290804
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0102@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290810
+DTEND;VALUE=DATE:20290811
+SUMMARY:Shravana Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Shravana Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0042@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0103@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290908
+DTEND;VALUE=DATE:20290909
+SUMMARY:Bhadrapada Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Bhadrapada Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0043@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291001
+DTEND;VALUE=DATE:20291002
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0170@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291007
+DTEND;VALUE=DATE:20291008
+SUMMARY:Ashwina Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashwina Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0134@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291008
+DTEND;VALUE=DATE:20291017
+SUMMARY:Sharad Navaratri 2029
+DESCRIPTION:The most widely observed nine nights in Ashwin\, culminating in
+  Dussehra.\n\nThe most celebrated of the four Navaratris\, falling in Ashw
+ in Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga\, 
+ Lakshmi\, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) ar
+ e celebrated as Durga Puja\, and Day 10 is Vijaya Dashami/Dussehra\, the v
+ ictory of Devi over Mahishasura.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Sharad Navaratri 2029 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0044@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291030
+DTEND;VALUE=DATE:20291031
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0175@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:Kali Puja
+DESCRIPTION:The great night of Ma Kali\, worshipped at midnight on Kartika 
+ Amavasya.\n\nKali Puja is kept through the night of Kartika Amavasya\, the
+  same new moon as Diwali. Worship centres on midnight\, so this date is th
+ e night when Amavasya is present at midnight in India\, even when Amavasya
+  at sunrise falls on the next day.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kali Puja is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0104@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291106
+DTEND;VALUE=DATE:20291107
+SUMMARY:Kartika Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kartika Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0045@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291129
+DTEND;VALUE=DATE:20291130
+SUMMARY:Kalabhairava Jayanti
+DESCRIPTION:The appearance day of Kalabhairava\, the most important Bhairav
+ a Ashtami of the year.\n\nKalabhairava Jayanti falls on the Krishna Paksha
+  Ashtami of Margashirsha. Fasting\, night vigil\, and recitation of Bhaira
+ va 1000 names or Kalabhairava Ashtakam are traditional practices. Panchang
+ s that go by the evening list it one day earlier\, on 28 Nov 2029.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kalabhairava Jayanti is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0105@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291205
+DTEND;VALUE=DATE:20291206
+SUMMARY:Margashirsha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Margashirsha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0157@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20291205T150300Z
+SUMMARY:Partial Solar Eclipse
+DESCRIPTION:Partial solar eclipse. Greatest eclipse 5 Dec 2029\, 20:33 IST 
+ (5 Dec 2029\, 15:03 UTC). Visible: Southern Argentina\, Southern Chile\, A
+ ntarctica. For timings in your region\, check NASA or a local source.\n\nS
+ olar eclipses mark powerful solar-lunar conjunctions considered transforma
+ tive in tantric practice. Many practitioners observe silence\, brahmachary
+ a\, and intensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Partial Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0158@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20291220T224200Z
+SUMMARY:Total Lunar Eclipse
+DESCRIPTION:Total lunar eclipse. Greatest eclipse 21 Dec 2029\, 04:12 IST (
+ 20 Dec 2029\, 22:42 UTC). Visible: Americas\, Europe\, Africa\, Asia. For 
+ timings in your region\, check NASA or a local source.\n\nLunar eclipses a
+ re considered auspicious times for inner practice\, especially Kali and Bh
+ airava upasana. The period of totality or penumbra is traditional for japa
+ \, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Total Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0046@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20291228
+DTEND;VALUE=DATE:20291229
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0106@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300104
+DTEND;VALUE=DATE:20300105
+SUMMARY:Pausha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Pausha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0047@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300127
+DTEND;VALUE=DATE:20300128
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0107@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300202
+DTEND;VALUE=DATE:20300203
+SUMMARY:Magha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0135@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300203
+DTEND;VALUE=DATE:20300212
+SUMMARY:Magha Gupt Navaratri 2030
+DESCRIPTION:The hidden nine nights of the Magha lunar month dedicated to th
+ e ten Mahavidyas.\n\nOne of the four Gupt (hidden/secret) Navaratris\, fal
+ ling in the Magha Shukla Paksha. This Navaratri is especially suited for t
+ antric sadhana and worship of the Dasha Mahavidyas\, with Ma Kali primary 
+ among them. It is considered less publicly observed but highly potent for 
+ intensive inner practice.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Magha Gupt Navaratri 2030 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0048@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300225
+DTEND;VALUE=DATE:20300226
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0108@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300304
+DTEND;VALUE=DATE:20300305
+SUMMARY:Phalguna Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Phalguna Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0049@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300326
+DTEND;VALUE=DATE:20300327
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0109@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300402
+DTEND;VALUE=DATE:20300403
+SUMMARY:Chaitra Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0136@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300403
+DTEND;VALUE=DATE:20300412
+SUMMARY:Chaitra Navaratri 2030
+DESCRIPTION:The nine nights of spring\, beginning on the Hindu New Year.\n\
+ nChaitra Navaratri marks the beginning of the new Hindu lunar year. The ni
+ ne nights honor Devi in her nine forms (Navadurga). Day 1 is Pratipada wit
+ h Kalasha Sthapana\; Day 9 is Ram Navami\, celebrated as the birth of Lord
+  Rama. For Shakta practitioners\, fierce Devi forms are honored each night
+ .
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Chaitra Navaratri 2030 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0050@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300425
+DTEND;VALUE=DATE:20300426
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0111@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300502
+DTEND;VALUE=DATE:20300503
+SUMMARY:Vaishakha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Vaishakha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0051@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300524
+DTEND;VALUE=DATE:20300525
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0112@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300601
+DTEND;VALUE=DATE:20300602
+SUMMARY:Jyeshtha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Jyeshtha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0159@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20300601T062800Z
+SUMMARY:Annular Solar Eclipse
+DESCRIPTION:Annular solar eclipse. Greatest eclipse 1 Jun 2030\, 11:58 IST 
+ (1 Jun 2030\, 06:28 UTC). Visible: Europe\, North Africa\, Middle East\, A
+ sia\, Arctic\, Alaska. For timings in your region\, check NASA or a local 
+ source.\n\nSolar eclipses mark powerful solar-lunar conjunctions considere
+ d transformative in tantric practice. Many practitioners observe silence\,
+  brahmacharya\, and intensified sadhana during this window.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Annular Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Annular Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0160@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20300615T183300Z
+SUMMARY:Partial Lunar Eclipse
+DESCRIPTION:Partial lunar eclipse. Greatest eclipse 16 Jun 2030\, 00:03 IST
+  (15 Jun 2030\, 18:33 UTC). Visible: Europe\, Africa\, Asia\, Australia. F
+ or timings in your region\, check NASA or a local source.\n\nLunar eclipse
+ s are considered auspicious times for inner practice\, especially Kali and
+  Bhairava upasana. The period of totality or penumbra is traditional for j
+ apa\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Partial Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0052@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300623
+DTEND;VALUE=DATE:20300624
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0113@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300630
+DTEND;VALUE=DATE:20300701
+SUMMARY:Ashadha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0137@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300701
+DTEND;VALUE=DATE:20300710
+SUMMARY:Ashadha Gupt Navaratri 2030
+DESCRIPTION:The hidden nine nights of the Ashadha lunar month.\n\nThe Ashad
+ ha Gupt Navaratri falls in the Ashadha Shukla Paksha\, around the summer s
+ olstice. Like Magha Gupt Navaratri\, it is considered ideal for Dasha Maha
+ vidya sadhana and tantric worship. Less observed publicly\, these nine nig
+ hts are considered especially auspicious for Kali\, Tara\, and Chhinnamast
+ a practices.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashadha Gupt Navaratri 2030 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0053@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300722
+DTEND;VALUE=DATE:20300723
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0114@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300730
+DTEND;VALUE=DATE:20300731
+SUMMARY:Shravana Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Shravana Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0054@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300821
+DTEND;VALUE=DATE:20300822
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0115@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300828
+DTEND;VALUE=DATE:20300829
+SUMMARY:Bhadrapada Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Bhadrapada Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0055@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300920
+DTEND;VALUE=DATE:20300921
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0116@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300927
+DTEND;VALUE=DATE:20300928
+SUMMARY:Ashwina Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Ashwina Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0138@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20300928
+DTEND;VALUE=DATE:20301007
+SUMMARY:Sharad Navaratri 2030
+DESCRIPTION:The most widely observed nine nights in Ashwin\, culminating in
+  Dussehra.\n\nThe most celebrated of the four Navaratris\, falling in Ashw
+ in Shukla Paksha after the Ashwin Amavasya. The nine nights honor Durga\, 
+ Lakshmi\, and Saraswati in sequence. Day 8 (Ashtami) and Day 9 (Navami) ar
+ e celebrated as Durga Puja\, and Day 10 is Vijaya Dashami/Dussehra\, the v
+ ictory of Devi over Mahishasura.
+CATEGORIES:Navaratri
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Sharad Navaratri 2030 is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0056@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20301020
+DTEND;VALUE=DATE:20301021
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0171@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20301026
+DTEND;VALUE=DATE:20301027
+SUMMARY:Kartika Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kartika Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0176@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20301026
+DTEND;VALUE=DATE:20301027
+SUMMARY:Kali Puja
+DESCRIPTION:The great night of Ma Kali\, worshipped at midnight on Kartika 
+ Amavasya.\n\nKali Puja is kept through the night of Kartika Amavasya\, the
+  same new moon as Diwali. Worship centres on midnight\, so this date is th
+ e night when Amavasya is present at midnight in India\, even when Amavasya
+  at sunrise falls on the next day.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kali Puja is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0057@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20301118
+DTEND;VALUE=DATE:20301119
+SUMMARY:Kalabhairava Jayanti
+DESCRIPTION:The appearance day of Kalabhairava\, the most important Bhairav
+ a Ashtami of the year.\n\nKalabhairava Jayanti falls on the Krishna Paksha
+  Ashtami of Margashirsha. Fasting\, night vigil\, and recitation of Bhaira
+ va 1000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kalabhairava Jayanti is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0117@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20301125
+DTEND;VALUE=DATE:20301126
+SUMMARY:Margashirsha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Margashirsha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0161@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20301125T065000Z
+SUMMARY:Total Solar Eclipse
+DESCRIPTION:Total solar eclipse. Greatest eclipse 25 Nov 2030\, 12:20 IST (
+ 25 Nov 2030\, 06:50 UTC). Visible: Southern Africa\, Southern Indian Ocean
+ \, East Indies\, Australia\, Antarctica. For timings in your region\, chec
+ k NASA or a local source.\n\nSolar eclipses mark powerful solar-lunar conj
+ unctions considered transformative in tantric practice. Many practitioners
+  observe silence\, brahmacharya\, and intensified sadhana during this wind
+ ow.
+CATEGORIES:Solar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total Solar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Total Solar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0162@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART:20301209T222800Z
+SUMMARY:Penumbral Lunar Eclipse
+DESCRIPTION:Penumbral lunar eclipse. Greatest eclipse 10 Dec 2030\, 03:58 I
+ ST (9 Dec 2030\, 22:28 UTC). Visible: Americas\, Europe\, Africa\, Asia. F
+ or timings in your region\, check NASA or a local source.\n\nLunar eclipse
+ s are considered auspicious times for inner practice\, especially Kali and
+  Bhairava upasana. The period of totality or penumbra is traditional for j
+ apa\, meditation\, and fasting.
+CATEGORIES:Lunar eclipse
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Penumbral Lunar Eclipse
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Penumbral Lunar Eclipse
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0058@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20301218
+DTEND;VALUE=DATE:20301219
+SUMMARY:Kala Bhairava Ashtami
+DESCRIPTION:The sacred 8th lunar day of the dark fortnight (Krishna Paksha 
+ Ashtami)\, most potent for Bhairava upasana.\n\nKala Bhairava\, the Guru o
+ f Shakti Vidya and Guru Tatva within Shiva\, is worshipped intensely on Kr
+ ishna Paksha Ashtami. Fasting\, night vigil\, and recitation of Bhairava 1
+ 000 names or Kalabhairava Ashtakam are traditional practices.
+CATEGORIES:Bhairava
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Kala Bhairava Ashtami is tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upasana-cal-0118@bhairava-kali-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20301224
+DTEND;VALUE=DATE:20301225
+SUMMARY:Pausha Amavasya
+DESCRIPTION:The new moon\, the most potent lunar phase for Ma Kali upasana.
+ \n\nAmavasya is the night of the new moon\, when Ma Kali's energy is consi
+ dered most accessible. Reading her 1000 names\, sadhana\, Kali puja\, Nama
+  Japa and meditation on the void are traditionally performed. A day of inn
+ er turning\, deep reverence\, and dissolution of ego.
+CATEGORIES:Ma Kali
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT6H
+DESCRIPTION:Pausha Amavasya is tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -11,6 +11,10 @@ The UI files (`index.html`, `style.css`, `app.js`) were **not** modified. All
 tithi dates continue to use the **IST sunrise rule** (New Delhi / drikpanchang
 convention); nothing was switched to an amanta/purnimanta naming convention.
 
+**Correction, 2026-12-23:** this audit calls the Amavasya month names “amanta”.
+They are **purnimanta** names: the 18 January 2026 new moon is titled Magha, which is Pausha in amanta reckoning.
+The titles themselves are consistent and unchanged.
+
 ---
 
 ## 1. Reproduction — before and after
@@ -255,26 +259,43 @@ The data-integrity test rejects any Amavasya whose title is not
 
 ---
 
-## 7. Residual issue — the pre-existing Ashtami series mixes conventions
+## 7. Ashtami series normalised to the IST sunrise rule (2026-12-23)
 
-This audit fixed the **missing** Ashtami dates (defect B) but deliberately did
-**not** rewrite the 58 pre-existing Ashtami dates. While cross-checking them, I
-found that the shipped series is not consistently sunrise-based:
+The November audit left this open because 15 older Ashtami dates mixed the sunrise and Kalashtami-night conventions.
+The maintainer has now chosen the **IST sunrise rule** for the whole series.
 
-- Dates that match **neither** drikpanchang’s sunrise date nor its Kalashtami
-  vrat date: `2026-03-12`, `2027-01-30`, `2028-02-18`, `2028-08-14`,
-  `2029-01-08` (a kshaya Ashtami with no sunrise), `2029-12-29`, `2030-07-23`.
-- Dates that match the **Kalashtami vrat night** rather than the sunrise date:
-  `2026-05-09`, `2026-10-03` (kshaya), `2026-11-01`, `2027-04-28`,
-  `2027-05-28`, `2027-10-22`, `2028-04-16`, `2030-04-24`.
+Krishna Ashtami (Moon-Sun elongation 264 to 276 degrees) was computed for all 62 lunations and compared with New Delhi sunrise, using the `astronomy-engine` library.
+The same method agrees with the drikpanchang begin/end times in section 3.2 to within about one minute, and with all 62 Amavasya dates.
 
-I did not change them because the choice between “Ashtami at sunrise” and
-“Bhairava observance on the Kalashtami night” is a lineage/observance decision,
-not a data-entry correction. Silently shifting 15 observance nights would be a
-bigger change than the brief authorises. The five **added** Ashtami dates above
-do follow the project’s stated IST-sunrise rule; the audit records this so the
-next maintainer can decide whether to normalise the whole series. The new
-integrity test guarantees the series has no gap > 31 days either way.
+| Old | New | Note |
+|---|---|---|
+| 2026-03-12 | **2026-03-11** | Ashtami at sunrise |
+| 2026-05-09 | **2026-05-10** | Ashtami at sunrise |
+| 2026-11-01 | **2026-11-02** | Ashtami at sunrise |
+| 2027-01-30 | **2027-01-29** | Ashtami at sunrise |
+| 2027-04-28 | **2027-04-29** | Ashtami at sunrise |
+| 2027-05-28 | **2027-05-29** | Ashtami at sunrise |
+| 2027-10-22 | **2027-10-23** | Ashtami at sunrise |
+| 2028-02-18 | **2028-02-17** | Ashtami at sunrise |
+| 2028-04-16 | **2028-04-17** | Ashtami at sunrise |
+| 2028-08-14 | **2028-08-13** | Ashtami at sunrise |
+| 2029-01-08 | **2029-01-07** | kshaya: no sunrise, so the day that contains the tithi |
+| 2029-12-29 | **2029-12-28** | Ashtami at sunrise |
+| 2030-04-24 | **2030-04-25** | Ashtami at sunrise |
+| 2030-07-23 | **2030-07-22** | Ashtami at sunrise |
+| 2030-10-19 | **2030-10-20** | Ashtami at sunrise; not listed in the November audit |
+
+- `2026-10-03` is a kshaya Ashtami that touches no sunrise. It stays on the day that contains the tithi.
+- `2026-02-10` and `2029-08-03` are vriddhi Ashtamis: the tithi touches that sunrise and the previous one. Both dates satisfy the rule, so the shipped date is unchanged.
+- All moved events keep their `.ics` UID, so re-importing updates them in place.
+
+### Major nights (2026-12-23)
+
+**Kali Puja** has its own entry, on the night whose midnight in India falls in Kartika Amavasya: `2026-11-08`, `2027-10-28`, `2028-10-17`, `2029-11-05`, `2030-10-26`.
+These were computed as above and agree with published dates on <https://www.prokerala.com/festivals/kali-puja.html> (2027) and <https://www.calendarr.com/india/kali-puja>.
+
+**Kalabhairava Jayanti** is the Krishna Ashtami before Margashirsha Amavasya, by the IST sunrise rule: `2026-12-01`, `2027-11-21`, `2028-11-10`, `2029-11-29`, `2030-11-18`.
+Panchangs that go by the evening list it a day earlier in 2027, 2028 and 2029, for example <https://www.prokerala.com/festivals/kalabhairav-jayanti.html>. Each of those entries says so.
 
 The 24 eclipse entries were not touched: they come from NASA GSFC and are
 documented in `ECLIPSE_DATA_SOURCES.md`. The 2025 tithi rows were not touched

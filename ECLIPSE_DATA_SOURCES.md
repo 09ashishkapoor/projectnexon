@@ -16,7 +16,8 @@ This repository file documents the source references used for eclipses in [eclip
 
 - Scope for local dataset: 2024 through 2030 only.
 - Date format: YYYY-MM-DD.
-- Time format: HH:MM:SS in UTC (greatest eclipse).
+- Time format: HH:MM:SS exactly as NASA lists it, in Terrestrial Dynamical Time (TD), despite the `_utc` suffix in the field name.
+- `generate_events.js` subtracts 69 seconds to convert TD to UTC and rounds to the nearest minute.
 - Visibility text is normalized from NASA abbreviations for readability.
 - `generate_events.js` converts eclipse dates to IST for the calendar and includes the greatest-eclipse time in both IST and UTC in each event.
 - This file can be regenerated from the same NASA decade tables if needed.
