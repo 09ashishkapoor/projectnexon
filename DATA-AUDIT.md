@@ -289,6 +289,17 @@ The same method agrees with the drikpanchang begin/end times in section 3.2 to w
 - `2026-02-10` and `2029-08-03` are vriddhi Ashtamis: the tithi touches that sunrise and the previous one. Both dates satisfy the rule, so the shipped date is unchanged.
 - All moved events keep their `.ics` UID, so re-importing updates them in place.
 
+### Tithi begin and end times (2026-12-24)
+
+`generate_tithi_times.js` computes when each Krishna Ashtami and Amavasya begins and ends, and writes `tithi_times.json`.
+It uses apparent longitudes, including aberration, which the library's own moon-phase search leaves out.
+All 62 Ashtami and 62 Amavasya windows were compared with the New Delhi pages of <https://www.drikpanchang.com/vrats/masik-kalashtami-dates.html> and <https://www.drikpanchang.com/vrats/amavasyadates.html> for 2026 to 2030.
+Every begin and end time agrees to within 2 minutes, and most to within 1.
+The "Night within Ashtami" line names the night whose midnight in India falls in the tithi.
+That is the night before the listed date for 41 of the 62 dates, and the listed date itself for 19.
+The Ashtamis of `2026-12-01` and `2028-12-09` begin just after one midnight and end before the next, so they have none.
+Kali Puja shows the Amavasya in force at its midnight, and the generator stops if there is none.
+
 ### Major nights (2026-12-23)
 
 **Kali Puja** has its own entry, on the night whose midnight in India falls in Kartika Amavasya: `2026-11-08`, `2027-10-28`, `2028-10-17`, `2029-11-05`, `2030-10-26`.

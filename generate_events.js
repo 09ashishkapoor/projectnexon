@@ -7,15 +7,17 @@
 
 const fs = require('fs');
 const path = require('path');
-const { buildICS } = require('./app.js');
+const { buildICS, formatClock } = require('./app.js');
 
 // DTSTAMP for the feed. Set it to today's date whenever the data changes.
-const FEED_STAMP = '20261223T000000Z';
+const FEED_STAMP = '20261224T000000Z';
 
 // --- Load source data ---
 const tithis = JSON.parse(fs.readFileSync(path.join(__dirname, 'tithis_2024_2030_basic.json'), 'utf8'));
 const eclipses = JSON.parse(fs.readFileSync(path.join(__dirname, 'eclipses_2024_2030.json'), 'utf8'));
 const specialDays = JSON.parse(fs.readFileSync(path.join(__dirname, 'special_days.json'), 'utf8'));
+// Begin and end times, computed by generate_tithi_times.js.
+const tithiTimes = JSON.parse(fs.readFileSync(path.join(__dirname, 'tithi_times.json'), 'utf8'));
 // Frozen .ics UIDs for every event that shipped before the 2026-11 data audit.
 // New events are minted from `next` upward, so existing subscribers do not get
 // duplicate VEVENTs when they re-import the calendar. See DATA-AUDIT.md.
@@ -48,13 +50,11 @@ function eclipseTiming(entry) {
   const utcDate = utc.toISOString().slice(0, 10);
   const istDate = ist.toISOString().slice(0, 10);
   const utcTime = utc.toISOString().slice(11, 16);
-  const istTime = ist.toISOString().slice(11, 16);
 
   return {
     date: istDate,
     utcDate,
     utcTime,
-    istTime,
     eclipse_utc: utc.toISOString(),
     eclipse_ist: `${ist.toISOString().replace('.000Z', '')}+05:30`,
   };
@@ -115,6 +115,21 @@ function addEvent(event, key = eventKey(event)) {
   });
 }
 
+function tithiFields(name, date) {
+  const times = tithiTimes[name][date];
+  if (!times) throw new Error(`No ${name} times for ${date}. Run: node generate_tithi_times.js`);
+  return { tithi_start: times.start, tithi_end: times.end };
+}
+
+/** The Amavasya in force at the midnight that ends the given date in India. */
+function midnightAmavasya(date) {
+  const midnight = `${addDays(date, 1)}T00:00+05:30`;
+  const match = Object.entries(tithiTimes.Amavasya)
+    .find(([, times]) => times.start <= midnight && midnight < times.end);
+  if (!match) throw new Error(`Amavasya is not present at midnight on ${date}`);
+  return tithiFields('Amavasya', match[0]);
+}
+
 function getTithiEntries(tithiName, predicate = () => true) {
   return YEARS.flatMap((year) => {
     const entries = tithis[year]?.[tithiName] || [];
@@ -148,6 +163,7 @@ krishnaAshtamis.forEach((entry) => {
       title: 'Kalabhairava Jayanti',
       category: 'bhairava_ashtami',
       major: true,
+      ...tithiFields('Ashtami', entry.date),
       description_short: 'The appearance day of Kalabhairava, the most important Bhairava Ashtami of the year.',
       significance: `Kalabhairava Jayanti falls on the Krishna Paksha Ashtami of Margashirsha. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.${eveningNote}`,
       source_links: [
@@ -162,6 +178,7 @@ krishnaAshtamis.forEach((entry) => {
     date: entry.date,
     title: 'Kala Bhairava Ashtami',
     category: 'bhairava_ashtami',
+    ...tithiFields('Ashtami', entry.date),
     description_short: 'The sacred 8th lunar day of the dark fortnight (Krishna Paksha Ashtami), most potent for Bhairava upasana.',
     significance: 'Kala Bhairava, the Guru of Shakti Vidya and Guru Tatva within Shiva, is worshipped intensely on Krishna Paksha Ashtami. Fasting, night vigil, and recitation of Bhairava 1000 names or Kalabhairava Ashtakam are traditional practices.',
     source_links: [
@@ -180,6 +197,7 @@ getTithiEntries('Amavasya').forEach((entry) => {
     date: entry.date,
     title: amavasyaTitle(entry),
     category: 'kali_amavasya',
+    ...tithiFields('Amavasya', entry.date),
     description_short: 'The new moon, the most potent lunar phase for Ma Kali upasana.',
     significance: "Amavasya is the night of the new moon, when Ma Kali's energy is considered most accessible. Reading her 1000 names, sadhana, Kali puja, Nama Japa and meditation on the void are traditionally performed. A day of inner turning, deep reverence, and dissolution of ego.",
     source_links: [
@@ -201,6 +219,7 @@ getTithiEntries('Amavasya').forEach((entry) => {
     title: 'Kali Puja',
     category: 'kali_puja',
     major: true,
+    ...midnightAmavasya(date),
     description_short: 'The great night of Ma Kali, worshipped at midnight on Kartika Amavasya.',
     significance: 'Kali Puja is kept through the night of Kartika Amavasya, the same new moon as Diwali. Worship centres on midnight, so this date is the night when Amavasya is present at midnight in India, even when Amavasya at sunrise falls on the next day.',
     source_links: [
@@ -302,7 +321,7 @@ eclipses
       eclipse_type: entry.eclipse_type,
       eclipse_utc: timing.eclipse_utc,
       eclipse_ist: timing.eclipse_ist,
-      description_short: `${typeLabel} ${entry.kind} eclipse. Greatest eclipse ${dateLabel(timing.date)}, ${timing.istTime} IST (${dateLabel(timing.utcDate)}, ${timing.utcTime} UTC). Visible: ${entry.visibility}. For timings in your region, check NASA or a local source.`,
+      description_short: `${typeLabel} ${entry.kind} eclipse. Greatest eclipse ${dateLabel(timing.date)}, ${formatClock(timing.eclipse_ist)} IST (${dateLabel(timing.utcDate)}, ${timing.utcTime} UTC). Visible: ${entry.visibility}. For timings in your region, check NASA or a local source.`,
       significance: meta.significance,
       source_links: meta.source_links
     }, `${meta.category}|${catalogueInstant(entry).toISOString()}`);
@@ -313,9 +332,10 @@ eclipses
 // ============================
 events.sort((a, b) => a.date.localeCompare(b.date));
 
-// Write output
+// Write output, one event per line: small to download, and a change to one date
+// shows up as one changed line.
 const outputPath = path.join(__dirname, 'events.json');
-fs.writeFileSync(outputPath, `${JSON.stringify(events, null, 2)}\n`, 'utf8');
+fs.writeFileSync(outputPath, `[\n${events.map((event) => JSON.stringify(event)).join(',\n')}\n]\n`, 'utf8');
 console.log(`Generated ${events.length} events → events.json`);
 
 const feedPath = path.join(__dirname, 'upasana-calendar.ics');

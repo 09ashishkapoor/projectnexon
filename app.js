@@ -69,6 +69,43 @@
     return s.d + ' ' + MONTHS[s.m - 1] + ' ' + s.y + ' – ' + e.d + ' ' + MONTHS[e.m - 1] + ' ' + e.y;
   }
 
+  /** "2026-12-30T21:10+05:30" as "9:10 pm". The clock time is read as written, in IST. */
+  function formatClock(stamp) {
+    var hour = +stamp.slice(11, 13);
+    return (hour % 12 || 12) + ':' + stamp.slice(14, 16) + (hour < 12 ? ' am' : ' pm');
+  }
+
+  /** "Wed 30 Dec": a date without its year. */
+  function shortDate(dateStr) { return formatDate(dateStr).slice(0, -5); }
+
+  /**
+   * The night whose midnight in India falls within the tithi. It is often the
+   * night before the sunrise-rule date. Rarely, a short tithi holds no midnight.
+   */
+  function nightWithin(event) {
+    var night = event.tithi_start.slice(0, 10);
+    return addDays(night, 1) + 'T00:00+05:30' < event.tithi_end ? night : null;
+  }
+
+  /** When the tithi runs, as [label, text] pairs. Empty for eclipses and Navaratri. */
+  function tithiRows(event) {
+    if (!event.tithi_start) return [];
+    var ashtami = event.category === 'bhairava_ashtami';
+    var name = ashtami ? 'Ashtami' : 'Amavasya';
+    var rows = [['begins', event.tithi_start], ['ends', event.tithi_end]].map(function (limit) {
+      return [name + ' ' + limit[0],
+        shortDate(limit[1].slice(0, 10)) + ', ' + formatClock(limit[1]) + ' IST'];
+    });
+    if (ashtami) {
+      var night = nightWithin(event);
+      rows.push(['Night within Ashtami', night ? shortDate(night) : 'None, it holds no midnight']);
+    }
+    return rows;
+  }
+
+  function tithiText(event) {
+    return tithiRows(event).map(function (row) { return row.join(': '); }).join('\n');
+  }
 
   function daysBetween(a, b) {
     return Math.round(dayNumber(b) - dayNumber(a));
@@ -216,7 +253,7 @@
         icsWhen(event),
         foldLine('SUMMARY:' + icsText(event.title)),
         foldLine('DESCRIPTION:' + icsText(
-          (event.description_short || '') + '\n\n' + (event.significance || '')
+          [event.description_short, tithiText(event), event.significance].filter(Boolean).join('\n\n')
         )),
         'CATEGORIES:' + icsText(CATEGORY_LABEL[event.category] || event.category),
         icsAlarms(event),
@@ -239,6 +276,16 @@
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
   }
 
+  /** Opens WhatsApp with the message written; the visitor picks who receives it. */
+  function whatsappURL(event, link) {
+    var when = event.date_end ? formatRange(event.date, event.date_end) : formatDateLong(event.date);
+    var clock = event.eclipse_ist ? 'Greatest eclipse: ' + formatClock(event.eclipse_ist) + ' IST' : tithiText(event);
+    var message = ['*' + event.title + '*', when, clock, '', link].filter(function (line, index) {
+      return line || index === 3;
+    }).join('\n');
+    return 'https://wa.me/?text=' + encodeURIComponent(message);
+  }
+
   var API = {
     buildICS: buildICS,
     foldLine: foldLine,
@@ -250,6 +297,9 @@
     formatDate: formatDate,
     formatDateLong: formatDateLong,
     formatRange: formatRange,
+    formatClock: formatClock,
+    tithiRows: tithiRows,
+    whatsappURL: whatsappURL,
     addDays: addDays,
     todayIST: todayIST
   };
@@ -320,8 +370,10 @@
 
   function anchorFor(event) { return event.id.split('@')[0]; }
 
+  function linkTo(event) { return location.origin + location.pathname + '#' + anchorFor(event); }
+
   function shareEvent(event) {
-    var url = location.origin + location.pathname + '#' + anchorFor(event);
+    var url = linkTo(event);
     var data = { title: event.title, text: event.title + ', ' + longDate(event), url: url };
     if (navigator.share) {
       navigator.share(data).catch(function (err) {
@@ -343,8 +395,25 @@
   function actionsFor(event) {
     var row = el('div', 'actions');
     row.appendChild(button('btn', 'Add to calendar', function () { addToCalendar(event); }));
+    var whatsapp = el('a', 'btn ghost', 'WhatsApp');
+    whatsapp.href = whatsappURL(event, linkTo(event));
+    whatsapp.target = '_blank';
+    whatsapp.rel = 'noopener noreferrer';
+    whatsapp.setAttribute('aria-label', 'Share on WhatsApp');
+    row.appendChild(whatsapp);
     row.appendChild(button('btn ghost', 'Share', function () { shareEvent(event); }));
     return row;
+  }
+
+  function tithiList(event) {
+    var list = el('dl', 'tithi');
+    tithiRows(event).forEach(function (row) {
+      var pair = el('div');
+      pair.appendChild(el('dt', null, row[0]));
+      pair.appendChild(el('dd', null, row[1]));
+      list.appendChild(pair);
+    });
+    return list;
   }
 
   /* ---------- next observance ---------- */
@@ -352,7 +421,9 @@
   function renderNext() {
     var next = selectEvents(state.events, { filter: 'all', year: '', today: state.today })[0];
     var actions = byId('next-actions');
+    var tithi = byId('next-tithi');
     actions.textContent = '';
+    tithi.textContent = '';
     if (!next) {
       byId('next-when').textContent = 'Calendar complete';
       byId('next-name').textContent = 'All published dates have passed';
@@ -364,6 +435,7 @@
     byId('next-name').textContent = next.title;
     byId('next-date').textContent = longDate(next);
     byId('next-what').textContent = next.description_short;
+    if (next.tithi_start) tithi.appendChild(tithiList(next));
     actions.appendChild(actionsFor(next));
   }
 
@@ -372,7 +444,7 @@
   function subtitle(event) {
     var label = CATEGORY_LABEL[event.category];
     if (event.date_end) return 'Nine nights, until ' + formatDate(event.date_end);
-    if (event.eclipse_ist) return label + ', greatest at ' + event.eclipse_ist.slice(11, 16) + ' IST';
+    if (event.eclipse_ist) return label + ', greatest at ' + formatClock(event.eclipse_ist) + ' IST';
     if (event.category === 'kali_puja') return label + ', worship at midnight';
     if (event.category === 'kali_amavasya') return label + ', new moon';
     return label;
@@ -385,6 +457,7 @@
     var when = el('p', 'details-when', longDate(event));
     when.appendChild(el('span', null, relativeLabel(event, state.today)));
     panel.appendChild(when);
+    if (event.tithi_start) panel.appendChild(tithiList(event));
     panel.appendChild(el('p', null, event.description_short));
     panel.appendChild(el('p', null, event.significance));
     panel.appendChild(actionsFor(event));
@@ -552,6 +625,7 @@
       byId('next-when').textContent = 'Something went wrong';
       byId('next-name').textContent = 'The dates could not load';
       byId('next-what').textContent = 'Check your connection, then try again.';
+      byId('next-tithi').textContent = '';
       byId('next-actions').textContent = '';
       byId('next-actions').appendChild(button('btn', 'Try again', load));
       byId('dates').textContent = '';

@@ -131,6 +131,49 @@ test('the subscription feed asks calendar apps to refresh daily', () => {
   assert.doesNotMatch(app.buildICS(EVENTS.slice(0, 1), 'File'), /REFRESH-INTERVAL/);
 });
 
+test('tithi times read as a 12-hour clock in IST', () => {
+  assert.equal(app.formatClock('2026-12-30T00:05+05:30'), '12:05 am');
+  assert.equal(app.formatClock('2026-12-30T12:37+05:30'), '12:37 pm');
+  assert.equal(app.formatClock('2027-02-21T04:43:00+05:30'), '4:43 am');
+
+  const event = {
+    title: 'Kala Bhairava Ashtami', category: 'bhairava_ashtami', id: 'x', date: '2026-12-31',
+    tithi_start: '2026-12-30T12:37+05:30', tithi_end: '2026-12-31T12:33+05:30',
+  };
+  assert.equal(JSON.stringify(app.tithiRows(event)), JSON.stringify([
+    ['Ashtami begins', 'Wed 30 Dec, 12:37 pm IST'],
+    ['Ashtami ends', 'Thu 31 Dec, 12:33 pm IST'],
+    ['Night within Ashtami', 'Wed 30 Dec'],
+  ]));
+  const ics = app.buildICS([event], 'Test').replace(/\r\n /g, '');
+  assert.ok(ics.includes('Ashtami begins: Wed 30 Dec\\, 12:37 pm IST\\nAshtami ends: Thu 31 Dec\\, 12:33 pm IST'));
+});
+
+test('the night within Ashtami is the one whose midnight falls in the tithi', () => {
+  const nights = EVENTS.filter((e) => e.category === 'bhairava_ashtami')
+    .map((e) => [e.date, app.tithiRows(e)[2][1]]);
+  const none = nights.filter(([, night]) => night.startsWith('None')).map(([date]) => date);
+  assert.deepEqual(none, ['2026-12-01', '2028-12-09']);
+
+  const shown = Object.fromEntries(nights);
+  assert.equal(shown['2027-11-21'], 'Sat 20 Nov', 'the night before the listed date');
+  assert.equal(shown['2030-11-18'], 'Mon 18 Nov', 'the listed date itself');
+  assert.equal(app.tithiRows(EVENTS.find((e) => e.category === 'kali_amavasya')).length, 2);
+});
+
+test('WhatsApp messages carry the date, the time and the link', () => {
+  const link = 'https://calendar.jaikhyapaparampara.com/#upasana-cal-0001';
+  const message = (find) => {
+    const url = new URL(app.whatsappURL(EVENTS.find(find), link));
+    assert.equal(url.origin + url.pathname, 'https://wa.me/');
+    return url.searchParams.get('text');
+  };
+  assert.match(message((e) => e.title === 'Kali Puja'),
+    /^\*Kali Puja\*\nSunday, 8 November 2026\nAmavasya begins: .+ IST\nAmavasya ends: .+ IST\n\nhttps:.+#upasana-cal-0001$/);
+  assert.match(message((e) => e.eclipse_utc), /\nGreatest eclipse: \d+:\d\d [ap]m IST\n\nhttps:/);
+  assert.match(message((e) => e.date_end), /2026\n\nhttps:/);
+});
+
 /* ── views ───────────────────────────────────────────────────────────── */
 
 test('upcoming dates run on across years and keep a Navaratri in progress', () => {

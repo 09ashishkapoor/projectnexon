@@ -29,6 +29,8 @@ That file is the same for everyone.
 
 This site links to external sources (NASA eclipse data). We are not responsible for the privacy practices of those sites.
 
+The WhatsApp button opens WhatsApp with a message about the date you chose. Nothing is sent to WhatsApp until you select it.
+
 ## Contact
 
 For any questions, contact: **kaliputraashish@gmail.com** (best-effort response only)
