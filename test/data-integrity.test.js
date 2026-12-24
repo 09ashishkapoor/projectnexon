@@ -11,6 +11,8 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 
+const { allTithiTimes } = require('../generate_tithi_times.js');
+
 const EVENTS = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'events.json'), 'utf8'));
 const DAY_MS = 86400000;
 const dayNumber = (isoDate) => Date.parse(`${isoDate}T00:00:00Z`) / DAY_MS;
@@ -155,4 +157,35 @@ test('each year marks one Kalabhairava Jayanti and one Kali Puja', () => {
     datesTitled('Kali Puja'),
     ['2026-11-08', '2027-10-28', '2028-10-17', '2029-11-05', '2030-10-26'],
   );
+});
+
+test('tithi times are reproducible and agree with drikpanchang', () => {
+  const read = (file) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'));
+  const times = read('tithi_times.json');
+  assert.deepEqual(allTithiTimes(read('tithis_2024_2030_basic.json')), times);
+
+  // Published for New Delhi; see DATA-AUDIT.md section 7.
+  const published = [
+    ['Ashtami', '2027-01-29', '2027-01-29T04:02+05:30', '2027-01-30T04:57+05:30'],
+    ['Ashtami', '2027-02-28', '2027-02-27T21:54+05:30', '2027-02-28T23:46+05:30'],
+    ['Ashtami', '2027-04-29', '2027-04-28T12:30+05:30', '2027-04-29T15:01+05:30'],
+    ['Amavasya', '2029-01-14', '2029-01-13T22:46+05:30', '2029-01-14T22:53+05:30'],
+    ['Amavasya', '2029-02-13', '2029-02-12T14:34+05:30', '2029-02-13T16:00+05:30'],
+  ];
+  published.forEach(([name, date, start, end]) => {
+    const minutesApart = (a, b) => Math.abs(Date.parse(a) - Date.parse(b)) / 60000;
+    assert.ok(minutesApart(times[name][date].start, start) <= 2, `${name} ${date} begins ${start}`);
+    assert.ok(minutesApart(times[name][date].end, end) <= 2, `${name} ${date} ends ${end}`);
+  });
+});
+
+test('every tithi date carries times that fall on that date', () => {
+  const kinds = ['bhairava_ashtami', 'kali_amavasya', 'kali_puja'];
+  for (const event of EVENTS) {
+    assert.equal(Boolean(event.tithi_start && event.tithi_end), kinds.includes(event.category), event.id);
+    if (!event.tithi_start) continue;
+    const hours = (Date.parse(event.tithi_end) - Date.parse(event.tithi_start)) / 3600000;
+    assert.ok(hours > 19 && hours < 27, `${event.title} ${event.date} lasts ${hours} hours`);
+    assert.ok(event.tithi_start.slice(0, 10) <= event.date && event.tithi_end.slice(0, 10) >= event.date);
+  }
 });

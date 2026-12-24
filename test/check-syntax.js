@@ -8,6 +8,7 @@ const validationDir = path.join(repoRoot, 'test', 'validation');
 const filesToCheck = [
   'app.js',
   'generate_events.js',
+  'generate_tithi_times.js',
   'playwright.config.js',
   'test/app.test.js',
   'test/generate_events.test.js',

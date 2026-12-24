@@ -13,6 +13,7 @@ const TEMP_FIXTURES = [
   'eclipses_2024_2030.json',
   'special_days.json',
   'event_ids.json',
+  'tithi_times.json',
 ];
 
 function makeTempWorkspace() {
@@ -55,6 +56,6 @@ test('eclipse dates are converted to IST and include UTC/IST greatest times', ()
   assert.equal(shifted.eclipse_ist, '2027-02-21T04:43:00+05:30');
   assert.match(
     shifted.description_short,
-    /Greatest eclipse 21 Feb 2027, 04:43 IST \(20 Feb 2027, 23:13 UTC\)/,
+    /Greatest eclipse 21 Feb 2027, 4:43 am IST \(20 Feb 2027, 23:13 UTC\)/,
   );
 });

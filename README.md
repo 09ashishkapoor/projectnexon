@@ -44,7 +44,8 @@ A free, no-account, fully static web tool for practitioners of **Bhairava Baba**
 - 🌓 **Moon icons** - a simple moon or eclipse mark for each kind of date
 - 📅 **Subscribe or download** - a hosted feed that receives corrections, or an `.ics` file of the dates in view
 - 🔔 **Reminders** - calendar entries carry their own alerts, and eclipses sit at their exact time
-- 🔗 **Shareable dates** - every date has its own link
+- ⏱️ **Tithi times** - when each Ashtami and Amavasya begins and ends, in IST, and the night that falls within it
+- 🔗 **Shareable dates** - every date has its own link and a WhatsApp button
 - 🔒 **No account, no email** - fully client-side, no application analytics
 - ⚡ **Lightweight** - pure HTML / CSS / JS, no framework, no site build step
 
@@ -71,6 +72,7 @@ A free, no-account, fully static web tool for practitioners of **Bhairava Baba**
 ├── events.json                   # Pre-generated event dataset (2026–2030)
 ├── upasana-calendar.ics          # Pre-generated subscription feed
 ├── generate_events.js            # Script to regenerate events.json and the feed
+├── generate_tithi_times.js       # Computes tithi begin and end times
 ├── _headers                      # Cloudflare Pages security headers
 ├── wrangler.toml                 # Cloudflare Pages deployment config
 ├── robots.txt / sitemap.xml      # Crawler files
@@ -79,10 +81,11 @@ A free, no-account, fully static web tool for practitioners of **Bhairava Baba**
 ├── favicon-32x32.png
 ├── apple-touch-icon.png
 ├── icon-192.png / icon-512.png   # PWA icons
-├── kali-medallion.webp           # Header artwork
+├── kali-medallion.webp           # Murti photo, from the jaikhyapaparampara.com gallery
 ├── og-image.png                  # Social sharing card
 │
 ├── tithis_2024_2030_basic.json   # Tithi source data
+├── tithi_times.json              # Computed begin and end times (IST)
 ├── eclipses_2024_2030.json       # NASA eclipse source data
 ├── special_days.json             # Purnimanta month names (2026–2030) + supplementary 2025 dates
 ├── event_ids.json                # Frozen .ics UIDs for events shipped before Nov 2026
@@ -96,6 +99,7 @@ A free, no-account, fully static web tool for practitioners of **Bhairava Baba**
 To extend or update dataset:
 
 ```bash
+node generate_tithi_times.js   # only when tithi dates change
 node generate_events.js
 ```
 

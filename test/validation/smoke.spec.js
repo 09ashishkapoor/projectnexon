@@ -14,6 +14,8 @@ test.describe('calendar smoke flows', () => {
     await gotoCalendar(page);
     await expect(page.locator('#next-date')).toHaveText('Friday, 17 April 2026');
     await expect(page.locator('#next-when')).toHaveText('In 4 days');
+    await expect(page.locator('#next-tithi')).toContainText('Night within Amavasya');
+    await expect(page.locator('#next-tithi')).toContainText('Fri 17 Apr, 5:2');
     await expect(page.locator('.murti')).toHaveJSProperty('complete', true);
     expect(await page.locator('.murti').evaluate((img) => img.naturalWidth)).toBeGreaterThan(0);
   });
@@ -75,7 +77,7 @@ test.describe('calendar smoke flows', () => {
     await gotoCalendar(page);
     await applyFilter(page, 'eclipse');
     const item = page.locator('.item').first();
-    await expect(item.locator('.what')).toContainText('23:16 IST');
+    await expect(item.locator('.what')).toContainText('11:16 pm IST');
     await item.locator('.row').click();
     await expect(item.locator('.details')).toContainText(/17:46 UTC/);
   });
@@ -138,6 +140,16 @@ test.describe('calendar smoke flows', () => {
     await gotoCalendar(other, { path: url });
     await expect(other.locator(`#${id} .details`)).toBeVisible();
     await expect(other.locator(`#${id} .row`)).toBeInViewport();
+  });
+
+  test('WhatsApp opens with the date and its link already written', async ({ page }) => {
+    await gotoCalendar(page);
+    const item = await openFirstBhairavaEvent(page);
+    await expect(item.locator('.tithi')).toContainText('Night within Ashtami');
+    const link = item.getByRole('link', { name: 'Share on WhatsApp' });
+    const text = new URL(await link.getAttribute('href')).searchParams.get('text');
+    expect(text).toContain('Sunday, 10 May 2026');
+    expect(text).toMatch(new RegExp(`/#${await item.getAttribute('id')}$`));
   });
 
   test('a shared link to a passed date opens its year', async ({ page }) => {
