@@ -44,7 +44,7 @@ A free, no-account, fully static web tool for practitioners of **Bhairava Baba**
 - 🌓 **Moon icons** - a simple moon or eclipse mark for each kind of date
 - 📅 **Subscribe or download** - a hosted feed that receives corrections, or an `.ics` file of the dates in view
 - 🔔 **Reminders** - calendar entries carry their own alerts, and eclipses sit at their exact time
-- ⏱️ **Tithi times** - when each Ashtami and Amavasya begins and ends, in IST, and the night that falls within Ashtami
+- ⏱️ **Tithi times** - when each Ashtami and Amavasya begins and ends, in IST, and the night that falls within it
 - 🔗 **Shareable dates** - every date has its own link and a WhatsApp button
 - 🔒 **No account, no email** - fully client-side, no application analytics
 - ⚡ **Lightweight** - pure HTML / CSS / JS, no framework, no site build step

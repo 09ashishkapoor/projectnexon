@@ -79,27 +79,31 @@
   function shortDate(dateStr) { return formatDate(dateStr).slice(0, -5); }
 
   /**
-   * The night whose midnight in India falls within the tithi. It is often the
-   * night before the sunrise-rule date. Rarely, a short tithi holds no midnight.
+   * The nights whose midnight in India falls within the tithi. Usually there is
+   * one, often the night before the sunrise-rule date. A short tithi can hold no
+   * midnight, and a long one can hold two.
    */
-  function nightWithin(event) {
+  function nightsWithin(event) {
+    var nights = [];
     var night = event.tithi_start.slice(0, 10);
-    return addDays(night, 1) + 'T00:00+05:30' < event.tithi_end ? night : null;
+    while (addDays(night, 1) + 'T00:00+05:30' < event.tithi_end) {
+      nights.push(night);
+      night = addDays(night, 1);
+    }
+    return nights;
   }
 
   /** When the tithi runs, as [label, text] pairs. Empty for eclipses and Navaratri. */
   function tithiRows(event) {
     if (!event.tithi_start) return [];
-    var ashtami = event.category === 'bhairava_ashtami';
-    var name = ashtami ? 'Ashtami' : 'Amavasya';
+    var name = event.category === 'bhairava_ashtami' ? 'Ashtami' : 'Amavasya';
     var rows = [['begins', event.tithi_start], ['ends', event.tithi_end]].map(function (limit) {
       return [name + ' ' + limit[0],
         shortDate(limit[1].slice(0, 10)) + ', ' + formatClock(limit[1]) + ' IST'];
     });
-    if (ashtami) {
-      var night = nightWithin(event);
-      rows.push(['Night within Ashtami', night ? shortDate(night) : 'None, it holds no midnight']);
-    }
+    var nights = nightsWithin(event);
+    rows.push([(nights.length > 1 ? 'Nights within ' : 'Night within ') + name,
+      nights.map(shortDate).join(' and ') || 'None, it holds no midnight']);
     return rows;
   }
 

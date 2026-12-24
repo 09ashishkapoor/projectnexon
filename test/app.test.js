@@ -158,7 +158,24 @@ test('the night within Ashtami is the one whose midnight falls in the tithi', ()
   const shown = Object.fromEntries(nights);
   assert.equal(shown['2027-11-21'], 'Sat 20 Nov', 'the night before the listed date');
   assert.equal(shown['2030-11-18'], 'Mon 18 Nov', 'the listed date itself');
-  assert.equal(app.tithiRows(EVENTS.find((e) => e.category === 'kali_amavasya')).length, 2);
+});
+
+test('Amavasya names its night too, including the one that holds two midnights', () => {
+  const rows = EVENTS.filter((e) => e.category === 'kali_amavasya')
+    .map((e) => ({ date: e.date, row: app.tithiRows(e)[2] }));
+  assert.deepEqual(
+    rows.filter(({ row }) => row[1].startsWith('None')).map(({ date }) => date),
+    ['2026-08-12', '2027-08-31', '2028-06-22', '2028-09-18', '2030-12-24'],
+  );
+  const double = rows.filter(({ row }) => row[0] === 'Nights within Amavasya');
+  assert.equal(double.length, 1);
+  assert.equal(double[0].date, '2027-01-07');
+  assert.equal(double[0].row[1], 'Wed 6 Jan and Thu 7 Jan');
+
+  // Kali Puja is listed by midnight, so its own date is always that night.
+  EVENTS.filter((e) => e.category === 'kali_puja').forEach((e) => {
+    assert.equal(app.tithiRows(e)[2][1], app.formatDate(e.date).slice(0, -5));
+  });
 });
 
 test('WhatsApp messages carry the date, the time and the link', () => {
@@ -169,7 +186,7 @@ test('WhatsApp messages carry the date, the time and the link', () => {
     return url.searchParams.get('text');
   };
   assert.match(message((e) => e.title === 'Kali Puja'),
-    /^\*Kali Puja\*\nSunday, 8 November 2026\nAmavasya begins: .+ IST\nAmavasya ends: .+ IST\n\nhttps:.+#upasana-cal-0001$/);
+    /^\*Kali Puja\*\nSunday, 8 November 2026\nAmavasya begins: .+ IST\nAmavasya ends: .+ IST\nNight within Amavasya: Sun 8 Nov\n\nhttps:.+#upasana-cal-0001$/);
   assert.match(message((e) => e.eclipse_utc), /\nGreatest eclipse: \d+:\d\d [ap]m IST\n\nhttps:/);
   assert.match(message((e) => e.date_end), /2026\n\nhttps:/);
 });

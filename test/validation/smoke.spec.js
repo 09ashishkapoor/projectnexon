@@ -14,7 +14,7 @@ test.describe('calendar smoke flows', () => {
     await gotoCalendar(page);
     await expect(page.locator('#next-date')).toHaveText('Friday, 17 April 2026');
     await expect(page.locator('#next-when')).toHaveText('In 4 days');
-    await expect(page.locator('#next-tithi')).toContainText('Amavasya begins');
+    await expect(page.locator('#next-tithi')).toContainText('Night within Amavasya');
     await expect(page.locator('#next-tithi')).toContainText('Fri 17 Apr, 5:2');
     await expect(page.locator('.murti')).toHaveJSProperty('complete', true);
     expect(await page.locator('.murti').evaluate((img) => img.naturalWidth)).toBeGreaterThan(0);
